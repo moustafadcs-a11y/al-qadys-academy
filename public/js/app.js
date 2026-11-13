@@ -210,6 +210,49 @@
     }
   }
 
+  async function finishLogin(data) {
+    state.token = data.token;
+    store.set('ec.token', state.token);
+    state.session = data;
+    adoptUser();
+    await loadContent();
+    renderAccess();
+    route();
+  }
+
+  // ---- Sign in with Google (shown only when the app has a Google client id)
+  let googleScript = null;
+  function loadGoogle() {
+    if (window.google && window.google.accounts) return Promise.resolve(true);
+    if (!googleScript) {
+      googleScript = new Promise((resolve) => {
+        const tag = document.createElement('script');
+        tag.src = 'https://accounts.google.com/gsi/client';
+        tag.async = true;
+        tag.onload = () => resolve(true);
+        tag.onerror = () => resolve(false);
+        document.head.append(tag);
+      });
+    }
+    return googleScript;
+  }
+
+  function googleButton(want, onResult) {
+    if (!state.google) return null;
+    const holder = h('div', { class: 'gbtn' });
+    loadGoogle().then((ok) => {
+      if (!ok || !window.google || !window.google.accounts) {
+        holder.textContent = 'Google sign-in could not be loaded. Use a code, or try again later.';
+        return;
+      }
+      window.google.accounts.id.initialize({ client_id: state.google, callback: async (response) => {
+        onResult(await api('/api/google', { body: { credential: response.credential, want } }));
+      } });
+      window.google.accounts.id.renderButton(holder, { theme: 'outline', size: 'large', text: 'signin_with', shape: 'pill', width: 280 });
+    });
+    return holder;
+  }
+
   function loginView() {
     if (state.loadError) {
       return h('div', { class: 'login' }, h('div', { class: 'card login-card' },
@@ -234,17 +277,27 @@
         input.select();
         return;
       }
-      state.token = res.data.token;
-      store.set('ec.token', state.token);
-      state.session = res.data;
-      adoptUser();
-      await loadContent();
-      renderAccess();
-      route();
+      await finishLogin(res.data);
     } },
       h('div', { class: 'login-mark' }, 'AQ'),
       h('h1', null, "AlQady's Academy"),
       h('p', { class: 'login-tag' }, 'Learn. Excel. Inspire.'),
+      googleButton('student', async (res) => {
+        if (res.ok && res.data.teacherToken) {
+          teacher.token = res.data.teacherToken;
+          store.set('ec.teacher', teacher.token);
+          location.hash = '#/teacher';
+        } else if (res.ok && res.data.pending) {
+          err.className = 'login-wait';
+          err.textContent = 'Thank you, ' + res.data.name + '. Your account is waiting for your teacher to approve it. Sign in again after they have approved you.';
+        } else if (res.ok && res.data.token) {
+          await finishLogin(res.data);
+        } else {
+          err.className = 'err';
+          err.textContent = res.data.error || 'Google sign-in did not work. Please try again.';
+        }
+      }),
+      state.google ? h('p', { class: 'login-or' }, 'or use a code') : null,
       h('label', { for: 'login-code' }, 'Your personal code'),
       input, err, submit,
       h('p', { class: 'login-help' }, 'Your teacher gives you this code. Keep it private: it saves your work under your name.'));
@@ -1190,7 +1243,7 @@
   }
 
   // ------------------------------------------------------------ teacher page
-  const teacher = { token: store.get('ec.teacher', null), data: null, loading: false, group: '', created: null, open: null, detail: null };
+  const teacher = { token: store.get('ec.teacher', null), data: null, loading: false, group: '', created: null, open: null, detail: null, approve: null };
 
   async function tapi(path, body) {
     const opts = { headers: { Authorization: 'Bearer ' + teacher.token } };
@@ -1237,8 +1290,18 @@
       h('div', { class: 'login-mark' }, 'AQ'),
       h('h1', null, 'Teacher page'),
       h('p', { class: 'login-tag' }, 'Create student codes and follow their progress.'),
-      h('label', { for: 'teacher-pass' }, 'Teacher password'),
-      input, err, submit);
+      googleButton('teacher', (res) => {
+        if (res.ok && res.data.teacherToken) {
+          teacher.token = res.data.teacherToken;
+          store.set('ec.teacher', teacher.token);
+          route();
+        } else {
+          err.textContent = res.data.error || 'That Google account is not on the teacher list.';
+        }
+      }),
+      state.google && state.teacherPassword ? h('p', { class: 'login-or' }, 'or use the password') : null,
+      state.teacherPassword ? h('label', { for: 'teacher-pass' }, 'Teacher password') : null,
+      state.teacherPassword ? input : null, err, state.teacherPassword ? submit : null);
     setTimeout(() => input.focus(), 0);
     return h('div', { class: 'login' }, form, h('p', { class: 'login-foot' }, h('a', { href: '#/' }, 'Back to student login')));
   }
@@ -1333,15 +1396,19 @@
         if (res.ok && teacher.open === st.code) { teacher.detail = res.data.lessons; route(); }
       } }, st.name);
       const actions = st.kind !== 'student' ? h('span', { class: 't-muted' }, 'Set in app settings') : h('span', { class: 't-actions' },
-        h('button', { class: 'btn ghost small', type: 'button', onclick: async () => {
+        st.pending ? h('button', { class: 'btn small', type: 'button', onclick: () => {
+          teacher.approve = teacher.approve === st.code ? null : st.code; teacher.open = null; route();
+        } }, 'Approve') : h('button', { class: 'btn ghost small', type: 'button', onclick: async () => {
           await tapi('/api/teacher/student', { code: st.code, active: !st.active }); teacherRefresh();
         } }, st.active ? 'Switch off' : 'Switch on'),
         h('button', { class: 'btn ghost small danger', type: 'button', onclick: async () => {
           if (!window.confirm('Remove ' + st.name + ' and all of their saved progress? This cannot be undone.')) return;
           await tapi('/api/teacher/student', { code: st.code, remove: true }); teacher.open = null; teacherRefresh();
         } }, 'Remove'));
-      rows.push(h('tr', { class: st.active ? '' : 'off' },
-        h('td', null, nameBtn, st.active ? null : h('span', { class: 'tag' }, 'Off')),
+      rows.push(h('tr', { class: st.active || st.pending ? '' : 'off' },
+        h('td', null, nameBtn,
+          st.pending ? h('span', { class: 'tag gold' }, 'Waiting') : st.active ? null : h('span', { class: 'tag' }, 'Off'),
+          st.email ? h('div', { class: 't-muted' }, st.email) : null),
         h('td', null, st.group || '–'),
         h('td', null, h('code', null, st.code)),
         h('td', null, st.lastSeen || st.lastWork || 'Never'),
@@ -1366,6 +1433,26 @@
                 h('td', null, d.done ? 'Yes' : '–'),
                 h('td', null, d.updated))))))));
       }
+      if (st.pending && teacher.approve === st.code) {
+        const cls = h('input', { type: 'text', placeholder: 'Class, for example: Year 9 Class A', maxlength: '40', 'aria-label': 'Class' });
+        const picks = (data.courses || []).map((c) => {
+          const box = h('input', { type: 'checkbox', value: c.id });
+          return { box, node: h('label', null, box, h('span', null, c.name)) };
+        });
+        const problem = h('p', { class: 'err', role: 'alert' });
+        rows.push(h('tr', { class: 't-detail' }, h('td', { colspan: '9' },
+          h('p', null, h('strong', null, 'Approve ' + st.name), ' (' + st.email + '). Choose the class and the courses this student may open.'),
+          h('div', { class: 't-approve' }, cls, h('div', { class: 'checks' }, picks.map((b) => b.node))),
+          problem,
+          h('button', { class: 'btn small', type: 'button', onclick: async () => {
+            const courses = picks.filter((b) => b.box.checked).map((b) => b.box.value);
+            if (!courses.length) { problem.textContent = 'Tick at least one course.'; return; }
+            const res = await tapi('/api/teacher/student', { code: st.code, approve: true, group: cls.value, courses });
+            if (!res.ok) { problem.textContent = res.data.error || 'Could not approve this student.'; return; }
+            teacher.approve = null;
+            teacherRefresh();
+          } }, 'Approve and give access'))));
+      }
     });
 
     const table = h('div', { class: 't-scroll' }, h('table', { class: 'ttable' },
@@ -1376,7 +1463,9 @@
       h('header', { class: 'page-head' },
         h('div', { class: 'tags' }, h('span', { class: 'tag navy' }, 'Teacher')),
         h('h1', null, 'Students and progress'),
-        h('p', { class: 'lead' }, plural(personal.length, 'student') + ' with a personal code. Click a name to see their work lesson by lesson.'),
+        h('p', { class: 'lead' }, plural(personal.filter((st) => !st.pending).length, 'student') + ' with access'
+          + (personal.some((st) => st.pending) ? ', and ' + personal.filter((st) => st.pending).length + ' waiting for your approval' : '')
+          + '. Click a name to see their work lesson by lesson.'),
         h('div', { class: 'hero-actions' },
           h('button', { class: 'btn ghost small', type: 'button', onclick: teacherRefresh }, 'Refresh'),
           h('a', { class: 'btn ghost small', href: '#/' }, 'Student view'),
@@ -1436,6 +1525,9 @@
 
   async function start() {
     window.addEventListener('hashchange', route);
+    const config = await api('/api/config');
+    state.google = config.ok ? config.data.googleClientId : '';
+    state.teacherPassword = config.ok ? config.data.teacherPassword : true;
     if (state.token) {
       const session = await api('/api/session');
       if (session.ok && session.data.unlocked) {

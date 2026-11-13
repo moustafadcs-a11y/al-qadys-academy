@@ -24,7 +24,8 @@ import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+import urllib.request
+from urllib.parse import parse_qs, quote, urlparse
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
@@ -33,6 +34,7 @@ CONTENT = ROOT / "content"
 TOKEN_DAYS = 30
 UNLOCK_ATTEMPTS = 8          # wrong codes allowed per address...
 UNLOCK_WINDOW = 10 * 60      # ...in this many seconds
+SIGNUP_ATTEMPTS = 60         # new Google accounts allowed per address in that time (a whole class)
 MAX_HISTORY = 24             # tutor messages kept per request
 MAX_MESSAGE_CHARS = 6000
 
@@ -66,6 +68,8 @@ TRUST_PROXY = os.environ.get("TRUST_PROXY", "") == "1"
 DB_FILE = DATA / "academy.db"                                  # students and their progress
 TEACHER_PASSWORD = os.environ.get("TEACHER_PASSWORD", "")    # opens the teacher page
 TEACHER_HOURS = 12
+GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "").strip()   # switches on "Sign in with Google"
+TEACHER_EMAILS = {e.strip().lower() for e in os.environ.get("TEACHER_EMAILS", "").split(",") if e.strip()}
 
 
 # ---------------------------------------------------------------- content
@@ -142,6 +146,11 @@ def database():
                      "r INTEGER DEFAULT 0, l INTEGER DEFAULT 0, s INTEGER DEFAULT 0, w INTEGER DEFAULT 0, "
                      "read_right INTEGER, read_total INTEGER, listen_right INTEGER, listen_total INTEGER, "
                      "updated TEXT, PRIMARY KEY (code, lesson))")
+        columns = {row[1] for row in conn.execute("PRAGMA table_info(students)")}
+        if "email" not in columns:
+            conn.execute("ALTER TABLE students ADD COLUMN email TEXT")
+        if "status" not in columns:
+            conn.execute("ALTER TABLE students ADD COLUMN status TEXT DEFAULT 'active'")
         yield conn
         conn.commit()
     finally:
@@ -158,7 +167,7 @@ def student_codes():
         rows = conn.execute("SELECT * FROM students").fetchall()
     return [{"code": r["code"], "label": r["name"], "class": r["class"] or "",
              "courses": [c for c in (r["courses"] or "*").split(",") if c] or ["*"],
-             "expires": None, "active": bool(r["active"]), "student": True} for r in rows]
+             "expires": None, "active": bool(r["active"]), "student": True, "email": r["email"] or ""} for r in rows]
 
 
 def read_codes():
@@ -237,8 +246,13 @@ def read_token(token):
     return lookup_code(payload["c"])  # re-checked so a code can be switched off
 
 
+def teacher_enabled():
+    return bool(TEACHER_PASSWORD or TEACHER_EMAILS)
+
+
 def password_mark():
-    return hashlib.sha256(("teacher:" + TEACHER_PASSWORD).encode()).hexdigest()[:16]
+    text = "teacher:" + TEACHER_PASSWORD + "|" + ",".join(sorted(TEACHER_EMAILS))
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 
 def make_teacher_token():
@@ -247,7 +261,55 @@ def make_teacher_token():
 
 def is_teacher(token):
     payload = unsign(token)
-    return bool(TEACHER_PASSWORD and payload and hmac.compare_digest(str(payload.get("t", "")), password_mark()))
+    return bool(teacher_enabled() and payload and hmac.compare_digest(str(payload.get("t", "")), password_mark()))
+
+
+def verify_google(credential):
+    """Ask Google to check a sign-in token. Returns {'email', 'name'} or None."""
+    if not GOOGLE_CLIENT_ID or not isinstance(credential, str) or not 20 < len(credential) < 5000:
+        return None
+    try:
+        with urllib.request.urlopen("https://oauth2.googleapis.com/tokeninfo?id_token=" + quote(credential), timeout=8) as res:
+            info = json.loads(res.read())
+        if info.get("aud") != GOOGLE_CLIENT_ID:
+            return None
+        if info.get("iss") not in ("accounts.google.com", "https://accounts.google.com"):
+            return None
+        if str(info.get("email_verified")).lower() != "true" or int(info.get("exp", 0)) < time.time():
+            return None
+        email = str(info.get("email", "")).strip().lower()
+        if not email:
+            return None
+        return {"email": email, "name": " ".join(str(info.get("name") or email.split("@")[0]).split())[:60]}
+    except Exception:
+        return None
+
+
+def google_student(person, allow_new=True):
+    """Find or register the student for a Google account. Returns (state, entry).
+
+    state is 'active', 'new' or 'pending' (waiting for the teacher), 'off' (switched off)
+    or 'full' (too many new accounts from this address for now).
+    """
+    with database() as conn:
+        row = conn.execute("SELECT * FROM students WHERE email = ?", (person["email"],)).fetchone()
+        if not row:
+            if not allow_new:
+                return "full", None
+            taken = {normalise(c["code"]) for c in read_codes()}
+            code = new_code_text()
+            while normalise(code) in taken:
+                code = new_code_text()
+            conn.execute("INSERT INTO students (code, name, class, courses, active, created, email, status) "
+                         "VALUES (?, ?, '', '', 0, ?, ?, 'pending')", (code, person["name"], now_text(), person["email"]))
+            return "new", None
+        if row["status"] == "pending":
+            return "pending", None
+        if not row["active"]:
+            return "off", None
+        conn.execute("UPDATE students SET last_seen = ? WHERE code = ?", (now_text(), row["code"]))
+        code = row["code"]
+    return "active", lookup_code(code)
 
 
 def user_id(entry):
@@ -260,12 +322,12 @@ _unlock_attempts = {}   # address -> [timestamps]
 _tutor_usage = {}       # (code, date) -> count
 
 
-def too_many_attempts(address):
+def too_many_attempts(address, limit=None):
     now = time.time()
     with _lock:
         recent = [t for t in _unlock_attempts.get(address, []) if now - t < UNLOCK_WINDOW]
         _unlock_attempts[address] = recent
-        return len(recent) >= UNLOCK_ATTEMPTS
+        return len(recent) >= (limit or UNLOCK_ATTEMPTS)
 
 
 def record_attempt(address):
@@ -363,7 +425,8 @@ def teacher_overview():
 
     people = [dict(code=s["code"], name=s["name"], group=s["class"] or "", courses=(s["courses"] or "*").split(","),
                    active=bool(s["active"]), created=s["created"], lastSeen=s["last_seen"] or "", kind="student",
-                   **stats(s["code"])) for s in students]
+                   email=s["email"] or "", pending=s["status"] == "pending", **stats(s["code"])) for s in students]
+    people.sort(key=lambda person: not person["pending"])   # people waiting for approval come first
     shared = [c for c in read_codes() if not c.get("student")]
     people += [dict(code=c["code"], name=c.get("label", "Class code"), group="Shared class codes",
                     courses=c.get("courses") or ["*"], active=c.get("active", True), created="", lastSeen="",
@@ -580,6 +643,8 @@ class Handler(BaseHTTPRequestHandler):
         url = urlparse(self.path)
         if url.path == "/healthz":
             return self.send_json(200, {"ok": True})
+        if url.path == "/api/config":
+            return self.send_json(200, {"googleClientId": GOOGLE_CLIENT_ID, "teacherPassword": bool(TEACHER_PASSWORD)})
         if url.path == "/api/content":
             entry = self.session()
             if not entry:
@@ -620,6 +685,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(200, {"saved": save_progress(entry, self.read_json())})
         if url.path == "/api/teacher/login":
             return self.post_teacher_login()
+        if url.path == "/api/google":
+            return self.post_google()
         if url.path == "/api/teacher/students":
             if not self.teacher():
                 return
@@ -640,8 +707,16 @@ class Handler(BaseHTTPRequestHandler):
                 if data.get("remove") is True:
                     conn.execute("DELETE FROM students WHERE code = ?", (code,))
                     conn.execute("DELETE FROM progress WHERE code = ?", (normalise(code),))
+                elif data.get("approve") is True:
+                    valid = {c["id"] for c in load_courses()}
+                    courses = [str(c) for c in data.get("courses", []) if str(c) in valid] if isinstance(data.get("courses"), list) else []
+                    if not courses:
+                        return self.send_json(400, {"error": "Tick at least one course."})
+                    group = " ".join(str(data.get("group", "")).split())[:40]
+                    conn.execute("UPDATE students SET active = 1, status = 'active', courses = ?, class = ? WHERE code = ?",
+                                 (",".join(courses), group, code))
                 elif isinstance(data.get("active"), bool):
-                    conn.execute("UPDATE students SET active = ? WHERE code = ?", (int(data["active"]), code))
+                    conn.execute("UPDATE students SET active = ? WHERE code = ? AND status != 'pending'", (int(data["active"]), code))
             return self.send_json(200, {"ok": True})
         return self.send_json(404, {"error": "Not found"})
 
@@ -658,6 +733,36 @@ class Handler(BaseHTTPRequestHandler):
             return True
         self.send_json(401, {"error": "Log in to the teacher page again."})
         return False
+
+    def post_google(self):
+        if not GOOGLE_CLIENT_ID:
+            return self.send_json(503, {"error": "Google sign-in is not set up yet."})
+        address = "google:" + self.address()
+        if too_many_attempts(address):
+            return self.send_json(429, {"error": "Too many tries. Please wait ten minutes and try again."})
+        data = self.read_json()
+        person = verify_google(data.get("credential"))
+        if not person:
+            record_attempt(address)
+            return self.send_json(401, {"error": "Google could not confirm that account. Please try again."})
+        if person["email"] in TEACHER_EMAILS:
+            return self.send_json(200, {"teacherToken": make_teacher_token(), "name": person["name"]})
+        if data.get("want") == "teacher":
+            record_attempt(address)
+            return self.send_json(403, {"error": "That Google account is not on the teacher list."})
+        signup = "signup:" + self.address()
+        state, entry = google_student(person, allow_new=not too_many_attempts(signup, SIGNUP_ATTEMPTS))
+        if state == "full":
+            return self.send_json(429, {"error": "Too many new accounts from this network. Please wait ten minutes and try again."})
+        if state == "new":
+            record_attempt(signup)   # limits how fast new accounts can be registered from one place
+        if state in ("new", "pending"):
+            return self.send_json(200, {"pending": True, "name": person["name"]})
+        if state == "off" or not entry:
+            return self.send_json(403, {"error": "Your account has been switched off. Please speak to your teacher."})
+        result = self.describe(entry)
+        result["token"] = make_token(entry)
+        return self.send_json(200, result)
 
     def post_teacher_login(self):
         if not TEACHER_PASSWORD:
@@ -797,7 +902,8 @@ def main():
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print("AlQady's Academy is running at http://localhost:%d" % PORT, flush=True)
     print("Access codes: %d" % len(read_codes()), flush=True)
-    print("Teacher page: %s" % ("ready" if TEACHER_PASSWORD else "OFF - add TEACHER_PASSWORD"), flush=True)
+    print("Teacher page: %s" % ("ready" if teacher_enabled() else "OFF - add TEACHER_PASSWORD or TEACHER_EMAILS"), flush=True)
+    print("Google sign-in: %s" % ("ready" if GOOGLE_CLIENT_ID else "OFF - add GOOGLE_CLIENT_ID"), flush=True)
     print("AI tutor: %s" % ("ready (%s)" % TUTOR_MODEL if tutor_ready() else "OFF - add ANTHROPIC_API_KEY to .env"))
     try:
         server.serve_forever()

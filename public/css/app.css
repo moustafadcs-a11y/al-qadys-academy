@@ -418,3 +418,13 @@ body.guest .nav { display: none; }
   .t-created { box-shadow: none; border: 0; }
 }
 .course-card.c4 { border-top-color: var(--navy); }
+
+/* Google sign-in and approval */
+.gbtn { display: flex; justify-content: center; min-height: 44px; color: var(--muted); font-size: .88rem; }
+.login-or { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: .82rem; margin: 6px 0 0; }
+.login-or::before, .login-or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.login-wait { padding: 12px 14px; border-radius: 10px; background: var(--gold-soft); color: #5e430d; font-size: .92rem; text-align: left; }
+.ttable td .tag { margin-left: 8px; }
+.t-approve { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin: 12px 0; }
+.t-approve input[type=text] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; align-self: start; }
+@media (max-width: 720px) { .t-approve { grid-template-columns: 1fr; } }

@@ -12,5 +12,9 @@ services:
         sync: false
       - key: TEACHER_PASSWORD
         sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: TEACHER_EMAILS
+        sync: false
       - key: ANTHROPIC_API_KEY
         sync: false

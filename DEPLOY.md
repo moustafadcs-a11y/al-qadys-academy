@@ -132,3 +132,42 @@ git push
 - **Student progress is stored on the server** (see step 5), so a student sees the same
   progress on any device after logging in.
 - **Keep the repository private** if you do not want others to copy your lessons.
+
+## 6. Sign in with Google (Gmail)
+
+Students can press "Sign in with Google" in place of typing a code, and you can open the
+teacher page with your own Gmail. Anyone may sign in, but a new student sees no lessons
+until you approve them on the teacher page and choose their class and courses.
+
+**A. Create a Google client ID (free, about ten minutes).**
+
+1. Go to console.cloud.google.com and sign in with your Gmail.
+2. Create a project (any name, for example "AlQady Academy").
+3. Open **APIs & Services**, then **OAuth consent screen**. Choose **External**, fill in the
+   app name and your email, save, and then **publish** the app so that any Google account
+   can sign in. Only the basic "email" and "profile" information is requested.
+4. Open **Credentials**, choose **Create credentials**, then **OAuth client ID**, with the
+   application type **Web application**.
+5. Under **Authorised JavaScript origins**, add your site's address exactly, with no path
+   and no slash at the end: `https://al-qadys-academy.onrender.com`
+6. Create it and copy the **Client ID**. It ends in `.apps.googleusercontent.com`. You do
+   not need the client secret.
+
+**B. Tell the app (Render, Environment).** Add two settings and save:
+
+- `GOOGLE_CLIENT_ID`: the client ID you copied.
+- `TEACHER_EMAILS`: your own Gmail address. For several teachers, separate with commas.
+
+**C. Use it.**
+
+- You: open `/#/teacher` and press "Sign in with Google".
+- Students: press "Sign in with Google" on the login page. The first time, they are told
+  that their account is waiting for approval.
+- You: on the teacher page, waiting students appear at the top with a "Waiting" label.
+  Press **Approve**, choose the class and courses, and they can sign in.
+
+Personal codes still work alongside Google. Approved Google students also have a code in
+the table, which they can use on a device where they are not signed in to Google.
+
+The app stores each Google student's name and email address. As with codes, this data is
+erased at each restart unless you have added the permanent disk from step 5.
