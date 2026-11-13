@@ -361,3 +361,15 @@ main { padding-bottom: 48px; }
   .match { grid-template-columns: 1fr; }
   .tab { padding: 11px 12px; }
 }
+
+/* academy photos: home banner and welcome screen */
+.hero.photo { background: linear-gradient(90deg, rgba(15, 26, 51, .94) 0%, rgba(15, 26, 51, .82) 45%, rgba(15, 26, 51, .35) 100%), url(/img/campus.jpg) center 30% / cover no-repeat; min-height: 380px; display: flex; flex-direction: column; justify-content: center; }
+.hero.photo::after { display: none; }
+.welcome { position: fixed; inset: 0; z-index: 200; background: #0f1a33; display: flex; align-items: center; justify-content: center; }
+.welcome .enter { all: unset; cursor: pointer; display: block; height: 100%; max-width: 100%; }
+.welcome img { display: block; height: 100dvh; width: auto; max-width: 100vw; object-fit: contain; object-position: center; }
+.welcome .enter:focus-visible { outline: 3px solid #e0b04a; outline-offset: -6px; }
+.welcome .skip { position: absolute; top: 14px; right: 14px; padding: 7px 14px; border-radius: 999px; border: 0; background: rgba(15, 26, 51, .78); color: #fff; font-size: .86rem; font-weight: 600; cursor: pointer; }
+@media (max-width: 720px) {
+  .hero.photo { background: linear-gradient(180deg, rgba(15, 26, 51, .86), rgba(15, 26, 51, .93)), url(/img/campus.jpg) 62% center / cover no-repeat; min-height: 0; }
+}

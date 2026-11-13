@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""English Classes app server.
+"""AlQady's Academy: English classes app server.
 
 Serves the student web app, checks access codes, and runs the AI tutor.
 
@@ -527,7 +527,7 @@ def main():
         return print(new_code_text())   # a fresh code to paste into the ACCESS_CODES setting
     secret()
     server = ThreadingHTTPServer((HOST, PORT), Handler)
-    print("English Classes is running at http://localhost:%d" % PORT, flush=True)
+    print("AlQady's Academy is running at http://localhost:%d" % PORT, flush=True)
     print("Access codes: %d" % len(read_codes()), flush=True)
     print("AI tutor: %s" % ("ready (%s)" % TUTOR_MODEL if tutor_ready() else "OFF - add ANTHROPIC_API_KEY to .env"))
     try:

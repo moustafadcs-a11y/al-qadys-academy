@@ -1,4 +1,4 @@
-# Builds the English Classes app for any hosting provider that runs containers.
+# Builds the AlQady's Academy app for any hosting provider that runs containers.
 FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .

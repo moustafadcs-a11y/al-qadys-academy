@@ -1,4 +1,4 @@
-# English Classes
+# AlQady's Academy: English Classes
 
 Lessons, a source library and exam-style practice for Year 9 and Year 10
 (OxfordAQA International GCSE English Language 9270 and English as a Second Language 9280).

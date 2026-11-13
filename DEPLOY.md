@@ -1,4 +1,4 @@
-# Putting English Classes online
+# Putting AlQady's Academy online
 
 This gives the app a permanent `https` address that students can open from any device.
 You need two free accounts: **GitHub** (stores the app's files) and a **hosting provider**
@@ -28,7 +28,7 @@ computer in `data/codes.json` are not uploaded.
 ## 2. Put the files on GitHub
 
 1. Create an account at github.com and make a new **private** repository called
-   `english-classes`. Do not add a README.
+   `al-qadys-academy`. Do not add a README.
 2. In the project folder, run these one at a time (replace YOUR-NAME):
 
 ```bash
@@ -40,11 +40,11 @@ git add .
 ```
 
 ```bash
-git commit -m "English Classes app"
+git commit -m "AlQady's Academy app"
 ```
 
 ```bash
-git remote add origin https://github.com/YOUR-NAME/english-classes.git
+git remote add origin https://github.com/YOUR-NAME/al-qadys-academy.git
 ```
 
 ```bash
@@ -56,12 +56,12 @@ Your `.env` file, your access codes and the `.venv` folder are left out automati
 ## 3. Start the app on Render
 
 1. Create an account at render.com and connect it to GitHub.
-2. Choose **New**, then **Blueprint**, and pick the `english-classes` repository.
+2. Choose **New**, then **Blueprint**, and pick the `al-qadys-academy` repository.
 3. Render asks for two values:
    - `ACCESS_CODES`: paste the line from step 1.
    - `ANTHROPIC_API_KEY`: your key for the AI tutor. Leave it empty to run without the tutor.
 4. Press **Apply**. After a few minutes Render shows the app's address, for example
-   `https://english-classes.onrender.com`. That is the link to give students.
+   `https://al-qadys-academy.onrender.com`. That is the link to give students.
 
 `SECRET_KEY` is created for you. On another provider, set these yourself:
 `ACCESS_CODES`, `SECRET_KEY` (any long random text), and optionally `ANTHROPIC_API_KEY`.

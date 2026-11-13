@@ -256,8 +256,8 @@
         h('h3', null, title), h('p', null, text));
 
     return h('div', null,
-      h('section', { class: 'hero' },
-        h('p', { class: 'eyebrow' }, 'Year 9 · Year 10 · OxfordAQA 9270 and 9280'),
+      h('section', { class: 'hero photo' },
+        h('p', { class: 'eyebrow' }, "AlQady's Academy · Year 9 · Year 10 · OxfordAQA 9270 and 9280"),
         h('h1', null, 'English lessons, organised lesson by lesson'),
         h('p', null, 'Every lesson practises reading, listening, speaking and writing with activities you can check straight away. Enter your class code to open extra practice and an AI tutor for each lesson.'),
         h('div', { class: 'hero-actions' },
@@ -1125,6 +1125,24 @@
     lastPath = path;
   }
 
+  // Welcome screen with the academy photo, shown on the first visit on this device.
+  function showWelcome() {
+    if (store.get('ec.welcomed', false) || location.hash.length > 2) return;
+    const close = () => {
+      store.set('ec.welcomed', true);
+      screen.remove();
+      document.removeEventListener('keydown', onKey);
+    };
+    const onKey = (e) => { if (e.key === 'Escape') close(); };
+    const enter = h('button', { class: 'enter', type: 'button', 'aria-label': "Welcome to AlQady's Academy. Learn. Excel. Inspire. Get started", onclick: close },
+      h('img', { src: '/img/welcome.jpg', alt: '' }));
+    const screen = h('div', { class: 'welcome', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Welcome' },
+      enter, h('button', { class: 'skip', type: 'button', onclick: close }, 'Skip'));
+    document.body.append(screen);
+    document.addEventListener('keydown', onKey);
+    enter.focus();
+  }
+
   async function start() {
     const content = await api('/api/content');
     if (!content.ok) {
@@ -1141,6 +1159,7 @@
     renderAccess();
     window.addEventListener('hashchange', route);
     route();
+    showWelcome();
   }
 
   start();

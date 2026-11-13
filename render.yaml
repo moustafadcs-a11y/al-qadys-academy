@@ -1,7 +1,7 @@
 # Blueprint for Render (render.com). Other providers can use the Dockerfile directly.
 services:
   - type: web
-    name: english-classes
+    name: al-qadys-academy
     runtime: docker
     plan: free
     healthCheckPath: /api/content

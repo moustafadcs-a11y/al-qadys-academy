@@ -1,5 +1,5 @@
 #!/bin/bash
-# Double-click this file to start English Classes.
+# Double-click this file to start AlQady's Academy.
 cd "$(dirname "$0")" || exit 1
 if [ ! -x .venv/bin/python ]; then
   echo "Setting up for the first time (about a minute)..."
