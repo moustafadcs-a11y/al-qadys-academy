@@ -189,7 +189,7 @@
   async function loadContent() {
     state.loadError = false;
     const content = await api('/api/content');
-    if (content.status === 401) {
+    if (content.status === 401 || (content.ok && content.data.locked)) {
       state.token = null; store.set('ec.token', null);
       state.session = { unlocked: false }; state.ready = false;
       return;

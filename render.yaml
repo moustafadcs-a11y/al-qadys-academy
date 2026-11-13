@@ -4,11 +4,13 @@ services:
     name: al-qadys-academy
     runtime: docker
     plan: free
-    healthCheckPath: /api/content
+    healthCheckPath: /healthz
     envVars:
       - key: SECRET_KEY
         generateValue: true
       - key: ACCESS_CODES
+        sync: false
+      - key: TEACHER_PASSWORD
         sync: false
       - key: ANTHROPIC_API_KEY
         sync: false
