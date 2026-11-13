@@ -28,9 +28,10 @@ def write_unit(course, filename, unit_id, title, description, lessons):
     unit = {"id": unit_id, "title": title, "description": description, "lessons": []}
     extras = {}
     for d in lessons:
+        book = {"book": {"section": d["sec"], "pages": d["pp"], "task": d["task"]}} if "sec" in d else {}
         unit["lessons"].append({
             "id": d["id"], "title": d["t"], "summary": d["s"], "minutes": d.get("m", 50),
-            "book": {"section": d["sec"], "pages": d["pp"], "task": d["task"]},
+            **book,
             "objectives": d["obj"],
             "notes": [{"heading": h, "body": b} for h, b in d["notes"]],
             "vocab": [{"term": t, "meaning": m} for t, m in d["vocab"]],
@@ -41,7 +42,7 @@ def write_unit(course, filename, unit_id, title, description, lessons):
         extra = {
             "check": [_check(c) for c in d["check"]],
             "listening": {"title": d["listen"][0], "text": d["listen"][1],
-                          "questions": [{"q": q, "options": list(o)} for q, o in d["listen"][2]]},
+                          "questions": [_check(item) for item in d["listen"][2]]},
             "speaking": {"prompt": d["speak"][0], "points": d["speak"][1], "starters": d["speak"][2]},
         }
         if d.get("out"):

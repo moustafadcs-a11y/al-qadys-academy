@@ -373,3 +373,48 @@ main { padding-bottom: 48px; }
 @media (max-width: 720px) {
   .hero.photo { background: linear-gradient(180deg, rgba(15, 26, 51, .86), rgba(15, 26, 51, .93)), url(/img/campus.jpg) 62% center / cover no-repeat; min-height: 0; }
 }
+
+/* login and teacher page */
+body.guest .nav { display: none; }
+.chip .who { max-width: 34vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.login { max-width: 420px; margin: 7vh auto 0; }
+.login-card { padding: 30px 28px; display: grid; gap: 10px; text-align: center; }
+.login-card h1 { font-size: 1.7rem; }
+.login-mark { width: 54px; height: 54px; margin: 0 auto 4px; border-radius: 13px; background: var(--navy); color: #fff; display: grid; place-items: center; font: 700 1.5rem var(--serif); box-shadow: inset 0 -4px 0 #e0b04a; }
+.login-tag { color: var(--muted); margin-bottom: 8px; }
+.login-card label, .t-form label, .t-label { display: block; text-align: left; font-size: .8rem; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 6px 0 4px; }
+.login-card input, .t-form input[type=text], .t-form textarea { width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+.login-card input { text-align: center; font-size: 1.1rem; letter-spacing: .06em; }
+.login-card .err, .teacher .err { color: var(--red); font-size: .9rem; min-height: 1.3em; }
+.login-card .btn { justify-content: center; }
+.login-help { color: var(--muted); font-size: .86rem; margin-top: 6px; }
+.login-foot { text-align: center; margin-top: 16px; font-size: .88rem; }
+.t-form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 10px; }
+.t-form textarea { min-height: 150px; }
+.t-form .checks label { margin: 0; font-size: .95rem; font-weight: 400; letter-spacing: 0; color: var(--ink); display: flex; }
+.t-label { margin-top: 14px; }
+.t-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 12px; }
+.t-bar h2 { margin: 0 auto 0 0; }
+.t-bar select { width: auto; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+.t-scroll { overflow-x: auto; }
+.ttable { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.ttable th { text-align: left; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+.ttable td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.ttable .num { text-align: right; font-variant-numeric: tabular-nums; }
+.ttable code { font: 600 .88rem ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--paper); padding: 2px 6px; border-radius: 6px; white-space: nowrap; }
+.ttable tr.off td { color: var(--muted); }
+.ttable tr.off .tag { margin-left: 8px; }
+.t-name { font: inherit; font-weight: 700; color: var(--navy); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+.t-actions { display: inline-flex; gap: 6px; white-space: nowrap; }
+.btn.danger { color: var(--red); }
+.t-muted { color: var(--muted); font-size: .86rem; }
+.t-detail > td { background: var(--paper); padding: 14px 16px; }
+.ttable.inner { background: #fff; border-radius: 10px; margin-top: 8px; }
+.t-created { border-color: #e0b04a; }
+.teacher .panel { margin-top: 18px; }
+@media (max-width: 720px) { .t-form { grid-template-columns: 1fr; } }
+@media print {
+  .topbar, .footer, .teacher > :not(.t-created), .t-created .q-foot { display: none !important; }
+  .t-created { box-shadow: none; border: 0; }
+}
+.course-card.c4 { border-top-color: var(--navy); }

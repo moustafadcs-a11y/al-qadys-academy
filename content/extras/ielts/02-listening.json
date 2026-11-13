@@ -1,0 +1,306 @@
+{
+  "ielts-l1": {
+    "check": [
+      {
+        "q": "What is the usual question type in Part 1?",
+        "options": [
+          "Form or note completion",
+          "Matching headings",
+          "Essay"
+        ]
+      },
+      {
+        "q": "The form already prints 'pm' after the gap. What should you write for 'half past six in the evening'?",
+        "options": [
+          "6.30",
+          "6.30 pm",
+          "half past six pm"
+        ]
+      },
+      {
+        "q": "The first answer you hear is always the correct one.",
+        "tf": false,
+        "why": "Speakers often correct themselves; the first item can be a distractor."
+      },
+      {
+        "q": "Type the answer: the speaker says 'D-A-double L-A-S'.",
+        "gap": [
+          "dallas"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Booking a swimming course",
+      "text": "Receptionist: Riverside Pool, good afternoon.\nCaller: Hello, I would like to book the adult swimming course, please.\nReceptionist: Of course. Can I take your name?\nCaller: Laila Farouk. That is F-A-R-O-U-K.\nReceptionist: Thank you. We have classes on Tuesday or Thursday evenings.\nCaller: Tuesday, please. Oh, no, sorry, I work late on Tuesdays. Thursday.\nReceptionist: Thursday it is. The class starts at seven thirty.\nCaller: And how much is it?\nReceptionist: Ten lessons come to sixty pounds, and you pay at your first class.\nCaller: Sixty. That is fine. Thank you.",
+      "questions": [
+        {
+          "q": "Type the caller's surname.",
+          "gap": [
+            "farouk"
+          ]
+        },
+        {
+          "q": "Which day does she finally choose?",
+          "options": [
+            "Thursday",
+            "Tuesday",
+            "Saturday"
+          ]
+        },
+        {
+          "q": "Type the cost of ten lessons, as a number only.",
+          "gap": [
+            "60",
+            "sixty"
+          ]
+        },
+        {
+          "q": "What time does the class start?",
+          "options": [
+            "7.30",
+            "7.13",
+            "6.30"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Spell your full name and give your date of birth, phone number and address clearly, as if to a receptionist.",
+      "points": [
+        "Say each letter clearly; use 'double' for repeated letters",
+        "Group phone digits in threes or fours",
+        "Check: could someone write it down first time?"
+      ],
+      "starters": [
+        "My surname is spelt…",
+        "That is double…",
+        "My number is…"
+      ]
+    }
+  },
+  "ielts-l2": {
+    "check": [
+      {
+        "q": "In multiple choice, the wrong options are usually…",
+        "options": [
+          "mentioned but rejected or irrelevant",
+          "never mentioned",
+          "longer than the right one"
+        ]
+      },
+      {
+        "q": "Which word signals that the speaker is moving to a new point?",
+        "options": [
+          "Finally",
+          "Opposite",
+          "Because"
+        ]
+      },
+      {
+        "q": "On a map question, answers come in the order of the speaker's route.",
+        "tf": true
+      },
+      {
+        "q": "The correct answer usually repeats the exact words of the option.",
+        "tf": false,
+        "why": "It is usually paraphrased."
+      }
+    ],
+    "listening": {
+      "title": "Welcome to the sports centre",
+      "text": "Welcome to Eastfield Sports Centre. Let me tell you how to find your way around. As you come in through the main entrance, the reception desk is directly in front of you. The cafe is on your left, next to the stairs. If you walk past reception and continue to the far end of the corridor, you will find the swimming pool. The changing rooms are just before the pool, on the right. The gym is upstairs, opposite the dance studio. Finally, please note that the car park closes at ten, although the centre itself stays open until eleven.",
+      "questions": [
+        {
+          "q": "Where is the cafe?",
+          "options": [
+            "On the left, next to the stairs",
+            "Upstairs, opposite the studio",
+            "At the far end of the corridor"
+          ]
+        },
+        {
+          "q": "What is at the far end of the corridor?",
+          "options": [
+            "The swimming pool",
+            "The gym",
+            "Reception"
+          ]
+        },
+        {
+          "q": "What time does the car park close?",
+          "options": [
+            "Ten",
+            "Eleven",
+            "Nine"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a visitor directions around a building you know well.",
+      "points": [
+        "Start from the entrance",
+        "Use: opposite, next to, at the far end, just past",
+        "Finish with one piece of practical information"
+      ],
+      "starters": [
+        "As you come in, …",
+        "If you continue to the far end, …",
+        "Finally, please note that…"
+      ]
+    }
+  },
+  "ielts-l3": {
+    "check": [
+      {
+        "q": "What do the students finally decide?",
+        "options": [
+          "To find more people to answer",
+          "To add more questions",
+          "To change the analysis"
+        ]
+      },
+      {
+        "q": "'I see what you mean, but…' signals…",
+        "options": [
+          "polite disagreement",
+          "strong agreement",
+          "a change of topic"
+        ]
+      },
+      {
+        "q": "In Part 3, the first suggestion is usually the final decision.",
+        "tf": false,
+        "why": "Suggestions are often rejected; listen for what the speakers agree."
+      },
+      {
+        "q": "Type the word: the latest time for handing in work is the ___.",
+        "gap": [
+          "deadline"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Planning a presentation",
+      "text": "Tutor: So, how is the presentation coming along?\nMaya: We have chosen the topic: plastic in the oceans.\nKarim: Although I am starting to think it is too broad.\nTutor: I would agree with Karim. Could you narrow it?\nMaya: We could focus on one country.\nKarim: Or one product. Plastic bottles, say.\nMaya: Actually, that is better. Everyone uses them.\nTutor: Good. And who is presenting?\nKarim: Maya will introduce it, and I will do the data.\nTutor: Fine. Remember the deadline is the ninth, not the nineteenth.",
+      "questions": [
+        {
+          "q": "What is wrong with the first topic?",
+          "options": [
+            "It is too broad",
+            "It is too difficult",
+            "It has been done before"
+          ]
+        },
+        {
+          "q": "What do they decide to focus on?",
+          "options": [
+            "Plastic bottles",
+            "One country",
+            "Fishing nets"
+          ]
+        },
+        {
+          "q": "When is the deadline?",
+          "options": [
+            "The ninth",
+            "The nineteenth",
+            "The ninetieth"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Discuss with a partner (or take both parts yourself) which of two topics to choose for a class presentation.",
+      "points": [
+        "Suggest one idea and give a reason",
+        "Disagree politely with one point",
+        "Reach and state a decision"
+      ],
+      "starters": [
+        "How about…?",
+        "I see what you mean, but…",
+        "So we are agreed: …"
+      ]
+    }
+  },
+  "ielts-l4": {
+    "check": [
+      {
+        "q": "How many speakers are there in Part 4?",
+        "options": [
+          "One",
+          "Two",
+          "Up to four"
+        ]
+      },
+      {
+        "q": "The note says 'fewer ______ are used'. The answer must be…",
+        "options": [
+          "a plural noun",
+          "an adjective",
+          "a verb"
+        ]
+      },
+      {
+        "q": "You need to have studied the subject of the lecture.",
+        "tf": false,
+        "why": "All the information you need is in the recording."
+      },
+      {
+        "q": "Type the word: a result of something is a ___.",
+        "gap": [
+          "consequence",
+          "result"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Lecture extract: urban bees",
+      "text": "Today I want to look at a surprising success story: bees in cities. First of all, why do they do so well? One reason is temperature. Cities are typically two to three degrees warmer than the surrounding countryside, which gives bees a longer season. Secondly, city gardens and parks contain a wide range of flowers, far wider than a single field of wheat. And thirdly, fewer pesticides are used in towns than on farms. Turning now to the problems. Bees need safe places for nesting, and these are scarce. There is also evidence that air pollution weakens their sense of smell, which they rely on to find food.",
+      "questions": [
+        {
+          "q": "Type one word: cities are two to three ___ warmer.",
+          "gap": [
+            "degrees"
+          ]
+        },
+        {
+          "q": "Type one word: fewer ___ are used in towns than on farms.",
+          "gap": [
+            "pesticides"
+          ]
+        },
+        {
+          "q": "What does air pollution weaken?",
+          "options": [
+            "The bees' sense of smell",
+            "The bees' wings",
+            "The flowers"
+          ]
+        },
+        {
+          "q": "Which phrase introduced the problems?",
+          "options": [
+            "Turning now to",
+            "First of all",
+            "Secondly"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a one-minute mini-lecture on a topic you know well, using signposts.",
+      "points": [
+        "An opening that states the topic",
+        "Two or three points, each signposted",
+        "A closing summary"
+      ],
+      "starters": [
+        "Today I want to look at…",
+        "Turning now to…",
+        "To sum up, …"
+      ]
+    }
+  }
+}

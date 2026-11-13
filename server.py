@@ -9,13 +9,16 @@ Serves the student web app, checks access codes, and runs the AI tutor.
     .venv/bin/python server.py newcode              print a fresh code (for a hosted app's ACCESS_CODES)
 """
 import base64
+import contextlib
 import datetime
 import hashlib
 import hmac
 import json
 import mimetypes
 import os
+import re
 import secrets
+import sqlite3
 import sys
 import threading
 import time
@@ -60,6 +63,9 @@ DATA = Path(os.environ.get("DATA_DIR") or ROOT / "data")
 CODES_FILE = DATA / "codes.json"
 SECRET_FILE = DATA / "secret.key"
 TRUST_PROXY = os.environ.get("TRUST_PROXY", "") == "1"
+DB_FILE = DATA / "academy.db"                                  # students and their progress
+TEACHER_PASSWORD = os.environ.get("TEACHER_PASSWORD", "")    # opens the teacher page
+TEACHER_HOURS = 12
 
 
 # ---------------------------------------------------------------- content
@@ -80,7 +86,7 @@ def load_courses():
             for lesson in unit["lessons"]:
                 lesson.update(extras.get(lesson["id"], {}))
         courses.append(course)
-    order = {"year9": 0, "y10-9270": 1, "y10-9280": 2}
+    order = {"year9": 0, "y10-9270": 1, "y10-9280": 2, "ielts": 3}
     courses.sort(key=lambda c: order.get(c["id"], 99))
     return courses
 
@@ -99,9 +105,9 @@ def find_lesson(lesson_id):
     return None
 
 
-def public_courses():
-    """Course data without the locked practice answers."""
-    courses = load_courses()
+def public_courses(entry):
+    """Course data this code may see, without the locked practice answers."""
+    courses = [c for c in load_courses() if code_allows(entry, c["id"])]
     for _, _, lesson in all_lessons(courses):
         lesson["practiceCount"] = len(lesson.get("practice", []))
         lesson.pop("practice", None)
@@ -123,9 +129,41 @@ def env_codes():
     return codes
 
 
+@contextlib.contextmanager
+def database():
+    """Open the students database, creating it on first use."""
+    DATA.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(str(DB_FILE), timeout=10)
+    conn.row_factory = sqlite3.Row
+    try:
+        conn.execute("CREATE TABLE IF NOT EXISTS students (code TEXT PRIMARY KEY, name TEXT, class TEXT, "
+                     "courses TEXT, active INTEGER DEFAULT 1, created TEXT, last_seen TEXT)")
+        conn.execute("CREATE TABLE IF NOT EXISTS progress (code TEXT, lesson TEXT, done INTEGER DEFAULT 0, "
+                     "r INTEGER DEFAULT 0, l INTEGER DEFAULT 0, s INTEGER DEFAULT 0, w INTEGER DEFAULT 0, "
+                     "read_right INTEGER, read_total INTEGER, listen_right INTEGER, listen_total INTEGER, "
+                     "updated TEXT, PRIMARY KEY (code, lesson))")
+        yield conn
+        conn.commit()
+    finally:
+        conn.close()
+
+
+def now_text():
+    return datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+
+
+def student_codes():
+    """Personal codes created on the teacher page."""
+    with database() as conn:
+        rows = conn.execute("SELECT * FROM students").fetchall()
+    return [{"code": r["code"], "label": r["name"], "class": r["class"] or "",
+             "courses": [c for c in (r["courses"] or "*").split(",") if c] or ["*"],
+             "expires": None, "active": bool(r["active"]), "student": True} for r in rows]
+
+
 def read_codes():
     saved = json.loads(CODES_FILE.read_text(encoding="utf-8")) if CODES_FILE.exists() else []
-    return saved + env_codes()
+    return saved + env_codes() + student_codes()
 
 
 def write_codes(codes):
@@ -168,26 +206,53 @@ def secret():
     return SECRET_FILE.read_text(encoding="utf-8").strip().encode()
 
 
-def make_token(entry):
-    payload = {"c": normalise(entry["code"]), "x": int(time.time()) + TOKEN_DAYS * 86400}
+def sign(payload):
     body = base64.urlsafe_b64encode(json.dumps(payload).encode()).decode().rstrip("=")
     sig = hmac.new(secret(), body.encode(), hashlib.sha256).hexdigest()
     return body + "." + sig
 
 
-def read_token(token):
-    """Return the live code entry for a token, or None."""
+def unsign(token):
+    """Return the payload of a valid, unexpired token, or None."""
     try:
         body, sig = token.split(".", 1)
         good = hmac.new(secret(), body.encode(), hashlib.sha256).hexdigest()
         if not hmac.compare_digest(sig, good):
             return None
         payload = json.loads(base64.urlsafe_b64decode(body + "=" * (-len(body) % 4)))
-        if payload["x"] < time.time():
-            return None
-        return lookup_code(payload["c"])  # re-checked so a code can be switched off
+        return payload if payload["x"] >= time.time() else None
     except Exception:
         return None
+
+
+def make_token(entry):
+    return sign({"c": normalise(entry["code"]), "x": int(time.time()) + TOKEN_DAYS * 86400})
+
+
+def read_token(token):
+    """Return the live code entry for a token, or None."""
+    payload = unsign(token)
+    if not payload or "c" not in payload:
+        return None
+    return lookup_code(payload["c"])  # re-checked so a code can be switched off
+
+
+def password_mark():
+    return hashlib.sha256(("teacher:" + TEACHER_PASSWORD).encode()).hexdigest()[:16]
+
+
+def make_teacher_token():
+    return sign({"t": password_mark(), "x": int(time.time()) + TEACHER_HOURS * 3600})
+
+
+def is_teacher(token):
+    payload = unsign(token)
+    return bool(TEACHER_PASSWORD and payload and hmac.compare_digest(str(payload.get("t", "")), password_mark()))
+
+
+def user_id(entry):
+    """A short id for this code, so one device can keep different students' work apart."""
+    return hashlib.sha256(("user:" + normalise(entry["code"])).encode()).hexdigest()[:12]
 
 
 _lock = threading.Lock()
@@ -216,6 +281,136 @@ def use_tutor_allowance(entry):
             return False
         _tutor_usage[key] = used + 1
         return True
+
+
+# ---------------------------------------------------------------- progress
+
+LESSON_ID = re.compile(r"^[a-z0-9-]{1,48}$")
+_lesson_cache = {"at": 0, "index": {}}
+
+
+def lesson_index():
+    """lesson id -> (course id, course name, lesson title), refreshed every minute."""
+    if time.time() - _lesson_cache["at"] > 60:
+        index = {}
+        for course, _, lesson in all_lessons(load_courses()):
+            name = course["title"] if course["title"].startswith(course["year"]) else course["year"] + " " + course["title"]
+            index[lesson["id"]] = (course["id"], name, lesson["title"])
+        _lesson_cache.update(at=time.time(), index=index)
+    return _lesson_cache["index"]
+
+
+def progress_for(code):
+    with database() as conn:
+        rows = conn.execute("SELECT * FROM progress WHERE code = ?", (normalise(code),)).fetchall()
+    return {r["lesson"]: {"done": bool(r["done"]), "r": bool(r["r"]), "l": bool(r["l"]), "s": bool(r["s"]),
+                          "w": bool(r["w"])} for r in rows}
+
+
+def save_progress(entry, data):
+    lesson = str(data.get("lesson", ""))
+    if not LESSON_ID.match(lesson) or lesson not in lesson_index():
+        return False
+    code = normalise(entry["code"])
+    changes = {}
+    if isinstance(data.get("done"), bool):
+        changes["done"] = int(data["done"])
+    if data.get("skill") in ("r", "l", "s", "w"):
+        changes[data["skill"]] = 1
+    score = data.get("score")
+    if isinstance(score, dict) and score.get("kind") in ("read", "listen"):
+        try:
+            right, total = int(score["right"]), int(score["total"])
+        except (KeyError, TypeError, ValueError):
+            right = total = -1
+        if 0 <= right <= total <= 50 and total > 0:
+            changes[score["kind"] + "_right"] = right
+            changes[score["kind"] + "_total"] = total
+    if not changes:
+        return False
+    changes["updated"] = now_text()
+    with database() as conn:
+        conn.execute("INSERT OR IGNORE INTO progress (code, lesson) VALUES (?, ?)", (code, lesson))
+        conn.execute("UPDATE progress SET %s WHERE code = ? AND lesson = ?" % ", ".join(k + " = ?" for k in changes),
+                     list(changes.values()) + [code, lesson])
+        conn.execute("UPDATE students SET last_seen = ? WHERE code = ?", (changes["updated"], entry["code"]))
+    return True
+
+
+def percent(right, total):
+    return round(100 * right / total) if total else None
+
+
+def teacher_overview():
+    courses = load_courses()
+    with database() as conn:
+        students = conn.execute("SELECT * FROM students ORDER BY class, name").fetchall()
+        rows = conn.execute("SELECT * FROM progress").fetchall()
+    by_code = {}
+    for r in rows:
+        by_code.setdefault(r["code"], []).append(r)
+
+    def stats(code):
+        mine = by_code.get(normalise(code), [])
+        return {
+            "started": len(mine),
+            "done": sum(1 for r in mine if r["done"]),
+            "skills": sum(r["r"] + r["l"] + r["s"] + r["w"] for r in mine),
+            "reading": percent(sum(r["read_right"] or 0 for r in mine), sum(r["read_total"] or 0 for r in mine)),
+            "listening": percent(sum(r["listen_right"] or 0 for r in mine), sum(r["listen_total"] or 0 for r in mine)),
+            "lastWork": max([r["updated"] or "" for r in mine] or [""]),
+        }
+
+    people = [dict(code=s["code"], name=s["name"], group=s["class"] or "", courses=(s["courses"] or "*").split(","),
+                   active=bool(s["active"]), created=s["created"], lastSeen=s["last_seen"] or "", kind="student",
+                   **stats(s["code"])) for s in students]
+    shared = [c for c in read_codes() if not c.get("student")]
+    people += [dict(code=c["code"], name=c.get("label", "Class code"), group="Shared class codes",
+                    courses=c.get("courses") or ["*"], active=c.get("active", True), created="", lastSeen="",
+                    kind="shared", **stats(c["code"])) for c in shared]
+    return {
+        "courses": [{"id": c["id"], "name": lesson_index() and (c["title"] if c["title"].startswith(c["year"]) else c["year"] + " " + c["title"]),
+                     "lessons": sum(len(u["lessons"]) for u in c["units"])} for c in courses],
+        "students": people,
+        "saved": bool(os.environ.get("DATA_DIR")) or not os.environ.get("RENDER"),
+    }
+
+
+def teacher_student(code):
+    index = lesson_index()
+    with database() as conn:
+        rows = conn.execute("SELECT * FROM progress WHERE code = ? ORDER BY updated DESC", (normalise(code),)).fetchall()
+    out = []
+    for r in rows:
+        if r["lesson"] not in index:
+            continue
+        _, course, title = index[r["lesson"]]
+        out.append({"lesson": r["lesson"], "title": title, "course": course, "done": bool(r["done"]),
+                    "r": bool(r["r"]), "l": bool(r["l"]), "s": bool(r["s"]), "w": bool(r["w"]),
+                    "reading": "%d/%d" % (r["read_right"], r["read_total"]) if r["read_total"] else "",
+                    "listening": "%d/%d" % (r["listen_right"], r["listen_total"]) if r["listen_total"] else "",
+                    "updated": r["updated"] or ""})
+    return out
+
+
+def add_students(names, group, courses):
+    valid = {c["id"] for c in load_courses()}
+    courses = [c for c in courses if c in valid] or ["*"]
+    taken = {normalise(c["code"]) for c in read_codes()}
+    created = []
+    with database() as conn:
+        for name in names[:200]:
+            name = " ".join(str(name).split())[:60]
+            if not name:
+                continue
+            code = new_code_text()
+            while normalise(code) in taken:
+                code = new_code_text()
+            taken.add(normalise(code))
+            conn.execute("INSERT INTO students (code, name, class, courses, active, created) VALUES (?, ?, ?, ?, 1, ?)",
+                         (code, name, group, ",".join(courses), now_text()))
+            created.append({"name": name, "code": code})
+    return created
 
 
 # ---------------------------------------------------------------- AI tutor
@@ -373,7 +568,9 @@ class Handler(BaseHTTPRequestHandler):
     def describe(self, entry):
         return {
             "unlocked": True,
+            "id": user_id(entry),
             "label": entry.get("label", ""),
+            "group": entry.get("class", ""),
             "courses": entry.get("courses") or ["*"],
             "tutorReady": tutor_ready(),
         }
@@ -382,7 +579,22 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlparse(self.path)
         if url.path == "/api/content":
-            return self.send_json(200, {"courses": public_courses()})
+            entry = self.session()
+            if not entry:
+                return self.send_json(401, {"error": "Log in with your code to open the lessons."})
+            if entry.get("student"):
+                with database() as conn:
+                    conn.execute("UPDATE students SET last_seen = ? WHERE code = ?", (now_text(), entry["code"]))
+            return self.send_json(200, {"courses": public_courses(entry)})
+        if url.path == "/api/progress":
+            entry = self.session()
+            if not entry:
+                return self.send_json(401, {"error": "Log in first."})
+            return self.send_json(200, {"lessons": progress_for(entry["code"])})
+        if url.path == "/api/teacher/overview":
+            return self.teacher() and self.send_json(200, teacher_overview())
+        if url.path == "/api/teacher/student":
+            return self.teacher() and self.send_json(200, {"lessons": teacher_student(parse_qs(url.query).get("code", [""])[0])})
         if url.path == "/api/session":
             entry = self.session()
             return self.send_json(200, self.describe(entry) if entry else {"unlocked": False})
@@ -398,13 +610,66 @@ class Handler(BaseHTTPRequestHandler):
             return self.post_unlock()
         if url.path == "/api/tutor":
             return self.post_tutor()
+        if url.path == "/api/progress":
+            entry = self.session()
+            if not entry:
+                return self.send_json(401, {"error": "Log in first."})
+            return self.send_json(200, {"saved": save_progress(entry, self.read_json())})
+        if url.path == "/api/teacher/login":
+            return self.post_teacher_login()
+        if url.path == "/api/teacher/students":
+            if not self.teacher():
+                return
+            data = self.read_json()
+            names = data.get("names") if isinstance(data.get("names"), list) else []
+            courses = data.get("courses") if isinstance(data.get("courses"), list) else []
+            group = " ".join(str(data.get("group", "")).split())[:40]
+            created = add_students(names, group, [str(c) for c in courses])
+            if not created:
+                return self.send_json(400, {"error": "Type at least one student name."})
+            return self.send_json(200, {"created": created})
+        if url.path == "/api/teacher/student":
+            if not self.teacher():
+                return
+            data = self.read_json()
+            code = str(data.get("code", ""))
+            with database() as conn:
+                if data.get("remove") is True:
+                    conn.execute("DELETE FROM students WHERE code = ?", (code,))
+                    conn.execute("DELETE FROM progress WHERE code = ?", (normalise(code),))
+                elif isinstance(data.get("active"), bool):
+                    conn.execute("UPDATE students SET active = ? WHERE code = ?", (int(data["active"]), code))
+            return self.send_json(200, {"ok": True})
         return self.send_json(404, {"error": "Not found"})
 
-    def post_unlock(self):
-        address = self.client_address[0]
+    def address(self):
         forwarded = self.headers.get("X-Forwarded-For", "")
         if TRUST_PROXY and forwarded:
-            address = forwarded.split(",")[0].strip()[:64]
+            return forwarded.split(",")[0].strip()[:64]
+        return self.client_address[0]
+
+    def teacher(self):
+        """True when the request carries a valid teacher token; otherwise sends the error."""
+        header = self.headers.get("Authorization", "")
+        if header.startswith("Bearer ") and is_teacher(header[7:].strip()):
+            return True
+        self.send_json(401, {"error": "Log in to the teacher page again."})
+        return False
+
+    def post_teacher_login(self):
+        if not TEACHER_PASSWORD:
+            return self.send_json(503, {"error": "The teacher page is not set up yet. Add TEACHER_PASSWORD to the app's settings."})
+        address = "teacher:" + self.address()
+        if too_many_attempts(address):
+            return self.send_json(429, {"error": "Too many tries. Please wait ten minutes and try again."})
+        given = str(self.read_json().get("password", ""))
+        if not hmac.compare_digest(given.encode(), TEACHER_PASSWORD.encode()):
+            record_attempt(address)
+            return self.send_json(401, {"error": "That password is not right."})
+        return self.send_json(200, {"token": make_teacher_token()})
+
+    def post_unlock(self):
+        address = self.address()
         if too_many_attempts(address):
             return self.send_json(429, {"error": "Too many tries. Please wait ten minutes and try again."})
         entry = lookup_code(self.read_json().get("code", ""))
@@ -502,7 +767,7 @@ def cli_addcode(args):
     unknown = [c for c in courses if c not in valid]
     if unknown:
         sys.exit("Unknown course: %s. Use one of: %s" % (", ".join(unknown), ", ".join(sorted(valid))))
-    codes = [c for c in read_codes() if not c.get("fromEnv")]
+    codes = [c for c in read_codes() if not c.get("fromEnv") and not c.get("student")]
     entry = {"code": new_code_text(), "label": label, "courses": courses, "expires": None, "active": True}
     codes.append(entry)
     write_codes(codes)
@@ -529,6 +794,7 @@ def main():
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print("AlQady's Academy is running at http://localhost:%d" % PORT, flush=True)
     print("Access codes: %d" % len(read_codes()), flush=True)
+    print("Teacher page: %s" % ("ready" if TEACHER_PASSWORD else "OFF - add TEACHER_PASSWORD"), flush=True)
     print("AI tutor: %s" % ("ready (%s)" % TUTOR_MODEL if tutor_ready() else "OFF - add ANTHROPIC_API_KEY to .env"))
     try:
         server.serve_forever()

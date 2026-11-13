@@ -1,0 +1,305 @@
+{
+  "ielts-r1": {
+    "check": [
+      {
+        "q": "How long should you spend on each passage?",
+        "options": [
+          "About 20 minutes",
+          "About 30 minutes",
+          "About 10 minutes"
+        ]
+      },
+      {
+        "q": "Which country began the revival of sleeper trains?",
+        "options": [
+          "Austria",
+          "Germany",
+          "France"
+        ]
+      },
+      {
+        "q": "You get extra time at the end to transfer your Reading answers.",
+        "tf": false,
+        "why": "There is no transfer time in Reading: write answers as you go."
+      },
+      {
+        "q": "Reading quickly for the general idea is called…",
+        "options": [
+          "skimming",
+          "scanning",
+          "proofreading"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Reading tips from an examiner",
+      "text": "The commonest mistake in the Reading paper is not a language mistake at all. It is spending twenty-eight minutes on the first passage. Candidates read every word, twice, and then arrive at passage three, which is the hardest, with eleven minutes left. My advice is simple. Wear a watch, or use the clock on screen. Give yourself seventeen minutes for the first passage, twenty for the second and twenty-three for the third. And when a question refuses to give up its answer, guess, put a star beside it and move on. A guess has a chance. A blank has none.",
+      "questions": [
+        {
+          "q": "What is the commonest mistake?",
+          "options": [
+            "Spending too long on the first passage",
+            "Misspelling answers",
+            "Reading too fast"
+          ]
+        },
+        {
+          "q": "How long does the speaker allow for the third passage?",
+          "options": [
+            "Twenty-three minutes",
+            "Seventeen minutes",
+            "Eleven minutes"
+          ]
+        },
+        {
+          "q": "What should you do with a very hard question?",
+          "options": [
+            "Guess, mark it and move on",
+            "Leave it blank",
+            "Reread the whole passage"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Summarise the passage 'The return of the night train' in one minute.",
+      "points": [
+        "The decline and the revival",
+        "Two reasons for the comeback",
+        "One problem that remains"
+      ],
+      "starters": [
+        "The passage describes how…",
+        "There are several reasons: …",
+        "However, …"
+      ]
+    }
+  },
+  "ielts-r2": {
+    "check": [
+      {
+        "q": "The text does not mention the information at all. The answer is…",
+        "options": [
+          "Not Given",
+          "False",
+          "True"
+        ]
+      },
+      {
+        "q": "Should you use your own knowledge of the topic?",
+        "options": [
+          "No, only the passage",
+          "Yes, if you are sure",
+          "Only for Not Given"
+        ]
+      },
+      {
+        "q": "What do honeyguides eat from the nest?",
+        "options": [
+          "Wax",
+          "Honey",
+          "Bees"
+        ]
+      },
+      {
+        "q": "The statement says 'all'; the passage says 'most'. The answer is probably True.",
+        "tf": false,
+        "why": "A changed qualifying word usually makes the statement False."
+      }
+    ],
+    "listening": {
+      "title": "Explaining 'Not Given'",
+      "text": "Students tell me that Not Given is the hardest answer, and I understand why. Your brain wants to be helpful. It fills gaps. If a passage says the scientist was born in Poland and worked in France, your brain adds that she spoke French. Probably she did. But the passage did not say so, and in this exam 'probably' is Not Given. Here is my test. Imagine a lawyer asks you: where exactly does the text say that? If you can point to a sentence, it is True or False. If you find yourself saying 'well, it must be', the answer is Not Given.",
+      "questions": [
+        {
+          "q": "Why is Not Given difficult, according to the speaker?",
+          "options": [
+            "The brain fills gaps with likely ideas",
+            "The passages are too long",
+            "The statements are in a different order"
+          ]
+        },
+        {
+          "q": "In the example, where did the scientist work?",
+          "options": [
+            "France",
+            "Poland",
+            "England"
+          ]
+        },
+        {
+          "q": "If you think 'well, it must be', the answer is…",
+          "options": [
+            "Not Given",
+            "True",
+            "False"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Explain to a classmate the difference between False and Not Given, with an example.",
+      "points": [
+        "A clear definition of each",
+        "One example sentence from any text",
+        "The 'point to the sentence' test"
+      ],
+      "starters": [
+        "False means that the text…",
+        "Not Given means that…",
+        "For example, if the passage says…"
+      ]
+    }
+  },
+  "ielts-r3": {
+    "check": [
+      {
+        "q": "A heading should match…",
+        "options": [
+          "the main idea of the whole paragraph",
+          "one interesting detail",
+          "the first word of the paragraph"
+        ]
+      },
+      {
+        "q": "Which paragraph describes spaced repetition?",
+        "options": [
+          "D",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "q": "In matching information, the answers come in the order of the passage.",
+        "tf": false,
+        "why": "They can come in any order."
+      },
+      {
+        "q": "Type the word: finding the answer by removing wrong options is called ___.",
+        "gap": [
+          "elimination"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "A study skills talk",
+      "text": "Let me give you the single most useful study technique I know, and it costs nothing. It is called spaced repetition. When you learn something new, review it the same evening. Then review it two days later, then a week later, then a month later. Each time, do not reread your notes. Close the book and test yourself: write down everything you remember, and only then check. It feels harder than rereading, and that is exactly why it works. Students who study this way remember about twice as much after a month.",
+      "questions": [
+        {
+          "q": "What is the technique called?",
+          "options": [
+            "Spaced repetition",
+            "Speed reading",
+            "Mind mapping"
+          ]
+        },
+        {
+          "q": "What should you do at each review?",
+          "options": [
+            "Test yourself before checking",
+            "Reread your notes",
+            "Copy the notes out again"
+          ]
+        },
+        {
+          "q": "When is the first review?",
+          "options": [
+            "The same evening",
+            "Two days later",
+            "A week later"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe how you revise for exams and say whether your method is effective.",
+      "points": [
+        "What you do",
+        "How well it works",
+        "One change suggested by the passage"
+      ],
+      "starters": [
+        "When I revise, I usually…",
+        "The problem with this is…",
+        "It might be better to…"
+      ]
+    }
+  },
+  "ielts-r4": {
+    "check": [
+      {
+        "q": "In a summary completion task, the words you write must…",
+        "options": [
+          "come from the passage unchanged",
+          "be your own synonyms",
+          "be longer than the limit"
+        ]
+      },
+      {
+        "q": "What was salt exchanged for in Timbuktu?",
+        "options": [
+          "Gold",
+          "Camels",
+          "Fish"
+        ]
+      },
+      {
+        "q": "The instruction says NO MORE THAN TWO WORDS. Is 'the salt roads' acceptable?",
+        "options": [
+          "No",
+          "Yes"
+        ],
+        "why": "It has three words."
+      },
+      {
+        "q": "Type the word from the passage that completes this: 'the word ___ is said to derive from payment in salt'.",
+        "gap": [
+          "salary"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Checking your answers",
+      "text": "Before you leave a completion task, do three ten-second checks. One: count the words. If the limit is two, your answer has one or two words, never three. Two: read the whole sentence with your answer in it. Does it sound like English? If you have written 'a expensive', something is wrong. Three: look back at the passage and compare the spelling letter by letter. You are copying, not remembering, so there is no excuse for a spelling mistake. These three checks take half a minute and, in my experience, save two or three marks on every paper.",
+      "questions": [
+        {
+          "q": "How many checks does the speaker recommend?",
+          "options": [
+            "Three",
+            "Two",
+            "Ten"
+          ]
+        },
+        {
+          "q": "Why is there 'no excuse' for a spelling mistake?",
+          "options": [
+            "You are copying from the passage",
+            "The words are easy",
+            "Spelling is not marked"
+          ]
+        },
+        {
+          "q": "How many marks can the checks save?",
+          "options": [
+            "Two or three",
+            "Ten",
+            "Half a mark"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Explain why salt was so important in the past, using information from the passage.",
+      "points": [
+        "Its use in preserving food",
+        "Trade and taxes",
+        "Why it lost its value"
+      ],
+      "starters": [
+        "In the past, salt was…",
+        "As a result, governments…",
+        "Nowadays, however, …"
+      ]
+    }
+  }
+}

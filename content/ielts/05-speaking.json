@@ -1,0 +1,299 @@
+{
+  "id": "ielts-speaking",
+  "title": "Speaking",
+  "description": "The three parts of the Speaking test, with model answers, recording practice and the four marking criteria.",
+  "lessons": [
+    {
+      "id": "ielts-sp1",
+      "title": "Speaking Part 1: the interview",
+      "summary": "Start the Speaking test well with answers that are natural, extended and accurate.",
+      "minutes": 40,
+      "objectives": [
+        "Describe the format and marking of the Speaking test",
+        "Extend Part 1 answers to two or three sentences",
+        "Avoid memorised answers"
+      ],
+      "notes": [
+        {
+          "heading": "The test",
+          "body": "A face-to-face interview with an examiner, 11 to 14 minutes, recorded. Part 1: introduction and questions on familiar topics, 4 to 5 minutes. Part 2: a talk of 1 to 2 minutes after 1 minute of preparation. Part 3: a discussion of 4 to 5 minutes. The same test is used for Academic and General Training."
+        },
+        {
+          "heading": "Four criteria, equally weighted",
+          "body": "Fluency and Coherence: speaking at length without long pauses, in a logical order. Lexical Resource: range and precision of vocabulary. Grammatical Range and Accuracy. Pronunciation: being easy to understand, with natural stress and intonation. Your accent is not marked."
+        },
+        {
+          "heading": "Answer, then add",
+          "body": "Part 1 questions are simple ('Do you like cooking?'). A one-word answer shows nothing. Use: direct answer, a reason, an example or detail. Two or three sentences is ideal; a speech is not."
+        },
+        {
+          "heading": "Do not memorise",
+          "body": "Examiners are trained to spot rehearsed answers and will change the topic. Prepare ideas and vocabulary for common topics (home, work or study, free time, food, weather), not scripts."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "fluency",
+          "meaning": "the ability to speak smoothly without long pauses"
+        },
+        {
+          "term": "intonation",
+          "meaning": "the rise and fall of the voice"
+        },
+        {
+          "term": "rehearsed",
+          "meaning": "practised and learned by heart"
+        },
+        {
+          "term": "to extend",
+          "meaning": "to make longer"
+        }
+      ],
+      "source": {
+        "title": "Three answers to one question",
+        "type": "Worked example: Speaking Part 1",
+        "attribution": "Original companion text written for this course",
+        "text": "EXAMINER: Do you enjoy cooking?\n\nANSWER A\nYes.\n\nANSWER B\nYes, I do. Cooking is a very enjoyable and relaxing activity which brings many benefits to people's physical and mental health in modern society.\n\nANSWER C\nI do, actually, though I only really have time at weekends. During the week it is usually something quick, like pasta, but on Saturdays I like to try something new. Last week I attempted my grandmother's lamb recipe. It was not as good as hers, but nobody complained.\n\nWHY C IS BEST\nAnswer A gives the examiner nothing to assess. Answer B sounds memorised: it could be about any hobby, and nobody talks like that. Answer C answers directly, adds a contrast ('though'), gives detail and a recent example, and uses natural spoken phrases ('actually', 'something quick'). It also shows a range of tenses without trying to."
+      },
+      "questions": [
+        {
+          "q": "Explain what is wrong with Answers A and B.",
+          "marks": 4,
+          "guidance": [
+            "A is too short: nothing to assess",
+            "B sounds memorised and general",
+            "B uses formal written language unsuited to conversation",
+            "Neither gives personal detail"
+          ]
+        },
+        {
+          "q": "Which features of Answer C would help the candidate's score on each of the four criteria?",
+          "marks": 4,
+          "guidance": [
+            "Fluency and Coherence: extended, logically ordered",
+            "Lexical Resource: natural phrases such as 'something quick'",
+            "Grammar: present, past and comparison ('not as good as')",
+            "Pronunciation: natural phrasing would allow stress and intonation"
+          ]
+        },
+        {
+          "q": "Write out, then say aloud, extended answers to three Part 1 questions: 'Where do you live?' 'Do you prefer mornings or evenings?' 'How often do you use public transport?' This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Each answer: direct reply, reason, detail or example",
+            "Two or three sentences each",
+            "Natural spoken language, not written style",
+            "At least two different tenses across the answers"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Extend this answer: 'Do you like reading?' 'Yes, I like it.'",
+          "marks": 3,
+          "model": "Yes, I do, especially before I go to sleep. At the moment I am reading a detective novel my sister lent me, and I keep staying up later than I should to find out what happens."
+        },
+        {
+          "q": "Which is marked: your accent or how easy you are to understand?",
+          "marks": 1,
+          "model": "How easy you are to understand, including stress and intonation. Your accent itself is not marked."
+        }
+      ]
+    },
+    {
+      "id": "ielts-sp2",
+      "title": "Speaking Part 2: the long turn",
+      "summary": "Use one minute of preparation to speak for two full minutes on a cue card.",
+      "minutes": 45,
+      "objectives": [
+        "Make useful notes in one minute",
+        "Organise a two-minute talk",
+        "Keep going when you run out of ideas"
+      ],
+      "notes": [
+        {
+          "heading": "What happens",
+          "body": "The examiner gives you a card with a topic and three or four prompts, a pencil and paper. You have one minute to prepare, then you speak for one to two minutes. The examiner will stop you at two minutes: that is normal, not a bad sign."
+        },
+        {
+          "heading": "One minute of notes",
+          "body": "Do not write sentences. Write five or six key words: one per prompt, plus one feeling and one detail. Glance at them while you speak. The prompts are there to help; you do not have to follow them in order, but covering them gives your talk a shape."
+        },
+        {
+          "heading": "Fill two minutes",
+          "body": "Most candidates stop at fifty seconds. To extend: describe the scene with the senses; tell the story of one particular occasion; compare then and now; say how you felt and why; say what you would do differently."
+        },
+        {
+          "heading": "If you dry up",
+          "body": "Do not stop and wait. Use a bridge: 'Another thing I remember is', 'Thinking about it now', 'What struck me most was'. A short pause is fine. Correct yourself briefly if you make a mistake and carry on."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "cue card",
+          "meaning": "the card that gives the Part 2 topic"
+        },
+        {
+          "term": "prompt",
+          "meaning": "a short instruction on the card"
+        },
+        {
+          "term": "to dry up",
+          "meaning": "to stop speaking because you cannot think what to say"
+        },
+        {
+          "term": "bridge",
+          "meaning": "a phrase that links one part of a talk to the next"
+        }
+      ],
+      "source": {
+        "title": "A cue card, notes and a model talk",
+        "type": "Worked example: Speaking Part 2",
+        "attribution": "Original companion text written for this course",
+        "text": "THE CARD\nDescribe a teacher who influenced you.\nYou should say:\n- who the teacher was\n- what they taught\n- what they were like\nand explain why they influenced you.\n\nONE-MINUTE NOTES\nMr Sabry / physics / Year 9 / tall, quiet, chalk on jacket / failed test, stayed after / 'show me your thinking' / now want engineering\n\nMODEL TALK\nI would like to talk about Mr Sabry, who taught me physics when I was about fourteen. He was a tall, rather quiet man who always seemed to have chalk on his jacket, and at first I found him a little frightening.\n\nWhat changed my mind was one particular afternoon. I had failed a test quite badly, and I expected him to be angry. Instead, he asked me to stay behind, gave me a blank sheet of paper and said, 'Do not show me the answer. Show me your thinking.' We went through the problem line by line, and he found the exact point where I had gone wrong.\n\nThinking about it now, that was the first time a teacher had been interested in how I thought, not just in whether I was right. I started to enjoy the subject, and my marks improved a great deal.\n\nHe influenced me because he made a difficult subject feel like a puzzle I was able to solve. It is largely because of him that I am hoping to study engineering."
+      },
+      "questions": [
+        {
+          "q": "Match each part of the model talk to the prompts on the card. Is every prompt covered?",
+          "marks": 4,
+          "guidance": [
+            "Paragraph 1: who he was, what he taught, what he was like",
+            "Paragraphs 2 and 3: one occasion told as a story",
+            "Paragraph 4: why he influenced the speaker",
+            "All four prompts are covered"
+          ]
+        },
+        {
+          "q": "Which techniques does the speaker use to extend the talk to two minutes?",
+          "marks": 4,
+          "guidance": [
+            "Physical description: tall, quiet, chalk on his jacket",
+            "A story of one particular occasion, with direct speech",
+            "A bridge and reflection: 'Thinking about it now'",
+            "The effect on the present: wanting to study engineering"
+          ]
+        },
+        {
+          "q": "Prepare notes in one minute, then record yourself for two minutes: 'Describe a place you visited that you would like to go back to. Say where it is, when you went, what you did there, and explain why you would like to return.' This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Fluency and Coherence: speaks for close to two minutes, clear order",
+            "Lexical Resource: descriptive vocabulary, some less common words",
+            "Grammatical Range and Accuracy: past tenses, 'would like to'",
+            "Pronunciation: clear, with natural stress"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write one-minute notes (key words only) for: 'Describe a present you gave someone.'",
+          "marks": 3,
+          "model": "sister / 18th birthday / second-hand camera / saved 3 months / wrapped in newspaper / she cried / still uses it"
+        },
+        {
+          "q": "Write two bridge phrases you could use when you run out of things to say.",
+          "marks": 2,
+          "model": "'Another thing I remember is…' and 'What struck me most was…'"
+        }
+      ]
+    },
+    {
+      "id": "ielts-sp3",
+      "title": "Speaking Part 3: discussion, and sounding fluent",
+      "summary": "Give developed, balanced answers to abstract questions, and improve fluency and pronunciation.",
+      "minutes": 45,
+      "objectives": [
+        "Structure a Part 3 answer: opinion, reason, example, other side",
+        "Buy thinking time naturally",
+        "Use stress and chunking to sound clearer"
+      ],
+      "notes": [
+        {
+          "heading": "What Part 3 is",
+          "body": "The examiner asks more abstract questions linked to your Part 2 topic: not 'your teacher' but 'What makes a good teacher?' or 'How has education changed?' This is where bands 7 and above are won, because it tests whether you can discuss ideas."
+        },
+        {
+          "heading": "Build the answer",
+          "body": "Opinion, reason, example, and often the other side: 'I think… because… For instance… Having said that…'. Speak about people in general, not only yourself. Four or five sentences is about right."
+        },
+        {
+          "heading": "Thinking time",
+          "body": "It is natural to need a moment. Say so in English: 'That is an interesting question', 'I have never really thought about that, but', 'It depends what you mean by'. Do not use the same filler every time, and never go silent."
+        },
+        {
+          "heading": "Sounding clear",
+          "body": "Speak in chunks of meaning with a slight pause between them, and stress the words that carry information. Speed is not fluency. If the examiner asks 'Why?', it is not a criticism: they are giving you the chance to show more."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "abstract",
+          "meaning": "about ideas, not particular people or things"
+        },
+        {
+          "term": "filler",
+          "meaning": "a word or phrase used to gain thinking time"
+        },
+        {
+          "term": "chunk",
+          "meaning": "a group of words spoken together as one unit"
+        },
+        {
+          "term": "to speculate",
+          "meaning": "to say what might happen or be true"
+        }
+      ],
+      "source": {
+        "title": "One question, two answers",
+        "type": "Worked example: Speaking Part 3",
+        "attribution": "Original companion text written for this course",
+        "text": "EXAMINER: Do you think teachers will be replaced by technology in the future?\n\nANSWER A\nNo, I do not think so. Teachers are important. My teacher was very good.\n\nANSWER B\nThat is an interesting question. I think it is unlikely, at least for younger children, because teaching is not only about passing on information. A good teacher notices when a student is confused or upset, and software is still very poor at that. Having said that, technology will probably take over some tasks, such as marking and giving extra practice, which would leave teachers more time for the human side of the job. So I would say the role will change, but it will not disappear.\n\nWHY B IS STRONGER\nAnswer A states an opinion and stops, then drifts back to personal experience. Answer B buys a moment to think, gives an opinion with a limit ('at least for younger children'), a reason, an example, the other side ('Having said that'), a speculation ('will probably') and a conclusion. It is general, balanced and organised: exactly what Part 3 is testing."
+      },
+      "questions": [
+        {
+          "q": "Label each part of Answer B: thinking time, opinion, reason, example, other side, conclusion.",
+          "marks": 6,
+          "guidance": [
+            "Thinking time: 'That is an interesting question.'",
+            "Opinion: 'I think it is unlikely, at least for younger children'",
+            "Reason: teaching is more than information",
+            "Example: noticing a confused or upset student",
+            "Other side: 'Having said that, technology will probably…'",
+            "Conclusion: 'the role will change, but it will not disappear'"
+          ]
+        },
+        {
+          "q": "Which words and phrases in Answer B show the speaker speculating and being careful not to overstate?",
+          "marks": 3,
+          "guidance": [
+            "'unlikely', 'at least for'",
+            "'will probably', 'would leave'",
+            "'I would say'"
+          ]
+        },
+        {
+          "q": "Record answers to these three Part 3 questions, about 40 seconds each: 'Why do some people find it hard to learn languages?' 'Is it better to study alone or in a group?' 'How might schools be different in fifty years?' This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Fluency and Coherence: developed answers with clear structure",
+            "Lexical Resource: abstract vocabulary, careful language",
+            "Grammatical Range and Accuracy: conditionals, comparatives, future forms",
+            "Pronunciation: chunking and stress make the answer easy to follow"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write a developed answer (four sentences) to: 'Should children be given homework?'",
+          "marks": 4,
+          "model": "I think a small amount is useful, because it gives children the chance to practise alone what they learned in class. For example, ten minutes of reading every evening makes a real difference over a year. Having said that, too much homework can leave young children exhausted and resentful. So I would say it should be short and clearly linked to the lesson."
+        },
+        {
+          "q": "Give three different phrases for gaining thinking time.",
+          "marks": 3,
+          "model": "'That is an interesting question.' 'I have never really thought about that, but…' 'It depends what you mean by…'"
+        }
+      ]
+    }
+  ]
+}

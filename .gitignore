@@ -5,3 +5,4 @@ __pycache__/
 data/codes.json
 .claude/
 .DS_Store
+data/academy.db*

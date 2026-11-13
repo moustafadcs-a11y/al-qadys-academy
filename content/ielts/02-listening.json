@@ -1,0 +1,392 @@
+{
+  "id": "ielts-listening",
+  "title": "Listening",
+  "description": "The four parts of the Listening paper: question types, common traps and practice with audio.",
+  "lessons": [
+    {
+      "id": "ielts-l1",
+      "title": "Listening Part 1: forms, names and numbers",
+      "summary": "Collect easy marks in the everyday conversation by predicting answers and writing them accurately.",
+      "minutes": 45,
+      "objectives": [
+        "Predict the kind of answer each gap needs",
+        "Write names, numbers, dates and addresses accurately",
+        "Recognise when a speaker corrects information"
+      ],
+      "notes": [
+        {
+          "heading": "What Part 1 is",
+          "body": "A conversation between two people in an everyday situation, such as booking a course or reporting a lost item. The questions are usually form or note completion. These are the most accessible ten marks in the test: aim for nine or ten."
+        },
+        {
+          "heading": "Predict before you listen",
+          "body": "Use the time before the recording to read the form. For each gap decide: is it a name, a number, a date, a price, a place? Notice the word limit, for example 'ONE WORD AND/OR A NUMBER'. Go over the limit and the answer is wrong even if you understood."
+        },
+        {
+          "heading": "Spelling and numbers",
+          "body": "Names are usually spelt out: know the alphabet instantly, including 'double T'. Practise telephone numbers, 'fifteen' against 'fifty', dates, postcodes and prices. A misspelt answer earns no mark."
+        },
+        {
+          "heading": "The correction trap",
+          "body": "Speakers often change their mind: 'Tuesday... no, sorry, Thursday.' The first thing you hear is frequently a distractor. Keep listening until the speaker has settled on an answer."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "distractor",
+          "meaning": "wrong information that sounds like the answer"
+        },
+        {
+          "term": "word limit",
+          "meaning": "the maximum number of words allowed in an answer"
+        },
+        {
+          "term": "to spell out",
+          "meaning": "to say the letters of a word one by one"
+        },
+        {
+          "term": "surname",
+          "meaning": "family name"
+        }
+      ],
+      "source": {
+        "title": "Example form and how to attack it",
+        "type": "Listening guide: worked example",
+        "attribution": "Original companion text written for this course",
+        "text": "SWIMMING COURSE: BOOKING FORM\n\nName: Laila (1) ______\nAge group: (2) ______\nPreferred day: (3) ______\nStart time: (4) ______ pm\nCost for ten lessons: (5) ______ pounds\n\nBEFORE YOU LISTEN\n\nGap 1 follows a first name, so it is a surname and will probably be spelt out. Gap 2 is a category such as 'adult' or 'beginner'. Gap 3 is a day of the week: listen for a change of mind. Gap 4 is a time, and 'pm' is already printed, so write only the number. Gap 5 is a price, and 'pounds' is printed, so again write only the number.\n\nWHAT THE SPEAKERS ACTUALLY SAY\n\nThe words on the form will not be repeated exactly. The form says 'Cost for ten lessons'; the speaker may say 'the full course comes to'. Train yourself to listen for the meaning, with the form as your map."
+      },
+      "questions": [
+        {
+          "q": "For each of the five gaps on the booking form, say what kind of answer is needed and one trap to expect.",
+          "marks": 5,
+          "guidance": [
+            "1: surname, spelt out; double letters",
+            "2: category word",
+            "3: day; speaker may change it",
+            "4: number only, because 'pm' is printed",
+            "5: number only; fifteen and fifty sound alike"
+          ]
+        },
+        {
+          "q": "Why might a candidate who understood the whole recording still lose marks in Part 1?",
+          "marks": 3,
+          "guidance": [
+            "Spelling mistakes",
+            "Exceeding the word limit or repeating printed words",
+            "Writing the distractor instead of the corrected answer"
+          ]
+        },
+        {
+          "q": "Write a five-gap form for a real situation (joining a gym, renting a bicycle) and a short conversation that contains one correction.",
+          "marks": 6,
+          "guidance": [
+            "Gaps need different answer types",
+            "Conversation paraphrases the form's wording",
+            "One distractor that is corrected",
+            "Answers fit a word limit"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write these as you would on the answer sheet: (a) 'fourteenth of March' (b) 'double seven, oh, three, nine' (c) 'M-A-C-K-E-N-Z-I-E'.",
+          "marks": 3,
+          "model": "(a) 14 March (b) 77039 (c) Mackenzie"
+        },
+        {
+          "q": "The instruction says ONE WORD AND/OR A NUMBER. Which answers are allowed? (a) 25 pounds (b) the library (c) 9 Park (d) blue car",
+          "marks": 2,
+          "model": "(a) and (c) are allowed: one word and a number. (b) and (d) have two words, so they are wrong."
+        }
+      ]
+    },
+    {
+      "id": "ielts-l2",
+      "title": "Listening Part 2: talks, multiple choice and maps",
+      "summary": "Follow one speaker giving practical information, and handle multiple choice and map labelling.",
+      "minutes": 45,
+      "objectives": [
+        "Follow a talk by using the questions as a map",
+        "Eliminate wrong options in multiple choice",
+        "Follow directions on a plan or map"
+      ],
+      "notes": [
+        {
+          "heading": "What Part 2 is",
+          "body": "One speaker gives information about a place or event: a tour guide, a radio announcement, a welcome talk. Expect multiple choice, matching, and labelling a map or plan."
+        },
+        {
+          "heading": "Multiple choice",
+          "body": "All the options are usually mentioned. The wrong ones are mentioned and then rejected, or are true but do not answer the question. Underline the key words in the question, and expect the answer to be paraphrased, not repeated."
+        },
+        {
+          "heading": "Maps and plans",
+          "body": "Before listening, find the starting point and note what is already labelled. Know the language of position: opposite, next to, at the far end, on your left as you enter, just past, in the corner. Answers come in the order of the speaker's route."
+        },
+        {
+          "heading": "Keep moving",
+          "body": "If you miss an answer, guess and move on at once. Staying on a lost question costs you the next two as well. Signpost words such as 'now', 'moving on' and 'finally' tell you a new question has started."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to paraphrase",
+          "meaning": "to say the same thing in different words"
+        },
+        {
+          "term": "to eliminate",
+          "meaning": "to remove a wrong option"
+        },
+        {
+          "term": "signpost",
+          "meaning": "a word or phrase that shows where a talk is going"
+        },
+        {
+          "term": "opposite",
+          "meaning": "facing; on the other side"
+        }
+      ],
+      "source": {
+        "title": "How multiple-choice traps work",
+        "type": "Listening guide: worked example",
+        "attribution": "Original companion text written for this course",
+        "text": "QUESTION\nWhy has the museum changed its opening hours?\nA to save money on staffing\nB because of building work\nC to allow school visits in the morning\n\nWHAT THE SPEAKER SAYS\n'Some of you will have noticed that we now open at eleven, not nine. I know people assume this is about cutting costs, but in fact our staffing is unchanged. And although the roof repairs were noisy, they finished in March. The real reason is that local schools asked for quiet mornings, when classes can use the galleries before the public arrives.'\n\nWHAT HAPPENED\nAll three options were mentioned. A was raised and denied ('in fact our staffing is unchanged'). B was true in the past but is finished. C is the answer, and notice that the speaker never said 'school visits': she said 'classes can use the galleries'.\n\nThe lesson: do not choose an option because you heard its words. Choose it because its meaning matches."
+      },
+      "questions": [
+        {
+          "q": "Explain why options A and B are wrong, quoting the words that reject them.",
+          "marks": 4,
+          "guidance": [
+            "A is denied: 'in fact our staffing is unchanged'",
+            "B is finished: 'they finished in March'",
+            "Both are mentioned to distract",
+            "Reference to the speaker's words"
+          ]
+        },
+        {
+          "q": "How is the correct answer paraphrased in the recording?",
+          "marks": 2,
+          "guidance": [
+            "'school visits' becomes 'local schools… classes can use the galleries'",
+            "'in the morning' becomes 'quiet mornings… before the public arrives'"
+          ]
+        },
+        {
+          "q": "Describe the route from your school entrance to the library, using at least five position phrases, as a Part 2 speaker would.",
+          "marks": 6,
+          "guidance": [
+            "A clear starting point",
+            "Five or more position phrases used accurately",
+            "Places mentioned in the order of the route",
+            "Signpost words between stages"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Match each phrase to its meaning: (a) at the far end (b) just past (c) opposite. Meanings: facing; immediately after; at the most distant point.",
+          "marks": 3,
+          "model": "(a) at the most distant point (b) immediately after (c) facing"
+        },
+        {
+          "q": "You missed question 14. What should you do?",
+          "marks": 2,
+          "model": "Write a quick guess, then read question 15 and listen for the next signpost. Never go back while the recording is playing."
+        }
+      ]
+    },
+    {
+      "id": "ielts-l3",
+      "title": "Listening Part 3: academic discussions",
+      "summary": "Follow two or three speakers discussing their studies, and track who thinks what.",
+      "minutes": 45,
+      "objectives": [
+        "Identify each speaker and their opinion",
+        "Recognise agreement, disagreement and doubt",
+        "Handle matching questions"
+      ],
+      "notes": [
+        {
+          "heading": "What Part 3 is",
+          "body": "A discussion between up to four people in an educational setting: students planning a project, or a student and a tutor. It is faster and less predictable than Parts 1 and 2. This is where many candidates drop from band 7 to band 6."
+        },
+        {
+          "heading": "Who thinks what",
+          "body": "Questions often ask what a speaker decides, suggests or feels. Learn the voices in the first seconds. Note that an opinion offered by one speaker may be rejected by another: the answer is what they finally agree."
+        },
+        {
+          "heading": "The language of opinion",
+          "body": "Agreement: exactly, that is a good point, I am with you. Polite disagreement: I am not sure about that, I see what you mean, but. Doubt: I suppose so, possibly. Change of mind: actually, come to think of it."
+        },
+        {
+          "heading": "Matching questions",
+          "body": "You match a list of items (for example, parts of an assignment) to a list of options (for example, comments). The items are heard in order; the options are not. Read the options first and think of other ways each could be said."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "tutor",
+          "meaning": "a university teacher who guides a small group"
+        },
+        {
+          "term": "to reject",
+          "meaning": "to refuse to accept an idea"
+        },
+        {
+          "term": "sample",
+          "meaning": "the group of people studied in research"
+        },
+        {
+          "term": "deadline",
+          "meaning": "the latest time by which work must be handed in"
+        }
+      ],
+      "source": {
+        "title": "Reading the speakers' attitudes",
+        "type": "Listening guide: worked example",
+        "attribution": "Original companion text written for this course",
+        "text": "QUESTION\nWhat do the students decide to do about their survey?\nA increase the number of questions\nB find more people to answer it\nC change the way they analyse the results\n\nWHAT THEY SAY\nOmar: I think we need more questions. Twelve is not much.\nSara: I see what you mean, but people stopped answering after question eight. If anything, it is too long.\nOmar: True. So the problem is not the questions.\nSara: The problem is that only fifteen people replied. Nobody will take our results seriously.\nOmar: Fair point. Shall we ask the second-years as well?\nSara: Exactly what I was thinking.\n\nWHAT HAPPENED\nOmar suggests A. Sara rejects it politely ('I see what you mean, but') and Omar gives way ('True'). Sara raises the real problem, Omar proposes a solution, and Sara agrees ('Exactly'). The decision is B, though neither speaker says 'find more people': they say 'ask the second-years as well'."
+      },
+      "questions": [
+        {
+          "q": "Trace the discussion: who suggests what, and which phrases show agreement or disagreement?",
+          "marks": 6,
+          "guidance": [
+            "Omar suggests more questions",
+            "Sara disagrees politely: 'I see what you mean, but'",
+            "Omar concedes: 'True', 'Fair point'",
+            "Sara agrees with the final idea: 'Exactly'",
+            "The decision is the idea both accept"
+          ]
+        },
+        {
+          "q": "Why is option A a strong distractor?",
+          "marks": 2,
+          "guidance": [
+            "It is the first idea mentioned",
+            "Its exact words ('more questions') are heard"
+          ]
+        },
+        {
+          "q": "Write a short discussion between two students choosing a topic for a presentation. Include one rejected idea and one agreed decision.",
+          "marks": 6,
+          "guidance": [
+            "Two clear voices",
+            "A suggestion that is politely rejected",
+            "Phrases of agreement, disagreement and doubt",
+            "A final decision stated in paraphrase"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Does each phrase show agreement, disagreement or doubt? (a) 'I suppose so.' (b) 'I am with you on that.' (c) 'I am not convinced.'",
+          "marks": 3,
+          "model": "(a) doubt (b) agreement (c) disagreement"
+        },
+        {
+          "q": "In a matching task, which list do you hear in order: the numbered items or the lettered options?",
+          "marks": 1,
+          "model": "The numbered items. The lettered options can come in any order and are paraphrased."
+        }
+      ]
+    },
+    {
+      "id": "ielts-l4",
+      "title": "Listening Part 4: the lecture",
+      "summary": "Stay with a university-style talk from start to finish and complete notes accurately.",
+      "minutes": 45,
+      "objectives": [
+        "Use headings and signposts to follow a lecture",
+        "Complete notes within the word limit",
+        "Check grammar and spelling of answers"
+      ],
+      "notes": [
+        {
+          "heading": "What Part 4 is",
+          "body": "One speaker gives a talk on an academic subject. There is no pause in the middle, and all ten questions are usually note or sentence completion. You do not need subject knowledge: everything you need is said."
+        },
+        {
+          "heading": "The notes are your map",
+          "body": "Read the headings and subheadings before the recording starts. They show the structure of the lecture. Lecturers signpost: 'first of all', 'turning now to', 'one consequence of this', 'to sum up'."
+        },
+        {
+          "heading": "Fit the gap",
+          "body": "The completed note must be grammatical. If the note says 'an ______', the answer begins with a vowel sound. If it says 'two ______', the answer is plural. A missing plural -s is a lost mark."
+        },
+        {
+          "heading": "Checking time",
+          "body": "On paper you have ten minutes at the end to copy answers to the answer sheet; on computer you have two minutes to check. Use it for spelling, plurals and word limits, not for changing answers you were sure of."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "lecture",
+          "meaning": "a talk given to teach a group of students"
+        },
+        {
+          "term": "consequence",
+          "meaning": "a result of something"
+        },
+        {
+          "term": "to sum up",
+          "meaning": "to give the main points again briefly"
+        },
+        {
+          "term": "plural",
+          "meaning": "the form of a word for more than one"
+        }
+      ],
+      "source": {
+        "title": "Notes with gaps: what to predict",
+        "type": "Listening guide: worked example",
+        "attribution": "Original companion text written for this course",
+        "text": "URBAN BEES\n\nWhy bees do well in cities\n- cities are warmer than the countryside by 2 to 3 (1) ______\n- gardens offer a wide (2) ______ of flowers\n- fewer (3) ______ are used than on farms\n\nProblems\n- shortage of safe places for (4) ______\n- pollution may affect the bees' sense of (5) ______\n\nPREDICTIONS\n\n1 follows a number, so it is a unit: degrees. 2 follows 'a wide' and comes before 'of', so it is a singular noun such as 'range' or 'variety'. 3 follows 'fewer', so it must be a plural noun: chemicals or pesticides. 4 follows 'places for', so it is a noun or an -ing form: nests or nesting. 5 follows 'sense of': smell, direction or taste.\n\nYou have not heard a word yet, and you already know what to listen for."
+      },
+      "questions": [
+        {
+          "q": "For each of the five gaps, explain the grammar clue that helps you predict the answer.",
+          "marks": 5,
+          "guidance": [
+            "1: a unit after a number",
+            "2: singular noun between 'a wide' and 'of'",
+            "3: plural noun after 'fewer'",
+            "4: noun or -ing form after 'places for'",
+            "5: a noun after 'sense of'"
+          ]
+        },
+        {
+          "q": "Give three checks you should make in the final checking time.",
+          "marks": 3,
+          "guidance": [
+            "Spelling",
+            "Singular and plural endings",
+            "Word limit and whether the note is grammatical"
+          ]
+        },
+        {
+          "q": "Write lecture notes with five gaps on a topic you know, and the paragraph a lecturer would say.",
+          "marks": 6,
+          "guidance": [
+            "Headings that show structure",
+            "Gaps with clear grammar clues",
+            "The lecture paraphrases the notes",
+            "Signpost words are used"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Correct the answers so they fit: (a) 'two reason' (b) 'an bigger problem' (c) 'a wide ranges of flowers'.",
+          "marks": 3,
+          "model": "(a) two reasons (b) a bigger problem (c) a wide range of flowers"
+        },
+        {
+          "q": "Which signpost shows that the lecturer is about to give a result?",
+          "marks": 1,
+          "model": "'One consequence of this is…' (also 'as a result', 'this means that')."
+        }
+      ]
+    }
+  ]
+}

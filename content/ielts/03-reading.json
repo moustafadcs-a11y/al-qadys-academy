@@ -1,0 +1,392 @@
+{
+  "id": "ielts-reading",
+  "title": "Reading",
+  "description": "Timing and the main Academic Reading question types, each with a practice passage.",
+  "lessons": [
+    {
+      "id": "ielts-r1",
+      "title": "Reading: timing, skimming and scanning",
+      "summary": "Control the sixty minutes: read each passage for structure first, then find answers fast.",
+      "minutes": 45,
+      "objectives": [
+        "Divide the hour across three passages",
+        "Skim a passage for its structure",
+        "Scan for names, numbers and key words"
+      ],
+      "notes": [
+        {
+          "heading": "Sixty minutes, no extra time",
+          "body": "Three passages, 40 questions, 60 minutes, and no extra time to transfer answers. Allow about 20 minutes per passage, and a little less on the first, because the passages get harder. If a question takes more than a minute, guess, mark it and move on."
+        },
+        {
+          "heading": "Skim first",
+          "body": "Spend two to three minutes on the title, the first sentence of each paragraph and the final paragraph. You are building a map: what each paragraph is about. Do not try to understand every word."
+        },
+        {
+          "heading": "Then scan",
+          "body": "Take key words from the question (names, dates, numbers, technical terms) and run your eyes over the text to find them or their synonyms. Read carefully only around that point."
+        },
+        {
+          "heading": "Order helps",
+          "body": "For most question types (True/False/Not Given, sentence completion, multiple choice), answers appear in the text in the same order as the questions. Matching headings and matching information do not follow this order."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to skim",
+          "meaning": "to read quickly for the general idea"
+        },
+        {
+          "term": "to scan",
+          "meaning": "to look through a text for one piece of information"
+        },
+        {
+          "term": "synonym",
+          "meaning": "a word with the same or nearly the same meaning"
+        },
+        {
+          "term": "passage",
+          "meaning": "a text in the Reading paper"
+        }
+      ],
+      "source": {
+        "title": "The return of the night train",
+        "type": "Reading passage",
+        "attribution": "Original companion text written for this course",
+        "text": "A. In the 1990s it seemed certain that the European sleeper train would disappear. Budget airlines offered the same journeys in two hours for the price of a meal, and one overnight service after another was withdrawn. By 2016 Germany's national operator had closed its entire sleeper network.\n\nB. The revival began in Austria. The state railway, OBB, bought the German carriages nobody else wanted and relaunched them under the name Nightjet. Within three years passenger numbers had risen to 1.5 million a year, and the company ordered thirty-three new trains.\n\nC. Several factors explain the change. Concern about the carbon emissions of flying made rail travel attractive to younger passengers. Business travellers discovered that a night on a train replaced both a flight and a hotel. And social media turned the sleeper compartment into something worth photographing.\n\nD. Problems remain. Sleeper trains are expensive to run, since a carriage that carries seventy seated passengers by day holds only twenty-four in beds. Track charges vary from country to country, and few lines are free at night, when freight trains use them.\n\nE. Supporters argue that the comparison with flying is unfair, because aviation fuel is untaxed. Whether governments will change that remains to be seen."
+      },
+      "questions": [
+        {
+          "q": "Skim the passage. Write a three- or four-word label for each paragraph, A to E.",
+          "marks": 5,
+          "guidance": [
+            "A: decline of sleeper trains",
+            "B: revival begins in Austria",
+            "C: reasons for the comeback",
+            "D: continuing problems",
+            "E: the tax argument"
+          ]
+        },
+        {
+          "q": "Scan for these and write the answers: (a) the year Germany closed its sleeper network (b) annual passenger numbers for Nightjet (c) beds in a sleeper carriage.",
+          "marks": 3,
+          "guidance": [
+            "(a) 2016",
+            "(b) 1.5 million",
+            "(c) 24"
+          ]
+        },
+        {
+          "q": "Explain how you would divide your sixty minutes, and what you would do with a question you cannot answer.",
+          "marks": 4,
+          "guidance": [
+            "About 20 minutes per passage",
+            "Skim before reading the questions closely",
+            "Guess, mark and move on after about a minute",
+            "Return only if time remains; never leave blanks"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Which paragraph would you read closely to answer a question about why sleeper trains cost a lot to operate?",
+          "marks": 1,
+          "model": "Paragraph D: 'Sleeper trains are expensive to run…'"
+        },
+        {
+          "q": "Find synonyms in the passage for: (a) removed (b) comeback (c) goods.",
+          "marks": 3,
+          "model": "(a) withdrawn (b) revival (c) freight"
+        }
+      ]
+    },
+    {
+      "id": "ielts-r2",
+      "title": "Reading: True, False, Not Given",
+      "summary": "Master the question type that causes the most lost marks by learning exactly what 'Not Given' means.",
+      "minutes": 45,
+      "objectives": [
+        "Distinguish False from Not Given",
+        "Match statements to the exact part of the text",
+        "Notice qualifying words such as 'all', 'only' and 'always'"
+      ],
+      "notes": [
+        {
+          "heading": "Three answers, three meanings",
+          "body": "TRUE: the text says the same thing in other words. FALSE: the text says the opposite, or something that cannot be true if the statement is true. NOT GIVEN: the text does not say; you cannot tell from the passage. Yes/No/Not Given works the same way for a writer's opinions."
+        },
+        {
+          "heading": "Use only the text",
+          "body": "Your own knowledge is irrelevant, even when you know the statement is true in real life. Ask: can I put my finger on the sentence that proves or contradicts this? If not, it is Not Given."
+        },
+        {
+          "heading": "Small words decide",
+          "body": "Statements often change one detail: 'all' for 'most', 'always' for 'often', 'the first' for 'one of the first', 'because' where the text only says two things happened. Read the statement word by word."
+        },
+        {
+          "heading": "Method",
+          "body": "Answers follow the order of the text. Find the place for statement 1, then 2; the answer to a statement between them lies between those places. If you have searched that stretch and found nothing, write Not Given and move on."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to contradict",
+          "meaning": "to say the opposite of something"
+        },
+        {
+          "term": "qualifying word",
+          "meaning": "a word such as 'most' or 'only' that limits a statement"
+        },
+        {
+          "term": "to assume",
+          "meaning": "to think something is true without proof"
+        },
+        {
+          "term": "evidence",
+          "meaning": "facts that show something is true"
+        }
+      ],
+      "source": {
+        "title": "The honey guide",
+        "type": "Reading passage",
+        "attribution": "Original companion text written for this course",
+        "text": "In parts of Mozambique and Tanzania, people who collect wild honey work with a small brown bird called the greater honeyguide. The bird knows where bees' nests are hidden in trees; the humans know how to open them. The partnership benefits both.\n\nThe honey-hunters attract the bird with a special call, a loud trill followed by a grunt, which is taught by fathers to sons. In experiments, researchers played three sounds to wild honeyguides: the traditional call, ordinary human words and the call of another bird. The traditional call more than doubled the chance that a honeyguide would lead the humans to a nest.\n\nOnce the nest is found, the hunters calm the bees with smoke and cut the nest open. They take the honey and leave the wax, which the honeyguide eats. Few other birds can digest wax.\n\nThe relationship is unusual because the honeyguide is not trained or kept by people. It is a wild animal that has learned to cooperate. Nobody knows how old the partnership is, although one researcher has suggested that it may date back more than a million years."
+      },
+      "questions": [
+        {
+          "q": "Answer TRUE, FALSE or NOT GIVEN, and give the words from the passage that support each answer:\n1 Both the birds and the humans gain from working together.\n2 The honey-hunters' call is learned by girls as well as boys.\n3 Ordinary human speech was the most effective sound in the experiment.\n4 The hunters use smoke to make the bees less aggressive.\n5 Honeyguides are bred and trained by the hunters.\n6 The partnership is known to be more than a million years old.",
+          "marks": 6,
+          "guidance": [
+            "1 TRUE: 'The partnership benefits both.'",
+            "2 NOT GIVEN: only 'fathers to sons' is mentioned; girls are not discussed",
+            "3 FALSE: the traditional call was most effective",
+            "4 TRUE: 'calm the bees with smoke'",
+            "5 FALSE: 'not trained or kept by people'",
+            "6 FALSE: 'Nobody knows how old'; a million years is only suggested"
+          ]
+        },
+        {
+          "q": "Explain the difference between your answers to statements 2 and 5.",
+          "marks": 3,
+          "guidance": [
+            "Statement 5 is contradicted directly by the text: False",
+            "Statement 2 is neither confirmed nor contradicted: Not Given",
+            "'Fathers to sons' does not prove girls never learn it"
+          ]
+        },
+        {
+          "q": "Write three statements of your own about the passage: one True, one False and one Not Given.",
+          "marks": 3,
+          "guidance": [
+            "True statement paraphrases the text",
+            "False statement contradicts a specific sentence",
+            "Not Given statement cannot be decided from the text"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "TRUE, FALSE or NOT GIVEN? 'Honeyguides eat the honey that the hunters leave behind.'",
+          "marks": 2,
+          "model": "FALSE. The hunters take the honey and leave the wax, which the honeyguide eats."
+        },
+        {
+          "q": "TRUE, FALSE or NOT GIVEN? 'The greater honeyguide is found only in Mozambique and Tanzania.'",
+          "marks": 2,
+          "model": "NOT GIVEN. The passage says the partnership exists in parts of those countries; it does not say the bird lives nowhere else."
+        }
+      ]
+    },
+    {
+      "id": "ielts-r3",
+      "title": "Reading: matching headings and matching information",
+      "summary": "Choose the heading that fits a whole paragraph, and locate specific information in the right paragraph.",
+      "minutes": 45,
+      "objectives": [
+        "Identify the main idea of a paragraph",
+        "Reject headings that match only a detail",
+        "Locate which paragraph contains a piece of information"
+      ],
+      "notes": [
+        {
+          "heading": "Headings match the whole paragraph",
+          "body": "A heading summarises the main idea of a paragraph, not one detail in it. The trap is a heading that repeats a word from the paragraph but describes only one sentence."
+        },
+        {
+          "heading": "Method for headings",
+          "body": "Do this task first, since it gives you the map of the passage. Read the paragraph, say its point to yourself in five words, then look for the heading that says the same. Topic sentences are often first, but not always: check the last sentence too."
+        },
+        {
+          "heading": "Cross out as you go",
+          "body": "Each heading is used once, and there are more headings than paragraphs. Pencil in two candidates when unsure and return after doing the others: the choice often becomes obvious by elimination."
+        },
+        {
+          "heading": "Matching information",
+          "body": "'Which paragraph contains…?' asks for a detail, example or reason, and answers are not in order. A paragraph may be used more than once if the instructions say so. Scan for the idea, expecting paraphrase."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "main idea",
+          "meaning": "the most important point of a paragraph"
+        },
+        {
+          "term": "topic sentence",
+          "meaning": "the sentence that states a paragraph's main idea"
+        },
+        {
+          "term": "detail",
+          "meaning": "a small fact that supports the main idea"
+        },
+        {
+          "term": "elimination",
+          "meaning": "finding the answer by removing the wrong ones"
+        }
+      ],
+      "source": {
+        "title": "Why we forget",
+        "type": "Reading passage",
+        "attribution": "Original companion text written for this course",
+        "text": "A. In 1885 the German psychologist Hermann Ebbinghaus memorised lists of meaningless syllables and tested himself at intervals. He found that he lost more than half of what he had learned within an hour and about two thirds within a day. After that the loss slowed. His graph of this pattern, the 'forgetting curve', is still printed in textbooks.\n\nB. Forgetting is not simply decay. Much of it is interference: new memories compete with old ones. Someone who changes their phone number may find for weeks that the old number comes to mind first, and later that it cannot be recalled at all.\n\nC. It is tempting to see forgetting as a fault. Yet a mind that kept everything would be overwhelmed. People with exceptionally detailed memories often report that they struggle to think in general terms, because every example arrives with all its particulars attached.\n\nD. What can be done? The most reliable method is spaced repetition: reviewing material just as it is about to be forgotten, at lengthening intervals. Each review flattens the curve. Testing oneself works better than rereading, even when the test feels harder and less pleasant."
+      },
+      "questions": [
+        {
+          "q": "Choose the correct heading for each paragraph, A to D. There are two extra headings.\ni The benefits of losing memories\nii How a phone number is stored\niii An early experiment and its findings\niv Techniques for remembering more\nv When memories get in each other's way\nvi Why textbooks are unreliable",
+          "marks": 4,
+          "guidance": [
+            "A: iii",
+            "B: v",
+            "C: i",
+            "D: iv",
+            "ii and vi repeat words from the text but match only details"
+          ]
+        },
+        {
+          "q": "Explain why heading ii is wrong for paragraph B.",
+          "marks": 2,
+          "guidance": [
+            "The phone number is one example, not the main idea",
+            "The paragraph is about interference between memories"
+          ]
+        },
+        {
+          "q": "Which paragraph contains each of the following? (a) a comparison of two study methods (b) a description of a graph (c) a disadvantage of remembering too much",
+          "marks": 3,
+          "guidance": [
+            "(a) D: testing versus rereading",
+            "(b) A: the forgetting curve",
+            "(c) C: struggling to think in general terms"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "State the main idea of paragraph C in no more than eight words.",
+          "marks": 2,
+          "model": "Forgetting is useful; remembering everything causes problems."
+        },
+        {
+          "q": "Write a heading for a paragraph about how sleep helps memory, and a 'trap' heading that matches only a detail.",
+          "marks": 2,
+          "model": "Good heading: 'The role of sleep in fixing memories'. Trap heading: 'How many hours students sleep'."
+        }
+      ]
+    },
+    {
+      "id": "ielts-r4",
+      "title": "Reading: completion tasks and multiple choice",
+      "summary": "Fill gaps in summaries and sentences with words from the passage, within the word limit, and handle multiple choice.",
+      "minutes": 45,
+      "objectives": [
+        "Find the part of the text a summary is based on",
+        "Choose words that fit grammatically and keep to the limit",
+        "Eliminate options in multiple choice"
+      ],
+      "notes": [
+        {
+          "heading": "Words from the passage",
+          "body": "In sentence, summary, note and table completion, you copy words from the passage exactly. Do not change their form. The instruction gives a limit such as 'NO MORE THAN TWO WORDS': three words is wrong, however sensible."
+        },
+        {
+          "heading": "Grammar tells you the word class",
+          "body": "Read the words on both sides of the gap. After 'a' you need a singular noun; after 'were' perhaps an adjective or past participle; after 'to' a verb. Decide the word class before you look in the text."
+        },
+        {
+          "heading": "Summaries use synonyms",
+          "body": "The summary paraphrases the passage. 'Expensive to run' may appear as 'high operating costs'. Find the matching stretch of text using names and numbers, which cannot be paraphrased, then read it closely."
+        },
+        {
+          "heading": "Multiple choice",
+          "body": "Read the question stem, find the place in the text, and form your own answer before reading the options. Then eliminate: wrong options are too strong ('always'), not mentioned, or true but not what was asked."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "stem",
+          "meaning": "the first part of a multiple-choice question"
+        },
+        {
+          "term": "word class",
+          "meaning": "the type of word: noun, verb, adjective and so on"
+        },
+        {
+          "term": "exactly",
+          "meaning": "with no change at all"
+        },
+        {
+          "term": "operating costs",
+          "meaning": "the money needed to keep something running"
+        }
+      ],
+      "source": {
+        "title": "The salt roads",
+        "type": "Reading passage",
+        "attribution": "Original companion text written for this course",
+        "text": "For most of history salt was not a cheap seasoning but a precious commodity. Before refrigeration it was the only reliable way to preserve meat and fish, and a town without a supply could not survive a winter. Roman soldiers were at times paid partly in salt, a practice from which the word 'salary' is said to derive.\n\nBecause salt was heavy and needed everywhere, it shaped the map. Routes known as salt roads linked coastal salt pans and inland mines to distant markets. In the Sahara, camel caravans carried slabs of salt south to Timbuktu, where it was exchanged, weight for weight, for gold.\n\nGovernments were quick to see the opportunity. A tax on salt reached every household and was hard to avoid. In France the hated salt tax, the gabelle, was among the grievances that led to the Revolution of 1789. In India in 1930, Gandhi's march to the sea to make salt illegally became a turning point in the campaign for independence.\n\nIndustrial mining in the nineteenth century made salt abundant, and it lost both its value and its political power."
+      },
+      "questions": [
+        {
+          "q": "Complete the summary with NO MORE THAN TWO WORDS from the passage for each answer.\nIn the past, salt was valuable because it was used to (1) ______ food. It was transported along (2) ______ from the coast and from mines. In West Africa it was traded for (3) ______. Rulers found that salt was easy to (4) ______, which sometimes caused unrest. Salt became cheap after (5) ______ began in the 1800s.",
+          "marks": 5,
+          "guidance": [
+            "1 preserve",
+            "2 salt roads",
+            "3 gold",
+            "4 tax",
+            "5 industrial mining"
+          ]
+        },
+        {
+          "q": "Choose the correct letter. Why did the salt tax cause particular anger in France?\nA It was higher than in other countries.\nB It was one of several complaints before the Revolution.\nC It was introduced in 1789.\nD It applied only to the poor.",
+          "marks": 2,
+          "guidance": [
+            "B",
+            "'among the grievances that led to the Revolution'",
+            "A and D are not mentioned; C confuses the date of the Revolution with the tax"
+          ]
+        },
+        {
+          "q": "Explain how you would find the answer to gap 3 quickly.",
+          "marks": 3,
+          "guidance": [
+            "Scan for the place name: the Sahara and Timbuktu",
+            "Look for a verb meaning 'traded': 'exchanged'",
+            "The noun after 'for' is 'gold'"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "The limit is ONE WORD ONLY. A candidate writes 'camel caravans' for 'Salt was carried across the desert by ______.' Is it correct?",
+          "marks": 1,
+          "model": "No. It is two words. The answer must be 'caravans' (or 'camels' if the sentence allows it)."
+        },
+        {
+          "q": "What word class is needed? 'Salt was once a ______ commodity.'",
+          "marks": 1,
+          "model": "An adjective: 'precious'."
+        }
+      ]
+    }
+  ]
+}

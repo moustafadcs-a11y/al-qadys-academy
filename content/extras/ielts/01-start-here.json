@@ -1,0 +1,159 @@
+{
+  "ielts-s1": {
+    "check": [
+      {
+        "q": "How many questions are there in the Listening paper?",
+        "options": [
+          "40",
+          "30",
+          "60"
+        ]
+      },
+      {
+        "q": "An average of 6.25 becomes an overall band of…",
+        "options": [
+          "6.5",
+          "6.0",
+          "6.25"
+        ],
+        "why": "An average ending in .25 rounds up to the next half band."
+      },
+      {
+        "q": "You lose a mark for a wrong answer in Reading.",
+        "tf": false,
+        "why": "There is no negative marking, so never leave a blank."
+      },
+      {
+        "q": "Which Writing task counts for more?",
+        "options": [
+          "Task 2",
+          "Task 1",
+          "They count equally"
+        ]
+      },
+      {
+        "q": "Type the minimum number of words for Writing Task 2.",
+        "gap": [
+          "250"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Test day briefing",
+      "text": "Good morning, everyone, and welcome. Please listen carefully. The Listening test begins at nine fifteen and lasts about thirty minutes. You will hear each recording once only. Reading follows immediately and lasts sixty minutes, and then Writing, also sixty minutes. There is no break between the three papers, so please use the bathroom now. Phones and watches must be left in the locker room. You may bring a pencil, an eraser and your passport to your desk. Your Speaking test time is printed on the slip you were given at registration.",
+      "questions": [
+        {
+          "q": "What time does the Listening test begin?",
+          "options": [
+            "Nine fifteen",
+            "Nine fifty",
+            "Nine thirty"
+          ]
+        },
+        {
+          "q": "How many times will each recording be played?",
+          "options": [
+            "Once",
+            "Twice",
+            "Three times"
+          ]
+        },
+        {
+          "q": "Type one word: candidates may bring a pencil, an eraser and their ___ to the desk.",
+          "gap": [
+            "passport"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Introduce yourself as you would at the start of the Speaking test, then say why you are taking IELTS.",
+      "points": [
+        "Your name and where you are from",
+        "What you do: study or work",
+        "The band you need and what it is for"
+      ],
+      "starters": [
+        "My name is… and I come from…",
+        "At the moment I am…",
+        "I need a band… because…"
+      ]
+    }
+  },
+  "ielts-s2": {
+    "check": [
+      {
+        "q": "Which band is described as a 'competent user'?",
+        "options": [
+          "Band 6",
+          "Band 8",
+          "Band 4"
+        ]
+      },
+      {
+        "q": "What should you do before making a study plan?",
+        "options": [
+          "Take a full timed practice test",
+          "Buy a book of tips",
+          "Memorise model essays"
+        ]
+      },
+      {
+        "q": "Technique alone can raise your language level by several bands.",
+        "tf": false,
+        "why": "Technique protects marks; level grows through regular reading, listening and corrected writing."
+      },
+      {
+        "q": "What goes in an error log?",
+        "options": [
+          "The mistake, its cause and the fix",
+          "Only your scores",
+          "Model answers to copy"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "A teacher's advice",
+      "text": "Student: I have my test in ten weeks and I need a seven. Where do I start?\nTeacher: What did you get in your practice test?\nStudent: Listening thirty-one, Reading twenty-six, and my essay was about a six.\nTeacher: Then Listening is nearly there. Reading is where you will gain most. Do one passage a day, twenty minutes, and check every wrong answer against the text.\nStudent: And Writing?\nTeacher: Two essays a week, no more. But rewrite each one after I mark it. One essay rewritten is worth three essays written.",
+      "questions": [
+        {
+          "q": "How many weeks does the student have?",
+          "options": [
+            "Ten",
+            "Seven",
+            "Twelve"
+          ]
+        },
+        {
+          "q": "Which paper will bring the biggest gain?",
+          "options": [
+            "Reading",
+            "Listening",
+            "Speaking"
+          ]
+        },
+        {
+          "q": "What does the teacher say about essays?",
+          "options": [
+            "Rewrite each one after feedback",
+            "Write one every day",
+            "Memorise good ones"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe your study routine and one change you will make to it.",
+      "points": [
+        "When and where you study",
+        "What you find difficult",
+        "One specific change and why"
+      ],
+      "starters": [
+        "I usually study…",
+        "The thing I find hardest is…",
+        "From now on I am going to…"
+      ]
+    }
+  }
+}

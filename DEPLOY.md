@@ -71,6 +71,37 @@ Your `.env` file, your access codes and the `.venv` folder are left out automati
 Open the address on your phone, enter one of your codes, and try a lesson's Speaking tab.
 The microphone works here because the address is `https`.
 
+## 5. Student logins and the teacher page
+
+Students must log in with a code before they can open any lesson. You create a personal
+code for each student on the teacher page, and their progress is saved under their name.
+
+**Switch on the teacher page.** In the provider's Environment settings, add:
+
+- `TEACHER_PASSWORD`: a password only you know (at least 12 characters).
+
+Then open your app's address with `/#/teacher` on the end, for example
+`https://al-qadys-academy.onrender.com/#/teacher`, and type that password.
+
+**Make the data permanent.** Student codes and progress are stored in a small database
+file. On a free plan that file is erased every time the app restarts, so students would
+lose their codes and progress. Before you hand out codes:
+
+1. In Render, open the service and choose a paid instance type (disks are not available
+   on the free plan). Check Render's current prices first.
+2. Go to **Disks**, add a disk of 1 GB and set its mount path to `/data`.
+3. In **Environment**, add `DATA_DIR` with the value `/data`.
+
+The teacher page shows a red warning at the top until this is done.
+
+**What is stored:** each student's name, class, code, the lessons and skills they have
+completed, and their reading and listening quiz scores. Their written answers and voice
+recordings stay on their own device. Tell students and parents what you keep, and follow
+your school's rules on student data.
+
+Codes in `ACCESS_CODES` still work as shared class logins; they appear on the teacher page
+under "Shared class codes", with everyone who uses one counted together.
+
 ## Later changes
 
 - **Add or remove a code:** edit `ACCESS_CODES` in the provider's Environment settings and
@@ -98,6 +129,6 @@ git push
   it running. Check the provider's current plans and prices.
 - **Tutor costs are yours.** Each access code is limited to 60 tutor messages a day
   (`TUTOR_DAILY_LIMIT` changes this). The counter restarts when the app restarts.
-- **Student progress stays in each student's browser.** Nothing about students is stored
-  on the server.
+- **Student progress is stored on the server** (see step 5), so a student sees the same
+  progress on any device after logging in.
 - **Keep the repository private** if you do not want others to copy your lessons.

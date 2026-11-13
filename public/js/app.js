@@ -91,7 +91,7 @@
   };
   const fullName = (course) => (course.title.indexOf(course.year) === 0 ? course.title : course.year + ' ' + course.title);
   const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
-  const courseTone = (course) => ({ 'year9': 'gold', 'y10-9270': 'blue', 'y10-9280': 'green' }[course.id] || 'navy');
+  const courseTone = (course) => ({ 'year9': 'gold', 'y10-9270': 'blue', 'y10-9280': 'green', 'ielts': 'navy' }[course.id] || 'navy');
   const sourceKind = (source) => source.type.split(':')[0];
 
   const shuffle = (list) => {
@@ -116,6 +116,7 @@
     if (entry[skill]) return;
     entry[skill] = true;
     store.set('ec.skills', state.skills);
+    pushProgress({ lesson: lessonId, skill });
     document.querySelectorAll('[data-skill="' + lessonId + ':' + skill + '"]').forEach((n) => n.classList.add('on'));
   }
   function skillDots(lessonId) {
@@ -151,14 +152,13 @@
   // ------------------------------------------------------------- access
   function renderAccess() {
     accessRoot.replaceChildren();
+    document.body.classList.toggle('guest', !state.session.unlocked);
     if (state.session.unlocked) {
       accessRoot.append(
-        h('span', { class: 'chip', title: 'Extra practice and the AI tutor are open' }, icon('open'),
-          'Unlocked', state.session.label ? h('span', { class: 'name' }, ' · ' + state.session.label) : null),
-        h('button', { class: 'linkbtn', onclick: lockAgain }, 'Lock'),
+        h('span', { class: 'chip', title: 'Logged in' + (state.session.group ? ' · ' + state.session.group : '') }, icon('open'),
+          h('span', { class: 'who' }, state.session.label || 'Logged in')),
+        h('button', { class: 'linkbtn', onclick: lockAgain }, 'Log out'),
       );
-    } else {
-      accessRoot.append(h('button', { class: 'btn gold small', onclick: () => openUnlock() }, icon('lock'), 'Enter code'));
     }
   }
 
@@ -167,9 +167,90 @@
     state.session = { unlocked: false };
     state.practice = {};
     state.chats = {};
+    state.ready = false;
     store.set('ec.token', null);
     renderAccess();
     route();
+  }
+
+  // ---- accounts: each student logs in with a personal code; progress is saved to the server
+  function adoptUser() {
+    // A different student on this device starts with a clean slate.
+    if (store.get('ec.uid', null) === state.session.id) return;
+    state.done = {}; state.skills = {}; state.answers = {};
+    store.set('ec.done', {}); store.set('ec.skills', {}); store.set('ec.answers', {});
+    store.set('ec.uid', state.session.id);
+  }
+
+  function pushProgress(body) {
+    if (state.token) api('/api/progress', { body });
+  }
+
+  async function loadContent() {
+    state.loadError = false;
+    const content = await api('/api/content');
+    if (content.status === 401) {
+      state.token = null; store.set('ec.token', null);
+      state.session = { unlocked: false }; state.ready = false;
+      return;
+    }
+    if (!content.ok) { state.loadError = true; state.ready = false; return; }
+    state.courses = content.data.courses;
+    buildIndex();
+    state.ready = true;
+    const saved = await api('/api/progress');
+    if (saved.ok) {
+      Object.entries(saved.data.lessons || {}).forEach(([id, item]) => {
+        if (item.done) state.done[id] = true;
+        const entry = state.skills[id] || (state.skills[id] = {});
+        ['r', 'l', 's', 'w'].forEach((k) => { if (item[k]) entry[k] = true; });
+      });
+      store.set('ec.done', state.done);
+      store.set('ec.skills', state.skills);
+    }
+  }
+
+  function loginView() {
+    if (state.loadError) {
+      return h('div', { class: 'login' }, h('div', { class: 'card login-card' },
+        h('h1', null, 'Something went wrong'),
+        h('p', null, 'The lessons could not be loaded. Check your internet connection, then try again.'),
+        h('button', { class: 'btn', onclick: () => location.reload() }, 'Try again')));
+    }
+    const input = h('input', { type: 'text', id: 'login-code', placeholder: 'ENG-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: '24' });
+    const err = h('p', { class: 'err', role: 'alert' });
+    const submit = h('button', { class: 'btn', type: 'submit' }, 'Log in');
+    const form = h('form', { class: 'card login-card', onsubmit: async (e) => {
+      e.preventDefault();
+      const code = input.value.trim();
+      if (!code) { err.textContent = 'Type the code your teacher gave you.'; return; }
+      submit.disabled = true;
+      submit.textContent = 'Checking…';
+      const res = await api('/api/unlock', { body: { code } });
+      if (!res.ok) {
+        submit.disabled = false;
+        submit.textContent = 'Log in';
+        err.textContent = res.data.error || 'That code did not work.';
+        input.select();
+        return;
+      }
+      state.token = res.data.token;
+      store.set('ec.token', state.token);
+      state.session = res.data;
+      adoptUser();
+      await loadContent();
+      renderAccess();
+      route();
+    } },
+      h('div', { class: 'login-mark' }, 'AQ'),
+      h('h1', null, "AlQady's Academy"),
+      h('p', { class: 'login-tag' }, 'Learn. Excel. Inspire.'),
+      h('label', { for: 'login-code' }, 'Your personal code'),
+      input, err, submit,
+      h('p', { class: 'login-help' }, 'Your teacher gives you this code. Keep it private: it saves your work under your name.'));
+    setTimeout(() => input.focus(), 0);
+    return h('div', { class: 'login' }, form,
+      h('p', { class: 'login-foot' }, h('a', { href: '#/teacher' }, 'Teacher page')));
   }
 
   function openUnlock(message) {
@@ -257,9 +338,9 @@
 
     return h('div', null,
       h('section', { class: 'hero photo' },
-        h('p', { class: 'eyebrow' }, "AlQady's Academy · Year 9 · Year 10 · OxfordAQA 9270 and 9280"),
+        h('p', { class: 'eyebrow' }, "AlQady's Academy · Year 9 · Year 10 · OxfordAQA 9270 and 9280 · IELTS"),
         h('h1', null, 'English lessons, organised lesson by lesson'),
-        h('p', null, 'Every lesson practises reading, listening, speaking and writing with activities you can check straight away. Enter your class code to open extra practice and an AI tutor for each lesson.'),
+        h('p', null, 'Every lesson practises reading, listening, speaking and writing with activities you can check straight away. Your progress is saved to your account, with extra practice and an AI tutor in each lesson.'),
         h('div', { class: 'hero-actions' },
           h('a', { class: 'btn gold', href: '#/course/' + state.courses[0].id }, 'Start learning'),
           h('a', { class: 'btn ghost', href: '#/library' }, 'Browse the library'))),
@@ -272,7 +353,7 @@
           feature('Aa', 'Teaching notes', 'Objectives, key ideas and vocabulary explained in plain English.'),
           feature('♪', 'Four skills', 'Read and check, listen and answer, record yourself speaking, then write.'),
           feature('✎', 'Exam-style questions', 'Write your answer, then check it against the marking guidance.'),
-          feature('', 'Extra practice and AI tutor', 'Opened with your class code. Get hints and feedback on your own answers.', true))));
+          feature('', 'Extra practice and AI tutor', 'Included with your login. Get hints and feedback on your own answers.', true))));
   }
 
   function courseView(course) {
@@ -447,7 +528,10 @@
       (ctx.lesson.check || []).length ? h('section', { class: 'card panel' },
         h('h2', null, 'Check your understanding'),
         h('p', { class: 'act-intro' }, 'Answer each question. You get feedback straight away.'),
-        quiz(ctx.lesson.check, (right, total) => { if (right * 2 >= total) markSkill(ctx.lesson.id, 'r'); })) : null,
+        quiz(ctx.lesson.check, (right, total) => {
+          pushProgress({ lesson: ctx.lesson.id, score: { kind: 'read', right, total } });
+          if (right * 2 >= total) markSkill(ctx.lesson.id, 'r');
+        })) : null,
       h('div', { class: 'pager' },
         h('a', { class: 'btn ghost', href: '#/lesson/' + ctx.lesson.id + '/learn' }, '‹ Back to notes'),
         h('a', { class: 'btn', href: '#/lesson/' + ctx.lesson.id + '/listening' }, 'Next: listening ›')));
@@ -625,7 +709,10 @@
         h('div', { class: 'player' }, button, speed,
           h('p', null, canSpeak ? 'Listen twice. Answer the questions before you open the transcript.'
             : 'Your browser cannot read text aloud. Open the transcript and read it instead.')),
-        hasQuiz ? quiz(data.questions, (right, total) => { if (right * 2 >= total) markSkill(lesson.id, 'l'); }) : null,
+        hasQuiz ? quiz(data.questions, (right, total) => {
+          pushProgress({ lesson: lesson.id, score: { kind: 'listen', right, total } });
+          if (right * 2 >= total) markSkill(lesson.id, 'l');
+        }) : null,
         h('p', { style: 'margin-top:16px' }, toggle),
         body),
       sentence ? h('section', { class: 'card panel' },
@@ -810,6 +897,7 @@
     const complete = h('button', { class: 'btn' + (done ? ' ghost' : ''), onclick: () => {
       if (state.done[lesson.id]) delete state.done[lesson.id]; else state.done[lesson.id] = true;
       store.set('ec.done', state.done);
+      pushProgress({ lesson: lesson.id, done: !!state.done[lesson.id] });
       route();
     } }, done ? icon('check') : null, done ? 'Completed' : 'Mark lesson complete');
 
@@ -1101,6 +1189,207 @@
       h('a', { class: 'btn', href: '#/' }, 'Back to courses'));
   }
 
+  // ------------------------------------------------------------ teacher page
+  const teacher = { token: store.get('ec.teacher', null), data: null, loading: false, group: '', created: null, open: null, detail: null };
+
+  async function tapi(path, body) {
+    const opts = { headers: { Authorization: 'Bearer ' + teacher.token } };
+    if (body) { opts.method = 'POST'; opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+    try {
+      const res = await fetch(path, opts);
+      const data = await res.json().catch(() => ({}));
+      if (res.status === 401 && path !== '/api/teacher/login') teacherLogout();
+      return { ok: res.ok, status: res.status, data };
+    } catch (e) {
+      return { ok: false, status: 0, data: { error: 'Could not reach the server. Check your connection.' } };
+    }
+  }
+
+  function teacherLogout() {
+    teacher.token = null; teacher.data = null; teacher.created = null; teacher.open = null;
+    store.set('ec.teacher', null);
+    route();
+  }
+
+  async function teacherRefresh() {
+    teacher.loading = true;
+    const res = await tapi('/api/teacher/overview');
+    teacher.loading = false;
+    if (res.ok) { teacher.data = res.data; route(); }
+    else if (res.status !== 401) { teacher.data = { error: res.data.error || 'The student list could not be loaded.', students: [], courses: [] }; route(); }
+  }
+
+  function teacherLogin() {
+    const input = h('input', { type: 'password', id: 'teacher-pass', autocomplete: 'current-password' });
+    const err = h('p', { class: 'err', role: 'alert' });
+    const submit = h('button', { class: 'btn', type: 'submit' }, 'Open teacher page');
+    const form = h('form', { class: 'card login-card', onsubmit: async (e) => {
+      e.preventDefault();
+      if (!input.value) return;
+      submit.disabled = true;
+      const res = await tapi('/api/teacher/login', { password: input.value });
+      submit.disabled = false;
+      if (!res.ok) { err.textContent = res.data.error || 'That password is not right.'; input.select(); return; }
+      teacher.token = res.data.token;
+      store.set('ec.teacher', teacher.token);
+      route();
+    } },
+      h('div', { class: 'login-mark' }, 'AQ'),
+      h('h1', null, 'Teacher page'),
+      h('p', { class: 'login-tag' }, 'Create student codes and follow their progress.'),
+      h('label', { for: 'teacher-pass' }, 'Teacher password'),
+      input, err, submit);
+    setTimeout(() => input.focus(), 0);
+    return h('div', { class: 'login' }, form, h('p', { class: 'login-foot' }, h('a', { href: '#/' }, 'Back to student login')));
+  }
+
+  const ticks = (item) => SKILLS.map((k) => h('span', { class: 'skill' + (item[k.id] ? ' on' : ''), title: k.label }, k.label[0]));
+  const pct = (value) => (value == null ? '–' : value + '%');
+
+  function teacherView() {
+    if (!teacher.token) return teacherLogin();
+    if (!teacher.data) {
+      if (!teacher.loading) teacherRefresh();
+      return h('p', { class: 'loading' }, 'Loading students…');
+    }
+    const data = teacher.data;
+    const students = data.students || [];
+    const groups = [];
+    students.forEach((st) => { if (!groups.includes(st.group)) groups.push(st.group); });
+    const shown = students.filter((st) => !teacher.group || st.group === teacher.group);
+    const personal = students.filter((st) => st.kind === 'student');
+    const courseName = (id) => (id === '*' ? 'All courses' : ((data.courses || []).find((c) => c.id === id) || { name: id }).name);
+
+    // -- add students
+    const names = h('textarea', { id: 't-names', rows: '5', placeholder: 'One student name on each line' });
+    const group = h('input', { type: 'text', id: 't-group', placeholder: 'For example: Year 9 Class A', maxlength: '40', value: teacher.group && teacher.group !== 'Shared class codes' ? teacher.group : '' });
+    const boxes = (data.courses || []).map((c) => {
+      const box = h('input', { type: 'checkbox', value: c.id });
+      return { box, node: h('label', null, box, h('span', null, c.name)) };
+    });
+    const addErr = h('p', { class: 'err', role: 'alert' });
+    const addBtn = h('button', { class: 'btn', type: 'submit' }, 'Create codes');
+    const addForm = h('form', { class: 'card panel', onsubmit: async (e) => {
+      e.preventDefault();
+      const list = names.value.split('\n').map((n) => n.trim()).filter(Boolean);
+      const courses = boxes.filter((b) => b.box.checked).map((b) => b.box.value);
+      if (!list.length) { addErr.textContent = 'Type at least one student name.'; return; }
+      if (!courses.length) { addErr.textContent = 'Tick at least one course.'; return; }
+      addBtn.disabled = true;
+      const res = await tapi('/api/teacher/students', { names: list, group: group.value, courses });
+      addBtn.disabled = false;
+      if (!res.ok) { addErr.textContent = res.data.error || 'The codes could not be created.'; return; }
+      teacher.created = { group: group.value.trim(), list: res.data.created };
+      teacherRefresh();
+    } },
+      h('h2', null, 'Add students'),
+      h('p', { class: 'act-intro' }, 'Each student gets a personal code. Their progress is saved under their name.'),
+      h('div', { class: 't-form' },
+        h('div', null, h('label', { for: 't-names' }, 'Student names'), names),
+        h('div', null,
+          h('label', { for: 't-group' }, 'Class'), group,
+          h('span', { class: 't-label' }, 'Courses they can open'),
+          h('div', { class: 'checks' }, boxes.map((b) => b.node)))),
+      addErr, addBtn);
+
+    // -- codes just created
+    let createdCard = null;
+    if (teacher.created) {
+      const text = teacher.created.list.map((c) => c.name + '\t' + c.code).join('\n');
+      const copy = h('button', { class: 'btn small', type: 'button', onclick: () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => { copy.textContent = 'Copied'; });
+      } }, 'Copy list');
+      createdCard = h('section', { class: 'card panel t-created' },
+        h('h2', null, plural(teacher.created.list.length, 'new code') + (teacher.created.group ? ' for ' + teacher.created.group : '')),
+        h('p', { class: 'act-intro' }, 'Give each student their own code. The codes also stay in the table below.'),
+        h('table', { class: 'ttable' }, h('tbody', null, teacher.created.list.map((c) => h('tr', null, h('td', null, c.name), h('td', null, h('code', null, c.code)))))),
+        h('div', { class: 'q-foot' }, copy,
+          h('button', { class: 'btn ghost small', type: 'button', onclick: () => window.print() }, 'Print'),
+          h('button', { class: 'btn ghost small', type: 'button', onclick: () => { teacher.created = null; route(); } }, 'Hide')));
+    }
+
+    // -- students table
+    const filter = h('select', { 'aria-label': 'Class', onchange: () => { teacher.group = filter.value; teacher.open = null; route(); } },
+      h('option', { value: '' }, 'All classes'), groups.map((g) => h('option', { value: g }, g || 'No class')));
+    filter.value = teacher.group;
+
+    const download = h('button', { class: 'btn ghost small', type: 'button', onclick: () => {
+      const cell = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+      const lines = [['Name', 'Class', 'Code', 'Courses', 'Last active', 'Lessons completed', 'Skills completed', 'Reading %', 'Listening %', 'Status']];
+      shown.forEach((st) => lines.push([st.name, st.group, st.code, st.courses.map(courseName).join('; '), st.lastSeen || st.lastWork,
+        st.done, st.skills, st.reading, st.listening, st.active ? 'Active' : 'Switched off']));
+      const blob = new Blob(['﻿' + lines.map((l) => l.map(cell).join(',')).join('\n')], { type: 'text/csv' });
+      const link = h('a', { href: URL.createObjectURL(blob), download: 'students.csv' });
+      document.body.append(link); link.click(); link.remove();
+    } }, 'Download as spreadsheet');
+
+    const rows = [];
+    shown.forEach((st) => {
+      const isOpen = teacher.open === st.code;
+      const nameBtn = h('button', { class: 't-name', type: 'button', 'aria-expanded': isOpen ? 'true' : 'false', onclick: async () => {
+        if (isOpen) { teacher.open = null; route(); return; }
+        teacher.open = st.code; teacher.detail = null; route();
+        const res = await tapi('/api/teacher/student?code=' + encodeURIComponent(st.code));
+        if (res.ok && teacher.open === st.code) { teacher.detail = res.data.lessons; route(); }
+      } }, st.name);
+      const actions = st.kind !== 'student' ? h('span', { class: 't-muted' }, 'Set in app settings') : h('span', { class: 't-actions' },
+        h('button', { class: 'btn ghost small', type: 'button', onclick: async () => {
+          await tapi('/api/teacher/student', { code: st.code, active: !st.active }); teacherRefresh();
+        } }, st.active ? 'Switch off' : 'Switch on'),
+        h('button', { class: 'btn ghost small danger', type: 'button', onclick: async () => {
+          if (!window.confirm('Remove ' + st.name + ' and all of their saved progress? This cannot be undone.')) return;
+          await tapi('/api/teacher/student', { code: st.code, remove: true }); teacher.open = null; teacherRefresh();
+        } }, 'Remove'));
+      rows.push(h('tr', { class: st.active ? '' : 'off' },
+        h('td', null, nameBtn, st.active ? null : h('span', { class: 'tag' }, 'Off')),
+        h('td', null, st.group || '–'),
+        h('td', null, h('code', null, st.code)),
+        h('td', null, st.lastSeen || st.lastWork || 'Never'),
+        h('td', { class: 'num' }, String(st.done)),
+        h('td', { class: 'num' }, String(st.skills)),
+        h('td', { class: 'num' }, pct(st.reading)),
+        h('td', { class: 'num' }, pct(st.listening)),
+        h('td', null, actions)));
+      if (isOpen) {
+        const detail = teacher.detail;
+        rows.push(h('tr', { class: 't-detail' }, h('td', { colspan: '9' },
+          h('p', { class: 't-muted' }, 'Courses: ' + st.courses.map(courseName).join(', ')),
+          !detail ? h('p', { class: 'loading' }, 'Loading…')
+            : !detail.length ? h('p', null, 'No work saved yet.')
+            : h('table', { class: 'ttable inner' },
+              h('thead', null, h('tr', null, ['Lesson', 'Skills', 'Reading check', 'Listening', 'Completed', 'Last worked on'].map((t) => h('th', null, t)))),
+              h('tbody', null, detail.map((d) => h('tr', null,
+                h('td', null, h('strong', null, d.title), h('br'), h('span', { class: 't-muted' }, d.course)),
+                h('td', null, h('span', { class: 'skills' }, ticks(d))),
+                h('td', { class: 'num' }, d.reading || '–'),
+                h('td', { class: 'num' }, d.listening || '–'),
+                h('td', null, d.done ? 'Yes' : '–'),
+                h('td', null, d.updated))))))));
+      }
+    });
+
+    const table = h('div', { class: 't-scroll' }, h('table', { class: 'ttable' },
+      h('thead', null, h('tr', null, ['Student', 'Class', 'Code', 'Last active', 'Lessons completed', 'Skills completed', 'Reading', 'Listening', ''].map((t) => h('th', null, t)))),
+      h('tbody', null, rows.length ? rows : h('tr', null, h('td', { colspan: '9' }, 'No students yet. Add your first class above.')))));
+
+    return h('div', { class: 'teacher' },
+      h('header', { class: 'page-head' },
+        h('div', { class: 'tags' }, h('span', { class: 'tag navy' }, 'Teacher')),
+        h('h1', null, 'Students and progress'),
+        h('p', { class: 'lead' }, plural(personal.length, 'student') + ' with a personal code. Click a name to see their work lesson by lesson.'),
+        h('div', { class: 'hero-actions' },
+          h('button', { class: 'btn ghost small', type: 'button', onclick: teacherRefresh }, 'Refresh'),
+          h('a', { class: 'btn ghost small', href: '#/' }, 'Student view'),
+          h('button', { class: 'btn ghost small', type: 'button', onclick: teacherLogout }, 'Log out of teacher page'))),
+      data.error ? h('p', { class: 'notice error' }, data.error) : null,
+      data.saved === false ? h('p', { class: 'notice error' }, 'Warning: on the current hosting plan, student codes and progress are kept only until the app restarts. Add a permanent disk (see DEPLOY.md) before giving codes to students.') : null,
+      addForm, createdCard,
+      h('section', { class: 'card panel' },
+        h('div', { class: 't-bar' }, h('h2', null, 'Students'), filter, download),
+        h('p', { class: 'act-intro' }, 'Skills completed counts Reading, Listening, Speaking and Writing ticks across all lessons. Reading and Listening show the average quiz score.'),
+        table));
+  }
+
   // -------------------------------------------------------------- router
   let lastPath = null;
   function route() {
@@ -1110,7 +1399,9 @@
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     let view;
     let nav = 'home';
-    if (!parts.length) view = homeView();
+    if (parts[0] === 'teacher') { view = teacherView(); nav = ''; }
+    else if (!state.ready) { view = loginView(); nav = ''; }
+    else if (!parts.length) view = homeView();
     else if (parts[0] === 'library') { view = libraryView(); nav = 'library'; }
     else if (parts[0] === 'course') {
       const course = state.courses.find((c) => c.id === parts[1]);
@@ -1144,20 +1435,21 @@
   }
 
   async function start() {
-    const content = await api('/api/content');
-    if (!content.ok) {
-      app.replaceChildren(h('p', { class: 'notice error', style: 'margin-top:40px' }, 'The lessons could not be loaded. Make sure the app is running, then refresh the page.'));
-      return;
-    }
-    state.courses = content.data.courses;
-    buildIndex();
+    window.addEventListener('hashchange', route);
     if (state.token) {
       const session = await api('/api/session');
-      if (session.ok && session.data.unlocked) state.session = session.data;
-      else { state.token = null; store.set('ec.token', null); }
+      if (session.ok && session.data.unlocked) {
+        state.session = session.data;
+        adoptUser();
+        await loadContent();
+      } else if (session.ok) {
+        state.token = null;
+        store.set('ec.token', null);
+      } else {
+        state.loadError = true;
+      }
     }
     renderAccess();
-    window.addEventListener('hashchange', route);
     route();
     showWelcome();
   }

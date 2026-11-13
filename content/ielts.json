@@ -1,0 +1,27 @@
+{
+  "id": "ielts",
+  "year": "IELTS",
+  "code": "Academic and General",
+  "title": "IELTS Preparation",
+  "subtitle": "From your first practice test to your target band",
+  "description": "A complete guide to the four IELTS papers: how each is organised and marked, the question types and their traps, model answers, and practice in every lesson. Technique protects your marks; daily practice raises your level.",
+  "exam": [
+    {
+      "paper": "Listening",
+      "detail": "About 30 minutes, 4 parts, 40 questions. Each recording is heard once."
+    },
+    {
+      "paper": "Reading",
+      "detail": "60 minutes, 3 passages, 40 questions. No extra time to transfer answers."
+    },
+    {
+      "paper": "Writing",
+      "detail": "60 minutes. Task 1: at least 150 words. Task 2: at least 250 words, and it carries more weight."
+    },
+    {
+      "paper": "Speaking",
+      "detail": "11 to 14 minutes with an examiner, in 3 parts. Overall band: the average of the four papers, rounded to the nearest half band."
+    }
+  ],
+  "units": []
+}

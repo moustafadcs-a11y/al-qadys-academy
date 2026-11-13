@@ -1,0 +1,311 @@
+{
+  "ielts-w1": {
+    "check": [
+      {
+        "q": "What is the minimum length for Task 1?",
+        "options": [
+          "150 words",
+          "250 words",
+          "100 words"
+        ]
+      },
+      {
+        "q": "What must an overview contain?",
+        "options": [
+          "The main trends, without detailed figures",
+          "Every number in the chart",
+          "Your opinion of the data"
+        ]
+      },
+      {
+        "q": "You should explain why the changes happened.",
+        "tf": false,
+        "why": "Report what the data shows; do not give reasons or opinions."
+      },
+      {
+        "q": "Which verb means 'to stop changing and stay level'?",
+        "options": [
+          "level off",
+          "fluctuate",
+          "peak"
+        ]
+      },
+      {
+        "q": "Type the number of minutes you should spend on Task 1.",
+        "gap": [
+          "20",
+          "twenty"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "An examiner on Task 1",
+      "text": "When I pick up a Task 1 answer, the first thing I look for is the overview. If I cannot find one, the candidate has already limited their score for Task Achievement, however good the rest is. The second thing I check is whether the numbers are right. You would be surprised how often candidates write forty-five when the chart says fifty-four. The third is whether they have compared anything, or simply listed. A list of twelve figures is not a summary. Pick the features that matter, and tell me how they relate to each other.",
+      "questions": [
+        {
+          "q": "What does the examiner look for first?",
+          "options": [
+            "The overview",
+            "The word count",
+            "The handwriting"
+          ]
+        },
+        {
+          "q": "What mistake with numbers is mentioned?",
+          "options": [
+            "Copying figures wrongly",
+            "Using too many decimals",
+            "Writing numbers as words"
+          ]
+        },
+        {
+          "q": "What is wrong with 'a list of twelve figures'?",
+          "options": [
+            "It does not select or compare",
+            "It is too short",
+            "It contains opinions"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe the table in the model answer aloud, as if presenting it to a class.",
+      "points": [
+        "Say what the table shows",
+        "Give the overall trend",
+        "Compare two methods of travel"
+      ],
+      "starters": [
+        "This table shows…",
+        "Overall, …",
+        "In contrast, …"
+      ]
+    }
+  },
+  "ielts-w2": {
+    "check": [
+      {
+        "q": "Which tense is typical in a process description?",
+        "options": [
+          "Present simple passive",
+          "Past continuous",
+          "Future perfect"
+        ]
+      },
+      {
+        "q": "A formal letter beginning 'Dear Sir or Madam' ends with…",
+        "options": [
+          "Yours faithfully",
+          "Best wishes",
+          "Lots of love"
+        ]
+      },
+      {
+        "q": "A process description needs figures and trends.",
+        "tf": false,
+        "why": "It needs the stages in order, with an overview of the process."
+      },
+      {
+        "q": "How many bullet points must a General Training letter cover?",
+        "options": [
+          "All three",
+          "At least one",
+          "Any two"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Formal or informal?",
+      "text": "Listen to two openings and decide who each is for. One. 'I am writing to express my dissatisfaction with a jacket which I ordered from your website on the third of May.' Two. 'Thanks so much for the jacket. It fits perfectly, and I haven't taken it off since Saturday!' The first is to a company: it is complete, polite and distant, with no contractions. The second is to a friend: short sentences, a contraction and an exclamation mark. In the exam, choose one voice in your first line and keep it to your last.",
+      "questions": [
+        {
+          "q": "Who is the first letter written to?",
+          "options": [
+            "A company",
+            "A friend",
+            "A teacher"
+          ]
+        },
+        {
+          "q": "When was the jacket ordered?",
+          "options": [
+            "The third of May",
+            "The thirteenth of May",
+            "Saturday"
+          ]
+        },
+        {
+          "q": "What is the speaker's advice?",
+          "options": [
+            "Choose one tone and keep it throughout",
+            "Always write formally",
+            "Use exclamation marks"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Explain, step by step, how to make something you know well (tea, bread, a paper aeroplane).",
+      "points": [
+        "Say how many steps there are",
+        "Use first, next, once, finally",
+        "Use at least two passive forms"
+      ],
+      "starters": [
+        "There are… main stages.",
+        "First, the… is…",
+        "Once this has been done, …"
+      ]
+    }
+  },
+  "ielts-w3": {
+    "check": [
+      {
+        "q": "What is the minimum length of a Task 2 essay?",
+        "options": [
+          "250 words",
+          "150 words",
+          "400 words"
+        ]
+      },
+      {
+        "q": "'Discuss both views and give your own opinion' requires…",
+        "options": [
+          "both views and your opinion",
+          "only your opinion",
+          "only the two views"
+        ]
+      },
+      {
+        "q": "You can introduce a new idea in the conclusion.",
+        "tf": false,
+        "why": "The conclusion restates your answer; it adds no new ideas."
+      },
+      {
+        "q": "How long should you spend planning?",
+        "options": [
+          "About five minutes",
+          "No time at all",
+          "Fifteen minutes"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Five minutes of planning",
+      "text": "Let me show you a five-minute plan. The question asks whether governments should spend more on public transport than on roads. Minute one: I underline 'more… than' and decide my position. I agree. Minute two: two reasons. Pollution, and fairness to people without cars. Minutes three and four: one example each. For pollution, a city that introduced cheap trams and saw car journeys fall. For fairness, students and elderly people. Minute five: I note the opposing view, that roads carry goods as well as people, so that I can mention it and answer it. Now I can write without stopping to think what comes next.",
+      "questions": [
+        {
+          "q": "What is the speaker's position?",
+          "options": [
+            "Agree",
+            "Disagree",
+            "No opinion"
+          ]
+        },
+        {
+          "q": "What are the two reasons?",
+          "options": [
+            "Pollution and fairness",
+            "Cost and speed",
+            "Safety and noise"
+          ]
+        },
+        {
+          "q": "Why note the opposing view?",
+          "options": [
+            "To mention it and answer it",
+            "To change position later",
+            "To make the essay longer"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a one-minute spoken answer to the model essay question: should students study whatever they like?",
+      "points": [
+        "State your position",
+        "Give two reasons",
+        "Mention the other side briefly"
+      ],
+      "starters": [
+        "In my view, …",
+        "The main reason is that…",
+        "Admittedly, …, but…"
+      ]
+    }
+  },
+  "ielts-w4": {
+    "check": [
+      {
+        "q": "Which is better for Task Response?",
+        "options": [
+          "One idea fully developed per paragraph",
+          "Five ideas listed in one paragraph",
+          "A memorised introduction"
+        ]
+      },
+      {
+        "q": "Using a rare word incorrectly…",
+        "options": [
+          "lowers your score",
+          "raises your score",
+          "makes no difference"
+        ]
+      },
+      {
+        "q": "Starting every sentence with a linking word shows band 8 cohesion.",
+        "tf": false,
+        "why": "Mechanical linking is a feature of lower bands."
+      },
+      {
+        "q": "Type the word: words that naturally go together form a ___.",
+        "gap": [
+          "collocation"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Feedback on an essay",
+      "text": "Rania, your essay is a solid six, and I will tell you how to make it a seven. Your ideas are relevant, but you have six of them, and each gets one sentence. Choose the best two and give each a full paragraph: reason, example, result. Next, vocabulary. 'Detrimental ramifications' is impressive, but you used it for 'bad effects on children's sleep', where 'harmful effects' is what a native writer would say. Finally, grammar. You wrote 'the government have to', 'a people', and 'in the other hand'. None is serious alone. Together they tell the examiner that your accuracy is not yet reliable.",
+      "questions": [
+        {
+          "q": "What band is the essay now?",
+          "options": [
+            "Six",
+            "Seven",
+            "Five"
+          ]
+        },
+        {
+          "q": "What should Rania do with her six ideas?",
+          "options": [
+            "Choose two and develop them",
+            "Add two more",
+            "Put them all in the introduction"
+          ]
+        },
+        {
+          "q": "What is the problem with 'detrimental ramifications'?",
+          "options": [
+            "It is unnatural in that sentence",
+            "It is spelt wrongly",
+            "It is too short"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Explain to a classmate the difference between a band 6 paragraph and a band 7 paragraph.",
+      "points": [
+        "Number of ideas",
+        "Development: explanation and example",
+        "How ideas are linked"
+      ],
+      "starters": [
+        "A band 6 paragraph usually…",
+        "By contrast, a band 7 paragraph…",
+        "For instance, …"
+      ]
+    }
+  }
+}

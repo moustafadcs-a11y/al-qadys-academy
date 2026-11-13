@@ -1,0 +1,198 @@
+{
+  "id": "ielts-start",
+  "title": "Start here: the test and your plan",
+  "description": "How IELTS is organised and scored, and how to plan your preparation from your level now to the band you need.",
+  "lessons": [
+    {
+      "id": "ielts-s1",
+      "title": "How IELTS works: the four papers and the band scores",
+      "summary": "Know exactly what happens in each paper, how bands are calculated and what your target means.",
+      "minutes": 40,
+      "objectives": [
+        "Describe the format and timing of the four papers",
+        "Explain how raw marks become band scores",
+        "Calculate an overall band score, including rounding"
+      ],
+      "notes": [
+        {
+          "heading": "Four papers, one certificate",
+          "body": "Listening: about 30 minutes, 4 parts, 40 questions, heard once. Reading: 60 minutes, 3 passages, 40 questions. Writing: 60 minutes, Task 1 (at least 150 words) and Task 2 (at least 250 words). Speaking: 11 to 14 minutes, face to face, in 3 parts. The whole test takes about 2 hours 45 minutes."
+        },
+        {
+          "heading": "How bands are worked out",
+          "body": "Listening and Reading: one mark per correct answer, no marks lost for wrong answers, and the mark out of 40 converts to a band. As a guide, about 30 correct is band 7 and about 35 is band 8. Writing and Speaking are marked by examiners on four equally weighted criteria. In Writing, Task 2 counts for more than Task 1."
+        },
+        {
+          "heading": "The overall score and rounding",
+          "body": "Your overall band is the average of the four papers, rounded to the nearest half band. An average ending in .25 goes up to the next half band; one ending in .75 goes up to the next whole band. So 6.25 becomes 6.5, and 6.75 becomes 7."
+        },
+        {
+          "heading": "Academic or General Training",
+          "body": "Listening and Speaking are the same in both. Reading and Writing differ: Academic uses academic texts and a report on a chart or diagram; General Training uses everyday texts and a letter. Check which one your university or visa needs before you book."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "band score",
+          "meaning": "a score from 0 to 9 showing your level of English"
+        },
+        {
+          "term": "raw score",
+          "meaning": "the number of correct answers out of 40"
+        },
+        {
+          "term": "criterion",
+          "meaning": "one of the standards an examiner uses to mark (plural: criteria)"
+        },
+        {
+          "term": "to round",
+          "meaning": "to change a number to the nearest half or whole"
+        }
+      ],
+      "source": {
+        "title": "The test in one page",
+        "type": "Information: test guide",
+        "attribution": "Original companion text written for this course",
+        "text": "IELTS does not have a pass mark. It reports your level on a scale from 0 to 9, in whole and half bands, and each university or employer decides what it needs. Many undergraduate courses ask for 6.0 or 6.5 overall; competitive courses may ask for 7.0 or more, sometimes with a minimum in every paper.\n\nListening, Reading and Writing are taken on the same day with no break between them. Speaking may be on the same day or up to a week before or after.\n\nIn Listening and Reading every question is worth one mark, so an easy question and a hard one count the same. Never leave an answer blank: there is no penalty for a wrong guess. Spelling and grammar must be correct, and you must keep to the word limit given in the instructions.\n\nIn Writing and Speaking there are no 'right answers'. Examiners compare what you produce with public band descriptors. Knowing those descriptors is the fastest way to stop losing marks you could keep.\n\nA band 9 means near-expert English. Tricks cannot take a band 5 user to band 9 in a week. What good technique does is make sure the score you get is the highest your English can earn."
+      },
+      "questions": [
+        {
+          "q": "A candidate scores Listening 7.5, Reading 6.5, Writing 6.0 and Speaking 7.0. Work out the overall band and show the rounding.",
+          "marks": 3,
+          "guidance": [
+            "Total 27.0; average 6.75",
+            "An average ending in .75 rounds up to the next whole band",
+            "Overall band 7.0"
+          ]
+        },
+        {
+          "q": "Explain three ways candidates lose marks in Listening and Reading that have nothing to do with understanding.",
+          "marks": 3,
+          "guidance": [
+            "Leaving answers blank",
+            "Spelling or grammar mistakes in the answer",
+            "Writing more words than the limit allows"
+          ]
+        },
+        {
+          "q": "Write down your target: the overall band you need, any minimum per paper, and your test date. Then note which paper you expect to be weakest and why.",
+          "marks": 4,
+          "guidance": [
+            "A specific overall band and any minimum per paper",
+            "A test date or month",
+            "An honest judgement of your weakest paper",
+            "One reason, with an example"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Work out the overall band: Listening 6.5, Reading 6.5, Writing 5.0, Speaking 7.0.",
+          "marks": 2,
+          "model": "Average 6.25, which rounds up to 6.5."
+        },
+        {
+          "q": "Work out the overall band: Listening 6.5, Reading 6.5, Writing 5.5, Speaking 6.0.",
+          "marks": 2,
+          "model": "Average 6.125, which is nearer to 6.0 than to 6.5, so the overall band is 6.0."
+        }
+      ]
+    },
+    {
+      "id": "ielts-s2",
+      "title": "Your study plan: from your level now to your target band",
+      "summary": "Find your starting level, understand what each band looks like and build a weekly plan that actually raises it.",
+      "minutes": 40,
+      "objectives": [
+        "Describe what the main bands mean",
+        "Diagnose your current level in each paper",
+        "Plan weekly practice with an error log"
+      ],
+      "notes": [
+        {
+          "heading": "What the bands mean",
+          "body": "Band 9 expert user; 8 very good user; 7 good user, with occasional inaccuracies; 6 competent user, effective despite some errors; 5 modest user, partial command; 4 limited user, basic competence in familiar situations. Each band is a real step in language ability."
+        },
+        {
+          "heading": "Diagnose first",
+          "body": "Take one full practice test under timed conditions before you plan anything. Mark Listening and Reading out of 40. For Writing and Speaking, compare your work with the public band descriptors or ask a teacher. Your plan should start from the weakest paper."
+        },
+        {
+          "heading": "Two kinds of work",
+          "body": "Technique (knowing the question types, timing, what examiners reward) can be learned in weeks and stops you wasting marks. Language level (vocabulary, grammar, listening speed) grows slowly, through daily reading, listening and corrected writing. You need both; most people do only the first."
+        },
+        {
+          "heading": "The error log",
+          "body": "After every practice task, write down each mistake, why it happened (did not know the word, misread the question, spelling, ran out of time) and the fix. Review the log weekly. Repeated mistakes are your real syllabus."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "diagnose",
+          "meaning": "to find out exactly what the problem is"
+        },
+        {
+          "term": "band descriptor",
+          "meaning": "the official description of performance at each band"
+        },
+        {
+          "term": "timed conditions",
+          "meaning": "working with the same time limit as the real test"
+        },
+        {
+          "term": "error log",
+          "meaning": "a written record of your mistakes and how to fix them"
+        }
+      ],
+      "source": {
+        "title": "Two candidates, twelve weeks",
+        "type": "Case study",
+        "attribution": "Original companion text written for this course",
+        "text": "Hana and Yusuf both started at band 5.5 and both needed 6.5.\n\nHana bought a book of 'secret tips' and did one practice test every day for twelve weeks. She never checked why her answers were wrong. Her Reading mark moved from 21 to 24 and then stopped. Her Writing stayed at 5.5, because every essay repeated the same errors and nobody had told her what they were.\n\nYusuf did one test in week one and kept an error log. It showed three things: he lost Listening marks through spelling, he ran out of time on the third Reading passage, and his essays had ideas but no clear position. So he practised spelling aloud, did single passages against a twenty-minute clock, and rewrote each essay after feedback. He also read one news article and listened to one podcast every day.\n\nAfter twelve weeks Yusuf scored 6.5. He had done fewer practice tests than Hana, and learned far more from each one."
+      },
+      "questions": [
+        {
+          "q": "What did Yusuf's error log show, and what did he do about each problem?",
+          "marks": 6,
+          "guidance": [
+            "Spelling in Listening: practised spelling aloud",
+            "Time on the third Reading passage: timed single passages",
+            "Essays without a clear position: rewrote after feedback",
+            "Each fix matches a diagnosed cause"
+          ]
+        },
+        {
+          "q": "Why did Hana's score stop improving?",
+          "marks": 3,
+          "guidance": [
+            "She repeated tests without analysing mistakes",
+            "She had no feedback on her writing",
+            "She relied on tips, not on building language"
+          ]
+        },
+        {
+          "q": "Write your own weekly plan: for each paper, say how many sessions you will do, how long, and what exactly you will practise.",
+          "marks": 6,
+          "guidance": [
+            "All four papers included",
+            "More time on the weakest paper",
+            "Daily reading and listening for language level",
+            "A fixed time each week to review the error log"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Classify each activity as technique or language level: (a) learning the True/False/Not Given rules (b) reading a science article every day (c) timing yourself on Task 1.",
+          "marks": 3,
+          "model": "(a) technique (b) language level (c) technique"
+        },
+        {
+          "q": "Write one error-log entry for this mistake: you wrote 'enviroment' in a Listening answer.",
+          "marks": 2,
+          "model": "Mistake: spelt 'environment' without the n. Cause: spelling of a common academic word. Fix: add to spelling list; write it five times; test again on Friday."
+        }
+      ]
+    }
+  ]
+}

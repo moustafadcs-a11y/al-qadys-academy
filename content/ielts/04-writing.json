@@ -1,0 +1,392 @@
+{
+  "id": "ielts-writing",
+  "title": "Writing",
+  "description": "Task 1 and Task 2: what each asks, how they are marked, model answers and how to move up the bands.",
+  "lessons": [
+    {
+      "id": "ielts-w1",
+      "title": "Writing Task 1 (Academic): charts and the overview",
+      "summary": "Describe a chart in 150 words in 20 minutes, with the overview that examiners look for first.",
+      "minutes": 55,
+      "objectives": [
+        "Structure a Task 1 report in four parts",
+        "Write a clear overview of the main trends",
+        "Select and compare key features with accurate data"
+      ],
+      "notes": [
+        {
+          "heading": "What Task 1 asks",
+          "body": "You are given a graph, chart, table or diagram and must summarise the main features in at least 150 words. Spend about 20 minutes: Task 2 carries more weight. Do not give opinions or explain causes; report what the data shows."
+        },
+        {
+          "heading": "Four parts",
+          "body": "1 Introduction: paraphrase the question in one sentence. 2 Overview: the two or three most important trends or contrasts, with no numbers. 3 and 4 Two detail paragraphs, grouping the data logically and comparing. A report with no clear overview is held to a low band for Task Achievement, however good the detail."
+        },
+        {
+          "heading": "Select, group, compare",
+          "body": "You cannot describe every number. Choose the highest and lowest, the biggest changes, and anything that crosses over. Group similar items in one paragraph. Use comparisons: twice as high as, far lower than, while, whereas."
+        },
+        {
+          "heading": "Language of change",
+          "body": "Verbs: rise, climb, fall, drop, level off, fluctuate, peak at. Adverbs: sharply, steadily, slightly. Nouns: a sharp rise in, a gradual decline in. Vary the grammar: 'Sales rose sharply' and 'There was a sharp rise in sales'."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "overview",
+          "meaning": "a summary of the main trends without detail"
+        },
+        {
+          "term": "to fluctuate",
+          "meaning": "to rise and fall repeatedly"
+        },
+        {
+          "term": "to level off",
+          "meaning": "to stop rising or falling and stay the same"
+        },
+        {
+          "term": "respectively",
+          "meaning": "in the same order as the things just mentioned"
+        }
+      ],
+      "source": {
+        "title": "Model answer: how students travelled to one university",
+        "type": "Model answer: Task 1 report",
+        "attribution": "Original companion text written for this course",
+        "text": "THE TASK\nThe table shows the percentage of students at one university who used four ways of travelling to campus in 2005, 2015 and 2025. Car: 45, 34, 20. Bus: 30, 33, 35. Bicycle: 10, 18, 30. Walking: 15, 15, 15.\n\nMODEL ANSWER\nThe table compares how students at a university travelled to campus in three years between 2005 and 2025.\n\nOverall, car use fell considerably over the period, while cycling grew to become almost as common as taking the bus. The proportion of students who walked did not change.\n\nIn 2005 the car was the most popular choice, used by 45 per cent of students. This figure dropped to 34 per cent in 2015 and then to 20 per cent in 2025, less than half its original level. By contrast, the share of students cycling tripled, from 10 per cent to 30 per cent, with the faster growth coming between 2015 and 2025, when it rose by twelve percentage points.\n\nBus travel rose only slightly, from 30 to 35 per cent, but this was enough to make it the most common method by 2025. Walking remained constant at 15 per cent throughout, which made it the least used form of travel in the final year."
+      },
+      "questions": [
+        {
+          "q": "Identify the overview in the model answer and explain why it contains no figures.",
+          "marks": 3,
+          "guidance": [
+            "'Overall, car use fell considerably… did not change.'",
+            "It gives the main trends and one contrast",
+            "Figures belong in the detail paragraphs; the overview shows the big picture"
+          ]
+        },
+        {
+          "q": "How has the writer grouped the information in the two detail paragraphs?",
+          "marks": 3,
+          "guidance": [
+            "Paragraph 3: the two big changes, car and bicycle, contrasted",
+            "Paragraph 4: the two stable or nearly stable methods, bus and walking",
+            "Grouping by pattern, not by listing each row"
+          ]
+        },
+        {
+          "q": "Write a Task 1 report (at least 150 words, 20 minutes) on this data. Percentage of households with each device in 2010 and 2025: landline telephone 80, 35; laptop 55, 78; tablet 5, 60; smart speaker 0, 40. This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Task Achievement: introduction, clear overview, key features, accurate figures, no opinion",
+            "Coherence and Cohesion: logical grouping, paragraphs, linking words",
+            "Lexical Resource: varied language of change and comparison",
+            "Grammatical Range and Accuracy: mix of sentence types, correct tenses"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite using a noun phrase: 'Car use fell sharply.'",
+          "marks": 1,
+          "model": "There was a sharp fall in car use."
+        },
+        {
+          "q": "Write an overview sentence for the device data in Question 3.",
+          "marks": 3,
+          "model": "Overall, ownership of every device except the landline increased, with tablets and smart speakers showing the most dramatic growth, while landlines became far less common."
+        }
+      ]
+    },
+    {
+      "id": "ielts-w2",
+      "title": "Writing Task 1: processes, maps and letters",
+      "summary": "Handle the other Task 1 types: a process diagram, a pair of maps, and the General Training letter.",
+      "minutes": 55,
+      "objectives": [
+        "Describe a process using the passive and sequencing words",
+        "Describe changes between two maps",
+        "Match the tone of a General Training letter to its reader"
+      ],
+      "notes": [
+        {
+          "heading": "Processes",
+          "body": "Count the stages and say whether the process is natural or man-made, linear or a cycle: that is your overview. Use the present simple passive ('the beans are dried') and sequencers: first, next, after that, once, finally. There are no trends and usually no numbers."
+        },
+        {
+          "heading": "Maps",
+          "body": "Two maps show a place at different times. The overview says how the place changed in general (more built up, more facilities, less green space). Use the past or present perfect passive ('a car park was built', 'the trees have been removed') and location language (to the north of, next to, in the centre)."
+        },
+        {
+          "heading": "General Training letters",
+          "body": "The question gives a situation and three bullet points: cover all three, in at least 150 words. Decide the tone from the reader: formal for a manager or company (Dear Sir or Madam, Yours faithfully), informal for a friend (Dear Sam, Best wishes). Mixing tones costs marks."
+        },
+        {
+          "heading": "Same criteria",
+          "body": "All Task 1 types are marked on Task Achievement, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. An overview (or, in a letter, a clear purpose) is essential in every type."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "the passive",
+          "meaning": "a verb form such as 'is made' where the action matters more than who does it"
+        },
+        {
+          "term": "stage",
+          "meaning": "one step in a process"
+        },
+        {
+          "term": "to demolish",
+          "meaning": "to knock down a building"
+        },
+        {
+          "term": "tone",
+          "meaning": "how formal or friendly a piece of writing sounds"
+        }
+      ],
+      "source": {
+        "title": "Model answer: how olive oil is produced",
+        "type": "Model answer: Task 1 process",
+        "attribution": "Original companion text written for this course",
+        "text": "THE TASK\nThe diagram shows how olive oil is produced. Stages: harvesting (by hand or machine), washing, crushing into paste, pressing, separating oil from water, storing in steel tanks, bottling.\n\nMODEL ANSWER\nThe diagram illustrates the stages by which olives are turned into bottled olive oil.\n\nOverall, this is a linear, man-made process consisting of seven stages, beginning with the harvest and ending when the oil is bottled for sale.\n\nFirst, the olives are picked from the trees, either by hand or by machine. They are then taken to the mill, where they are washed to remove leaves and dirt. Once they are clean, the olives are crushed, stones included, until they form a thick paste.\n\nIn the next stage, the paste is pressed so that liquid is released. The liquid that emerges at this point is not yet pure oil: it is a mixture of oil and water, and the two must be separated before the process can continue. After that, the oil is stored in steel tanks, which protect it from light and air. Finally, it is poured into bottles and is ready to be distributed."
+      },
+      "questions": [
+        {
+          "q": "Find five passive verb forms in the model answer and explain why the passive is used.",
+          "marks": 4,
+          "guidance": [
+            "are picked, are washed, are crushed, is pressed, are separated, is stored, is poured",
+            "The action is more important than the person doing it",
+            "The doer is unknown or obvious"
+          ]
+        },
+        {
+          "q": "What information does the overview give, and why does it suit a process task?",
+          "marks": 3,
+          "guidance": [
+            "Type of process: linear, man-made",
+            "Number of stages: seven",
+            "Start and end points",
+            "There are no trends, so the overview summarises the shape of the process"
+          ]
+        },
+        {
+          "q": "Choose one task (at least 150 words). ACADEMIC: describe how a letter gets from the writer to the reader: writing, posting, collection, sorting by machine, transport, local sorting, delivery. GENERAL TRAINING: you bought a jacket online and it arrived damaged; write to the company to describe the problem, explain what you have done so far, and say what you want them to do. This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Task Achievement: overview or clear purpose; all stages or all three bullet points covered",
+            "Coherence and Cohesion: sequencers or clear paragraphs",
+            "Lexical Resource: precise verbs; consistent tone in a letter",
+            "Grammatical Range and Accuracy: accurate passives or polite request forms"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Put into the passive: 'Workers wash the olives and then crush them.'",
+          "marks": 2,
+          "model": "The olives are washed and then crushed."
+        },
+        {
+          "q": "Write one sentence describing a change between two maps: in 1990 there was a park; now there is a car park.",
+          "marks": 2,
+          "model": "The park that existed in 1990 has been replaced by a car park."
+        }
+      ]
+    },
+    {
+      "id": "ielts-w3",
+      "title": "Writing Task 2: understanding the question and planning",
+      "summary": "Answer exactly what is asked in a four-paragraph essay of at least 250 words, with a clear position.",
+      "minutes": 60,
+      "objectives": [
+        "Recognise the main Task 2 question types",
+        "Plan an essay in five minutes",
+        "State and maintain a clear position"
+      ],
+      "notes": [
+        {
+          "heading": "What Task 2 asks",
+          "body": "An essay of at least 250 words in about 40 minutes, on a general topic. It counts for more than Task 1. You are marked on Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy."
+        },
+        {
+          "heading": "Question types",
+          "body": "Opinion: 'To what extent do you agree or disagree?' Discussion: 'Discuss both views and give your own opinion.' Problem and solution; advantages and disadvantages; and two-part questions that ask two things directly. Underline every instruction: if the question has two parts, an essay answering one cannot score well."
+        },
+        {
+          "heading": "Four paragraphs",
+          "body": "Introduction: paraphrase the topic and state your position or what the essay will do. Body 1 and Body 2: one main idea each, explained and supported with an example. Conclusion: answer the question again in different words. No new ideas in the conclusion."
+        },
+        {
+          "heading": "Plan before you write",
+          "body": "Take five minutes. Decide your position, choose two main ideas, and note one example for each. Candidates who start writing at once usually drift off the question in the third paragraph."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "position",
+          "meaning": "your point of view on the question"
+        },
+        {
+          "term": "to what extent",
+          "meaning": "how much"
+        },
+        {
+          "term": "to paraphrase",
+          "meaning": "to express the same idea in different words"
+        },
+        {
+          "term": "to support",
+          "meaning": "to give reasons or examples that prove a point"
+        }
+      ],
+      "source": {
+        "title": "Model answer: an opinion essay",
+        "type": "Model answer: Task 2 essay",
+        "attribution": "Original companion text written for this course",
+        "text": "THE QUESTION\nSome people think that all university students should study whatever they like. Others believe that they should only be allowed to study subjects that will be useful in the future, such as those related to science and technology. Discuss both views and give your own opinion.\n\nMODEL ANSWER\nPeople disagree about whether students should choose their degree freely or be directed towards subjects with obvious practical value. This essay considers both views and argues that freedom of choice produces better results for individuals and for society.\n\nThose who favour restricting choice point out that countries need engineers, doctors and programmers, and that public money spent on education should meet those needs. A graduate in a shortage subject is also more likely to find well-paid work, which benefits the student too.\n\nHowever, there are stronger reasons to let students decide. First, people work harder and achieve more when they study what interests them; a reluctant engineer is unlikely to become a good one. Secondly, nobody can be certain which subjects will be useful in thirty years. Many of today's jobs in design, media and data did not exist a generation ago, and they were often created by people with unexpected backgrounds.\n\nIn conclusion, although governments are right to encourage science and technology, I believe students should remain free to choose. Motivation and adaptability matter more than a fixed list of approved subjects.\n\n(This model is shorter than a full answer. In the exam, develop each body paragraph further so that you pass 250 words.)"
+      },
+      "questions": [
+        {
+          "q": "Which type of question is this, and how does the essay show that it answers every part?",
+          "marks": 4,
+          "guidance": [
+            "A discussion question: both views plus own opinion",
+            "Body 1 presents the view for restricting choice",
+            "Body 2 presents the other view and the writer's reasons",
+            "The introduction and conclusion both state the writer's position"
+          ]
+        },
+        {
+          "q": "The model is under 250 words. Add two or three sentences to the first body paragraph to develop its idea with an example.",
+          "marks": 4,
+          "guidance": [
+            "A specific, relevant example",
+            "The example is explained, not just named",
+            "It stays on the paragraph's single main idea",
+            "Accurate linking to the previous sentence"
+          ]
+        },
+        {
+          "q": "Write a complete essay (at least 250 words, 40 minutes): 'Some people believe that children should start learning a foreign language at primary school rather than secondary school. Do the advantages of this outweigh the disadvantages?' This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Task Response: all parts answered, clear position throughout, ideas developed",
+            "Coherence and Cohesion: four clear paragraphs, logical order, varied linking",
+            "Lexical Resource: topic vocabulary used precisely, few repetitions",
+            "Grammatical Range and Accuracy: complex sentences with few errors"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Identify the question type: 'In many cities, traffic is getting worse. What are the causes, and what can be done about it?'",
+          "marks": 1,
+          "model": "Problem (causes) and solution: a two-part question. Both parts must be answered."
+        },
+        {
+          "q": "Write an introduction (two sentences) for the traffic question.",
+          "marks": 3,
+          "model": "Congestion has become a daily fact of life in many of the world's cities. This essay examines the main reasons for the problem and suggests two measures that could reduce it."
+        }
+      ]
+    },
+    {
+      "id": "ielts-w4",
+      "title": "Writing Task 2: from band 6 to band 7 and above",
+      "summary": "See exactly what separates the bands on each criterion, and upgrade a paragraph step by step.",
+      "minutes": 60,
+      "objectives": [
+        "Explain what each of the four criteria rewards",
+        "Develop an idea fully instead of listing points",
+        "Upgrade vocabulary and sentence structure without errors"
+      ],
+      "notes": [
+        {
+          "heading": "Task Response",
+          "body": "Band 6 addresses the question but some parts are thin or the position wavers. Band 7 and above covers every part, keeps one position throughout, and extends each main idea with explanation and example. Writing under 250 words, or going off topic, is penalised."
+        },
+        {
+          "heading": "Coherence and Cohesion",
+          "body": "Higher bands show clear progression: each paragraph has one central topic and the reader never gets lost. Linking words are used accurately and not mechanically. Starting every sentence with 'Moreover' or 'Furthermore' reads as band 6, not band 8."
+        },
+        {
+          "heading": "Lexical Resource",
+          "body": "Examiners reward precise, natural word combinations (collocations): 'pose a threat', 'a growing demand', 'tackle a problem'. Rare words used wrongly lower the score. Memorised sentences that could fit any essay are recognised and ignored."
+        },
+        {
+          "heading": "Grammatical Range and Accuracy",
+          "body": "Band 7 needs a variety of complex structures with frequent error-free sentences. Use relative clauses, conditionals and concessions ('although', 'while'), but only forms you control. Leave three minutes to check articles, verb agreement and plurals: these small errors add up."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "collocation",
+          "meaning": "words that naturally go together, such as 'heavy rain'"
+        },
+        {
+          "term": "progression",
+          "meaning": "the way ideas move forward logically"
+        },
+        {
+          "term": "concession",
+          "meaning": "admitting that the other side has a point"
+        },
+        {
+          "term": "mechanical",
+          "meaning": "done automatically, without thought"
+        }
+      ],
+      "source": {
+        "title": "One paragraph, three versions",
+        "type": "Worked example: upgrading a paragraph",
+        "attribution": "Original companion text written for this course",
+        "text": "THE QUESTION\nMany people now work from home. Is this a positive or a negative development?\n\nVERSION A (about band 5)\nWork from home is good. People save time. Also they save money. Moreover they are happy. Furthermore company save money too. So it is positive.\n\nVERSION B (about band 6)\nWorking from home has many advantages. Firstly, people do not need to travel to work, so they save time and money. Secondly, companies can save money because they do not need big offices. Therefore, I think it is a positive development.\n\nVERSION C (about band 7 to 8)\nThe most significant benefit of working from home is the time it returns to employees. Someone who previously spent two hours a day commuting gains ten hours a week, which can be devoted to family, exercise or rest. This, in turn, tends to reduce stress and improve concentration, so the employer benefits as well. Although some workers miss the social contact of an office, this drawback can largely be addressed by meeting colleagues in person once or twice a week.\n\nWHAT CHANGED\nVersion C makes one point, not four. It explains the point, gives a concrete example with a figure, follows the consequence through, and answers an objection. Its linking is inside the sentences ('which', 'so', 'although'), not bolted onto the front."
+      },
+      "questions": [
+        {
+          "q": "Compare Versions B and C. What does C do to develop its idea that B does not?",
+          "marks": 5,
+          "guidance": [
+            "One main idea instead of two listed points",
+            "A concrete example: two hours a day, ten hours a week",
+            "Follows the consequence: less stress, better concentration",
+            "Includes and answers an objection",
+            "Linking within sentences, not only at the start"
+          ]
+        },
+        {
+          "q": "Find three collocations in Version C and two different ways the writer links ideas.",
+          "marks": 4,
+          "guidance": [
+            "Collocations: 'significant benefit', 'reduce stress', 'improve concentration', 'social contact', 'address a drawback'",
+            "Linking: relative clause 'which can be devoted'",
+            "'This, in turn'; 'so'; concession with 'Although'"
+          ]
+        },
+        {
+          "q": "Upgrade this paragraph to band 7 level (80 to 100 words): 'Tourism is good for country. It bring money. Also people get jobs. Moreover tourists learn culture. So tourism is good.' This task is marked in bands from 0 to 9.",
+          "marks": 9,
+          "guidance": [
+            "Task Response: one main idea, fully developed",
+            "Coherence and Cohesion: logical flow, linking inside sentences",
+            "Lexical Resource: accurate collocations, no forced rare words",
+            "Grammatical Range and Accuracy: complex sentences, correct articles and verb agreement"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Correct the errors: 'Company save money because they does not need a big offices.'",
+          "marks": 3,
+          "model": "Companies save money because they do not need big offices."
+        },
+        {
+          "q": "Replace the mechanical linkers: 'Moreover, cars pollute. Furthermore, cars are noisy. In addition, cars are dangerous.'",
+          "marks": 3,
+          "model": "Cars not only pollute the air but also create constant noise, and they remain one of the leading causes of accidental death."
+        }
+      ]
+    }
+  ]
+}

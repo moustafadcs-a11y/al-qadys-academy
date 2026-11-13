@@ -1,0 +1,228 @@
+{
+  "ielts-sp1": {
+    "check": [
+      {
+        "q": "How long is the Speaking test?",
+        "options": [
+          "11 to 14 minutes",
+          "30 minutes",
+          "5 minutes"
+        ]
+      },
+      {
+        "q": "What is the best length for a Part 1 answer?",
+        "options": [
+          "Two or three sentences",
+          "One word",
+          "Two minutes"
+        ]
+      },
+      {
+        "q": "Memorised answers improve your score.",
+        "tf": false,
+        "why": "Examiners recognise them and move to another topic."
+      },
+      {
+        "q": "Which is NOT one of the four Speaking criteria?",
+        "options": [
+          "Handwriting",
+          "Pronunciation",
+          "Lexical Resource"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "A Part 1 exchange",
+      "text": "Examiner: Let us talk about your home town. Where are you from?\nCandidate: I am from Alexandria, on the north coast of Egypt. It is a big city, but it feels quite relaxed because of the sea.\nExaminer: What do you like most about it?\nCandidate: Definitely the seafront. In the evenings half the city seems to be walking there, and you can buy grilled corn from the stalls.\nExaminer: Has it changed much since you were a child?\nCandidate: Quite a lot, to be honest. There is far more traffic now, and many of the old buildings have been replaced by towers.",
+      "questions": [
+        {
+          "q": "Where is the candidate from?",
+          "options": [
+            "Alexandria",
+            "Cairo",
+            "Amman"
+          ]
+        },
+        {
+          "q": "What does the candidate like most?",
+          "options": [
+            "The seafront",
+            "The towers",
+            "The traffic"
+          ]
+        },
+        {
+          "q": "How has the city changed?",
+          "options": [
+            "More traffic and new towers",
+            "Fewer people",
+            "It has become quieter"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Answer these Part 1 questions aloud, one after another: Where are you from? What do you like most about it? Has it changed since you were a child?",
+      "points": [
+        "Answer directly first",
+        "Add a reason or detail",
+        "Use the past for the last question"
+      ],
+      "starters": [
+        "I am from…, which is…",
+        "What I like most is…",
+        "It has changed quite a lot: …"
+      ]
+    }
+  },
+  "ielts-sp2": {
+    "check": [
+      {
+        "q": "How long do you have to prepare?",
+        "options": [
+          "One minute",
+          "Two minutes",
+          "No time"
+        ]
+      },
+      {
+        "q": "If the examiner stops you after two minutes, it means…",
+        "options": [
+          "the time is up, which is normal",
+          "you made a mistake",
+          "you failed"
+        ]
+      },
+      {
+        "q": "Your notes should be full sentences.",
+        "tf": false,
+        "why": "Write key words only; there is no time for sentences."
+      },
+      {
+        "q": "Type the name of the card you are given in Part 2: a ___ card.",
+        "gap": [
+          "cue"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "A candidate's Part 2 talk",
+      "text": "I am going to describe a place I would love to go back to, which is a small village in the mountains called Ain Dara. I went there two summers ago with my cousins. We stayed in my great-uncle's house, which had no internet at all, and at first I thought I would be terribly bored. In fact, we spent every day outside. We picked figs, swam in a freezing river, and in the evenings the whole street sat outside and told stories. What struck me most was the silence at night. I would like to return because I have never slept so well, before or since.",
+      "questions": [
+        {
+          "q": "When did the speaker go?",
+          "options": [
+            "Two summers ago",
+            "Last winter",
+            "As a small child"
+          ]
+        },
+        {
+          "q": "What did the speaker expect at first?",
+          "options": [
+            "To be bored",
+            "To be frightened",
+            "To be ill"
+          ]
+        },
+        {
+          "q": "Why does the speaker want to return?",
+          "options": [
+            "They slept better there than anywhere",
+            "The internet was fast",
+            "The river was warm"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Take one minute to make notes, then speak for two minutes: 'Describe a teacher who influenced you.'",
+      "points": [
+        "Who they were and what they taught",
+        "One particular occasion, told as a story",
+        "Why they influenced you"
+      ],
+      "starters": [
+        "I would like to talk about…",
+        "What changed my mind was…",
+        "Thinking about it now, …"
+      ]
+    }
+  },
+  "ielts-sp3": {
+    "check": [
+      {
+        "q": "Part 3 questions are mainly about…",
+        "options": [
+          "ideas and society in general",
+          "your daily routine",
+          "spelling your name"
+        ]
+      },
+      {
+        "q": "If the examiner asks 'Why?', it means…",
+        "options": [
+          "you have a chance to say more",
+          "your answer was wrong",
+          "the test is over"
+        ]
+      },
+      {
+        "q": "Speaking very fast is the same as being fluent.",
+        "tf": false,
+        "why": "Fluency is smooth, connected speech, not speed."
+      },
+      {
+        "q": "Which phrase introduces the other side of an argument?",
+        "options": [
+          "Having said that",
+          "For instance",
+          "First of all"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "A Part 3 exchange",
+      "text": "Examiner: Why do you think some people find it difficult to learn a foreign language?\nCandidate: I suppose the main reason is lack of practice. Many people study grammar for years but hardly ever have a real conversation, so when they need to speak, nothing comes out.\nExaminer: Is that the only reason?\nCandidate: No, I think confidence matters too. Adults in particular are afraid of sounding foolish, whereas small children do not mind making mistakes. Having said that, adults can be better at understanding rules, so it is not all bad news.",
+      "questions": [
+        {
+          "q": "What is the main reason the candidate gives?",
+          "options": [
+            "Lack of practice",
+            "Poor teachers",
+            "Difficult grammar"
+          ]
+        },
+        {
+          "q": "What do adults fear?",
+          "options": [
+            "Sounding foolish",
+            "Failing exams",
+            "Forgetting words"
+          ]
+        },
+        {
+          "q": "What advantage do adults have?",
+          "options": [
+            "They understand rules better",
+            "They have more time",
+            "They never make mistakes"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Answer aloud in about 40 seconds: 'Do you think teachers will be replaced by technology in the future?'",
+      "points": [
+        "Buy a moment to think",
+        "Opinion, reason and example",
+        "The other side, then a conclusion"
+      ],
+      "starters": [
+        "That is an interesting question…",
+        "For instance, …",
+        "Having said that, …"
+      ]
+    }
+  }
+}
