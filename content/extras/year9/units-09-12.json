@@ -1,0 +1,186 @@
+{
+  "y9-b9-r": {
+    "outcomes": ["9.4i", "9.4g", "9.4h", "9.1a", "9.1b"],
+    "check": [
+      { "q": "'Buses clear their throats' is an example of…", "options": ["personification", "simile", "fact", "rhyme"], "why": "The buses are given a human action." },
+      { "q": "How long has the commuter lived in the city?", "options": ["Eleven years", "One day", "Six years"] },
+      { "q": "Which text presents the city as friendly?", "options": ["Text A, the visitor", "Text B, the commuter", "Both texts", "Neither text"] },
+      { "q": "Which simile shows that the commuter feels powerless?", "options": ["like parcels on a belt", "like a giant stretching", "as if a bell has rung"], "why": "Parcels have no choice about where they are sent." }
+    ],
+    "listening": {
+      "title": "A walking tour of the old town",
+      "text": "Good morning, and welcome to the old town. We are standing in Clock Square, which has been the heart of the city for six hundred years. The tower behind me leans slightly to the left; locals say it is bowing to the river. In a moment we will walk down Spice Street, the narrowest street in the city, where you can touch both walls at once. The tour ends at the harbour at half past twelve. Please stay together: the old town was designed to confuse invaders, and it still confuses tourists.",
+      "questions": [
+        { "q": "How old is Clock Square?", "options": ["Six hundred years", "Sixty years", "Twelve hundred years"] },
+        { "q": "What is special about Spice Street?", "options": ["It is the narrowest street in the city", "It leans to the left", "It leads to the tower"] },
+        { "q": "Where and when does the tour end?", "options": ["At the harbour at half past twelve", "In Clock Square at noon", "At the river at one o'clock"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe your town or city to a visitor. Is it a good place to live?",
+      "points": ["One thing you love about it", "One thing you would change", "One sentence that personifies the place"],
+      "starters": ["The first thing you notice is…", "The town wakes up when…", "If I could change one thing, …"]
+    }
+  },
+  "y9-b9-w": {
+    "outcomes": ["9.6d", "9.6c", "9.5b", "9.5d", "9.1c"],
+    "check": [
+      { "q": "Choose the correct word: '___ the bus nor the tram goes to the airport.'", "options": ["Neither", "Either", "Both", "None"] },
+      { "q": "Which sentence contains a double negative?", "options": ["I don't know nothing about it.", "I know nothing about it.", "I don't know anything about it.", "Nobody knows about it."] },
+      { "q": "Type one word: 'not unusual' means ___.", "gap": ["common", "usual", "normal", "ordinary"] },
+      { "q": "In a balanced discussion, where do you give your own opinion?", "options": ["In the conclusion", "In the first sentence", "In every paragraph", "Nowhere"] }
+    ],
+    "listening": {
+      "title": "Town or country?",
+      "text": "Nour: I could never live in a village. There is neither a cinema nor a decent bus.\nSami: But there is no traffic either. I can cycle to school in ten minutes.\nNour: And at the weekend? What do you do?\nSami: We swim in the river or play football. It is not exciting, but it is not boring either.\nNour: In the city I can choose either the museum or the market, and both are free.\nSami: And both are crowded.\nNour: True. Perhaps neither of us will change the other's mind.\nSami: Come and visit. Then decide.",
+      "questions": [
+        { "q": "According to Nour, what does a village lack?", "options": ["A cinema and a decent bus", "A river and a football pitch", "A school"] },
+        { "q": "How does Sami get to school?", "options": ["He cycles", "He takes the bus", "He walks for an hour"] },
+        { "q": "What does Sami suggest at the end?", "options": ["Nour should visit and then decide", "Nour should move to the village", "They should stop talking about it"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Is life better in a city or in the countryside? Give both sides, then your own view.",
+      "points": ["Two advantages of city life", "Two disadvantages", "Your conclusion, using 'neither' or 'either'"],
+      "starters": ["On the one hand, …", "On the other hand, …", "In the end, neither… nor…"]
+    }
+  },
+  "y9-b10-r": {
+    "outcomes": ["9.4g", "9.4f", "9.4d", "9.1a", "9.1e"],
+    "check": [
+      { "q": "What is the purpose of Rania's speech?", "options": ["To persuade students to join people who sit on the bench", "To explain how to paint a bench", "To thank the teachers"] },
+      { "q": "'Turned a blind eye' means…", "options": ["pretended not to notice", "looked very carefully", "closed both eyes", "lost their sight"] },
+      { "q": "How many students sat on the bench in the first week?", "options": ["Nine", "Three", "Ninety"] },
+      { "q": "Which words are the call to action?", "options": ["Break the ice. Say hello.", "I am Rania from 9B.", "People said it was a drop in the ocean."], "why": "A call to action tells the audience exactly what to do." }
+    ],
+    "listening": {
+      "title": "School radio: the litter pick",
+      "text": "This is school radio with a message from the eco-club. Last Friday, fourteen of us spent one lunchtime picking up litter behind the sports hall. We filled eleven bags. Eleven! Most of it was crisp packets and plastic bottles. Some people say that one clean-up is a drop in the ocean, and they are right. That is why we are doing it again this Friday, and we need you. Gloves and bags are provided. Meet at the sports hall at half past twelve. Many hands make light work.",
+      "questions": [
+        { "q": "How many students took part last Friday?", "options": ["Fourteen", "Eleven", "Forty"] },
+        { "q": "How many bags did they fill?", "options": ["Eleven", "Fourteen", "Twelve"] },
+        { "q": "'Many hands make light work' means…", "options": ["a job is easier when many people help", "work should be done in daylight", "busy people are happier"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a short speech persuading your class to support a cause you care about.",
+      "points": ["Use 'we' and 'you'", "Give one fact or number", "End with a clear call to action"],
+      "starters": ["I want to talk to you about…", "Last year, more than…", "So here is what I am asking: …"]
+    }
+  },
+  "y9-b10-w": {
+    "outcomes": ["9.6b", "9.6c", "9.6g", "9.6e", "9.1b"],
+    "check": [
+      { "q": "What should a profile open with?", "options": ["A moment that shows the person in action", "The person's date of birth", "Your own opinion", "A list of facts"] },
+      { "q": "'I nearly threw in the towel' means that Hassan nearly…", "options": ["gave up", "washed the van", "lost his temper", "won a prize"] },
+      { "q": "Which verb is best for a quotation in which someone confesses something?", "options": ["admits", "insists", "shouts", "asks"] },
+      { "q": "How many books does the van carry today?", "options": ["More than two thousand", "Forty", "Three hundred and twelve"] }
+    ],
+    "listening": {
+      "title": "An award ceremony",
+      "text": "Our final award tonight goes to someone who has never asked for one. For twenty-two years, Mrs Salma Idris has run the breakfast club at Hill Road School. She arrives at half past six, every school day, so that no child begins lessons hungry. When the school could not afford bread, she baked it herself. When asked why she does it, she explained, 'A child cannot learn fractions on an empty stomach.' More than three thousand children have eaten at her tables. Please stand for Mrs Idris.",
+      "questions": [
+        { "q": "How long has Mrs Idris run the breakfast club?", "options": ["Twenty-two years", "Twelve years", "Thirty years"] },
+        { "q": "What time does she arrive?", "options": ["Half past six", "Half past seven", "Six o'clock"] },
+        { "q": "What did she do when the school could not afford bread?", "options": ["She baked it herself", "She closed the club", "She asked parents to pay"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Talk about a person you admire who has helped other people.",
+      "points": ["Start with a moment that shows them in action", "Give two facts about what they did", "Say what their example means to you"],
+      "starters": ["Every morning, …", "She began by…", "What I admire most is…"]
+    }
+  },
+  "y9-b11-r": {
+    "outcomes": ["9.4a", "9.4h", "9.5b", "9.1a", "9.1b"],
+    "check": [
+      { "q": "Why does Tomas choose the seat by the window?", "options": ["So that he can pretend to be interested in the car park", "Because he likes the view", "Because the teacher tells him to"] },
+      { "q": "'He opened the lid all the way.' What does this action show?", "options": ["He has stopped hiding who he is", "He has finished his lunch", "He is very hungry"] },
+      { "q": "Type the comparative of 'good'.", "gap": ["better"] },
+      { "q": "Which comparative is correct?", "options": ["more difficult", "difficulter", "more easier", "gooder"] }
+    ],
+    "listening": {
+      "title": "A message to a cousin",
+      "text": "Hi Lena, it's Tomas. You asked about the new school, so here is the truth. The first week was harder than I expected. Everyone spoke faster than my teacher at home, and I understood about half. This week is better. I have joined the basketball team, and yesterday I made a joke in English and people actually laughed. The food is worse than Mum's, obviously. But the library is bigger than our whole old school. Tell everyone I am fine. Really. Call me on Sunday.",
+      "questions": [
+        { "q": "How was the first week?", "options": ["Harder than Tomas expected", "Easier than he expected", "Exactly as he expected"] },
+        { "q": "What has Tomas joined?", "options": ["The basketball team", "The library club", "The cooking class"] },
+        { "q": "What is bigger than his whole old school?", "options": ["The library", "The canteen", "The sports hall"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a time when you were new somewhere. How did you feel at first, and later?",
+      "points": ["Where you were and why you were new", "One small detail that shows how you felt", "A comparison between the first day and now"],
+      "starters": ["On my first day, I…", "Everything was bigger than…", "Now I feel more… than…"]
+    }
+  },
+  "y9-b11-w": {
+    "outcomes": ["9.6f", "9.6h", "9.6i", "9.5d", "9.1b"],
+    "check": [
+      { "q": "Which phrase shows that the writer is reflecting?", "options": ["Looking back, I realise", "Then we went home", "The pool was cold", "My mother signed me up"] },
+      { "q": "Which sentence shows a feeling through a detail instead of telling it?", "options": ["I ate lunch in the library for a week.", "I was very lonely.", "I felt sad.", "It was a bad time."] },
+      { "q": "What changed things for the writer of 'The Swimming Club'?", "options": ["Selin lent her a pair of goggles", "She won a race", "Her family moved again"] },
+      { "q": "Type the missing word: 'I am braver ___ I was.'", "gap": ["than"] }
+    ],
+    "listening": {
+      "title": "Podcast: what I learned from moving",
+      "text": "I have moved house five times, so people often ask me for advice. Here it is. First, unpack your own room on day one; you will feel calmer when one small space is yours. Second, learn three names in the first week. Only three. Looking back, I realise that I used to wait for people to come to me, and that never worked. Third, keep one thing the same. For me it was Saturday pancakes. Wherever we lived, Saturday smelled like home. I am more confident now than I was at ten, but I still make the pancakes.",
+      "questions": [
+        { "q": "How many times has the speaker moved house?", "options": ["Five", "Three", "Ten"] },
+        { "q": "How many names should you learn in the first week?", "options": ["Three", "Five", "One"] },
+        { "q": "What did the speaker keep the same?", "options": ["Saturday pancakes", "The colour of the bedroom", "The same school"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Reflect on something you found hard at first but can do now.",
+      "points": ["What happened, with one specific detail", "What you thought at the time", "What you understand now"],
+      "starters": ["At the time I thought…", "Looking back, I realise…", "I am more… than I was."]
+    }
+  },
+  "y9-b12-r": {
+    "outcomes": ["9.4i", "9.4g", "9.4e", "9.4f", "9.1a"],
+    "check": [
+      { "q": "Which of these is a hyphenated compound adjective?", "options": ["must-have", "upgrade", "wardrobe", "season"] },
+      { "q": "'Downside' means…", "options": ["a disadvantage", "a lower floor", "a sale", "the bottom of a coat"] },
+      { "q": "How does the advert make the reader feel behind?", "options": ["By asking, 'Still wearing last season?'", "By listing the prices", "By describing the fabric"] },
+      { "q": "What does the columnist think real style is?", "options": ["Clothes that fit and last, worn with confidence", "The newest trainers", "Expensive labels"] }
+    ],
+    "listening": {
+      "title": "Radio advert: the Swap Shop",
+      "text": "Is your wardrobe full, but you have nothing to wear? Then come to the Swap Shop this Saturday at the town hall. Bring up to five items of clean, good-quality clothing and take home five different ones, completely free. No money. No waste. Last month, more than four hundred people swapped over two thousand items. You will find brand-new jackets, well-loved jeans and one-of-a-kind surprises. Doors open at ten o'clock. The Swap Shop: upgrade your style, not your spending.",
+      "questions": [
+        { "q": "How many items can you bring?", "options": ["Up to five", "Up to ten", "As many as you like"] },
+        { "q": "Where is the Swap Shop held?", "options": ["At the town hall", "At the school", "At the market"] },
+        { "q": "When do the doors open?", "options": ["At ten o'clock", "At nine o'clock", "At noon"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Do clothes show who we really are? Give your opinion with examples.",
+      "points": ["Your view in one clear sentence", "An example from school or from adverts", "One hyphenated adjective, such as 'second-hand' or 'well-made'"],
+      "starters": ["In my opinion, clothes…", "For example, at my school…", "The downside of following fashion is…"]
+    }
+  },
+  "y9-b12-w": {
+    "outcomes": ["9.6c", "9.6f", "9.6e", "9.5e", "9.1c"],
+    "check": [
+      { "q": "What should an opinion article begin with?", "options": ["A headline and a hook", "A list of facts", "Dear Sir or Madam", "The conclusion"] },
+      { "q": "What changed the writer's mind about uniform?", "options": ["Her cousin's non-uniform week", "A new jumper", "A teacher's speech"] },
+      { "q": "Which phrase is written correctly?", "options": ["a brand-new hoodie", "a brand new-hoodie", "a brandnew hoodie", "a brand, new hoodie"], "why": "The two words act as one adjective before the noun, so they are joined by a hyphen." },
+      { "q": "An opinion article should give both sides equally and offer no view.", "tf": false, "why": "It argues one clear view, although it mentions the other side once and answers it." }
+    ],
+    "listening": {
+      "title": "Radio discussion: school uniform",
+      "text": "Presenter: Today we ask: should school uniform be compulsory? Zaid?\nZaid: Yes. In the morning I do not have to think. I just put it on.\nPresenter: Salwa?\nSalwa: I disagree. Our blazers cost eighty pounds. That is not fair on large families.\nZaid: But fashionable clothes cost more than that.\nSalwa: Then make the uniform cheaper: a plain jumper, from any shop.\nZaid: Actually, I could agree with that.\nPresenter: So you both want a simpler, cheaper uniform?\nSalwa: Yes.\nZaid: Yes. As long as I still do not have to think.",
+      "questions": [
+        { "q": "How much do the blazers cost?", "options": ["Eighty pounds", "Eighteen pounds", "Forty pounds"] },
+        { "q": "Why does Zaid like uniform?", "options": ["He does not have to think in the morning", "It is fashionable", "It is cheap"] },
+        { "q": "What do the two speakers agree on in the end?", "options": ["A simpler, cheaper uniform", "No uniform at all", "More expensive blazers"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Should school uniform be compulsory? Present your view as a lively opinion piece.",
+      "points": ["Open with a hook", "Two reasons with examples your classmates will recognise", "Mention the other side once and answer it"],
+      "starters": ["Every September, …", "Some people say that…, but…", "So here is my verdict: …"]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "y10-9270-u3",
+  "title": "Exam skills: Paper 2 Section A: Source-based reading",
+  "description": "Read sources on modern issues, bring ideas together and judge viewpoints.",
+  "lessons": [
+    {
+      "id": "y10-9270-u3-l1",
+      "title": "Synthesising two sources",
+      "summary": "Collect and combine details from two texts on the same topic.",
+      "minutes": 50,
+      "objectives": [
+        "Select relevant details from more than one source",
+        "Collate and synthesise similarities and differences",
+        "Write a summary that links the sources in every paragraph"
+      ],
+      "notes": [
+        {
+          "heading": "What synthesis means",
+          "body": "Synthesis is bringing information from different places together to make one clear answer. You are not analysing language here; you are showing that you understand both texts and can connect them."
+        },
+        {
+          "heading": "Link in every paragraph",
+          "body": "Never write about Source A and then about Source B separately. Each paragraph should include both, joined by a comparing word: 'whereas', 'similarly', 'in contrast', 'both'."
+        },
+        {
+          "heading": "Statement, evidence, inference",
+          "body": "State the similarity or difference, give a short quotation from each source, then add an inference about what each detail shows."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "synthesise",
+          "meaning": "combine ideas from different sources"
+        },
+        {
+          "term": "collate",
+          "meaning": "collect and organise information"
+        },
+        {
+          "term": "whereas",
+          "meaning": "a linking word used to show a difference"
+        }
+      ],
+      "source": {
+        "title": "Two views of fast fashion",
+        "type": "Non-fiction: two sources",
+        "attribution": "Original texts written for this course",
+        "text": "SOURCE A: from a newspaper report\n\nThe average T-shirt now costs less than a sandwich, and we treat it in much the same way. A recent survey found that one in three young adults considers a garment 'old' after it has been worn only twice. Meanwhile, a lorry-load of clothing is burned or buried every second somewhere in the world.\n\nThe true price is paid elsewhere. Making a single pair of jeans can use more than seven thousand litres of water, as much as one person drinks in seven years. In the factory towns where our bargains are stitched, rivers run blue with dye.\n\nSOURCE B: from a blog by a clothing-shop owner\n\nI am tired of being told that I am destroying the planet. My customers are not careless millionaires. They are parents who need three school shirts by Monday and students going to their first interview. For them, affordable clothing is not a crime; it is dignity.\n\nYes, the industry must clean up. We have cut our plastic packaging by half and we now take back old clothes for recycling. But the answer cannot be to make clothes so expensive that only the wealthy may dress well. If we want people to buy less, we should start by paying them more."
+      },
+      "questions": [
+        {
+          "q": "Using details from both sources, write a summary of the different attitudes to cheap clothing.",
+          "marks": 8,
+          "guidance": [
+            "Source A sees cheap clothing as wasteful: worn 'only twice', then burned or buried",
+            "Source B sees it as necessary: 'not a crime; it is dignity'",
+            "A focuses on environmental cost: water use and polluted rivers",
+            "B focuses on the human need of ordinary customers",
+            "Both accept the industry causes harm: B says it 'must clean up'",
+            "Both sources linked in each paragraph, with inferences"
+          ]
+        },
+        {
+          "q": "According to Source A, what are the effects of fast fashion on the environment? Give four points.",
+          "marks": 4,
+          "guidance": [
+            "One mark for each correct point",
+            "Clothing is burned or buried in huge amounts",
+            "Jeans use over seven thousand litres of water",
+            "Rivers are polluted with dye",
+            "Clothes are thrown away after very little use"
+          ]
+        },
+        {
+          "q": "What do you understand about the writer of Source B and the customers they describe?",
+          "marks": 6,
+          "guidance": [
+            "The writer feels unfairly blamed: 'tired of being told'",
+            "Defensive but willing to change: has cut packaging, recycles",
+            "Customers are ordinary people with limited money",
+            "Examples of 'school shirts' and a 'first interview' create sympathy",
+            "The writer believes low wages are the real problem"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write one sentence that links the two sources using the word 'whereas'.",
+          "marks": 2,
+          "model": "Source A presents shoppers as careless people who call a garment old after two wears, whereas Source B describes them as parents and students who simply cannot afford to pay more."
+        },
+        {
+          "q": "Find one point on which both sources agree and support it with a quotation from each.",
+          "marks": 4,
+          "model": "Both accept that the clothing industry damages the environment. Source A reports that 'rivers run blue with dye', and Source B admits that 'the industry must clean up', which suggests even its defenders cannot deny the harm."
+        },
+        {
+          "q": "What can you infer from the comparison 'costs less than a sandwich' in Source A?",
+          "marks": 3,
+          "model": "It implies that clothes have become as disposable as a quick lunch. The comparison suggests the price is unnaturally low and that we no longer value what we wear."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-u3-l2",
+      "title": "Evaluating a writer's viewpoint",
+      "summary": "Judge how a writer presents an argument and how convincing it is.",
+      "minutes": 55,
+      "objectives": [
+        "Identify a writer's viewpoint and purpose",
+        "Explain the methods used to persuade",
+        "Evaluate how convincing the argument is"
+      ],
+      "notes": [
+        {
+          "heading": "Viewpoint and purpose",
+          "body": "Viewpoint is what the writer thinks. Purpose is what they want the reader to think or do. Identify both in one sentence before you look at methods."
+        },
+        {
+          "heading": "Persuasive methods",
+          "body": "Look for emotive language, statistics, anecdote, direct address, contrast, humour, and how the opposing view is treated. Ask whether the evidence is specific or vague."
+        },
+        {
+          "heading": "Being critical",
+          "body": "You may find parts of an argument weak. Say so, with reasons: a one-sided example, an exaggeration, a missing fact. A critical evaluation earns more than simple agreement."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "viewpoint",
+          "meaning": "the writer's opinion on the topic"
+        },
+        {
+          "term": "emotive language",
+          "meaning": "words chosen to cause strong feelings"
+        },
+        {
+          "term": "anecdote",
+          "meaning": "a short personal story used as evidence"
+        },
+        {
+          "term": "bias",
+          "meaning": "an unfair leaning towards one side"
+        }
+      ],
+      "source": {
+        "title": "Give us back our streets",
+        "type": "Non-fiction: opinion column",
+        "attribution": "Original text written for this course",
+        "text": "Last Sunday, for six hours, the centre of our city was closed to cars. I took my daughter. She is seven, and it was the first time in her life that she had walked down the middle of a road without my hand locked around her wrist.\n\nWhat struck me first was the sound. Without engines you could hear conversations, a busker's violin two streets away, the actual clicking of a pedestrian crossing that nobody needed to obey. A city, it turns out, is not naturally noisy. We have made it so.\n\nThe objections are familiar. Shopkeepers fear that customers will stay away, yet every café I passed had a queue out of the door. Drivers say they have a right to the road. They do. So does my daughter, and she was here first, in the sense that legs are older than wheels.\n\nNobody is asking for cars to be abolished. Ambulances, deliveries and those who cannot walk far must always have access. But we have handed over nine-tenths of our public space to machines that sit empty for most of the day, and then we wonder why our children play indoors.\n\nOne Sunday is not a revolution. It is, however, a glimpse. I saw what my city could be, and on Monday morning, standing at the kerb in the fumes, I found that I could not unsee it."
+      },
+      "questions": [
+        {
+          "q": "What is the writer's viewpoint on cars in the city centre? Use your own words as far as possible.",
+          "marks": 4,
+          "guidance": [
+            "City centres should give far more space to people on foot",
+            "Cars make cities noisy, unsafe and unwelcoming for children",
+            "Essential vehicles should still be allowed",
+            "The car-free day showed that change is possible and attractive"
+          ]
+        },
+        {
+          "q": "How does the writer use language and structure to persuade the reader?",
+          "marks": 12,
+          "guidance": [
+            "Opens with an anecdote about the daughter to create an emotional connection",
+            "'hand locked around her wrist' suggests constant fear",
+            "Sensory detail of sound makes the car-free city appealing",
+            "Short sentences for emphasis: 'They do.' / 'We have made it so.'",
+            "Counter-arguments raised and answered in paragraph three",
+            "Concession in paragraph four makes the writer seem reasonable",
+            "Contrast in the ending between the Sunday and Monday 'in the fumes'"
+          ]
+        },
+        {
+          "q": "'The writer's argument is convincing.' How far do you agree? Give reasons and refer to the text.",
+          "marks": 12,
+          "guidance": [
+            "A clear judgement that is maintained",
+            "Strengths: personal experience, fair concessions, vivid contrast",
+            "Weaknesses: evidence is one Sunday and the cafés the writer happened to pass",
+            "'nine-tenths' is given without a source",
+            "The remark that 'legs are older than wheels' is witty but not a real argument",
+            "Evaluation of methods, supported by quotations"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Explain the effect of the final phrase 'I could not unsee it'.",
+          "marks": 3,
+          "model": "The invented-sounding word 'unsee' suggests the experience has permanently changed the writer. It implies the reader, too, will look at traffic differently now, which makes the ending quietly persuasive."
+        },
+        {
+          "q": "Identify one weakness in the writer's evidence about shopkeepers and explain it.",
+          "marks": 3,
+          "model": "The writer says 'every café I passed had a queue', but this is only a personal impression from one day. Cafés may do well at a street event while other shops, such as furniture stores, lose customers who need a car."
+        },
+        {
+          "q": "Write a sentence stating the writer's viewpoint and purpose.",
+          "marks": 2,
+          "model": "The writer believes city streets should belong mainly to pedestrians, and aims to persuade readers to support more car-free days."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "y10-9280-b1": {
+    "check": [
+      {
+        "q": "Which reading skill do you use to find one number in a text?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Summarising"
+        ]
+      },
+      {
+        "q": "What did Huda teach her grandmother?",
+        "options": [
+          "To send voice messages",
+          "To cook lunch",
+          "To read poetry"
+        ]
+      },
+      {
+        "q": "Type the simple past of 'go'.",
+        "gap": [
+          "went"
+        ]
+      },
+      {
+        "q": "Huda still wants a room of her own.",
+        "tf": false,
+        "why": "She changed her mind when her grandmother was ill."
+      }
+    ],
+    "listening": {
+      "title": "Meet my family",
+      "text": "Hello, my name is Tariq, and I am sixteen. There are five people in my family. My father is a bus driver and my mother works in a pharmacy. I have two sisters. Rana is older than me; she studies engineering at university. Lina is only seven, and she follows me everywhere. We also have a cat called Pepper, who thinks she is the head of the family. At weekends we visit my grandparents, who live ten minutes away.",
+      "questions": [
+        {
+          "q": "How old is Tariq?",
+          "options": [
+            "Sixteen",
+            "Seven",
+            "Ten"
+          ]
+        },
+        {
+          "q": "What does Rana study?",
+          "options": [
+            "Engineering",
+            "Pharmacy",
+            "Medicine"
+          ]
+        },
+        {
+          "q": "How far away do the grandparents live?",
+          "options": [
+            "Ten minutes",
+            "Five hours",
+            "In another country"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a short talk about a friend. Do not read from notes.",
+      "points": [
+        "How long you have known them and how you met",
+        "What they look like and what they are like",
+        "Why you like them"
+      ],
+      "starters": [
+        "I have known… for…",
+        "We met when…",
+        "What I like most about… is…"
+      ]
+    },
+    "outcomes": [
+      "R1",
+      "W1",
+      "L1",
+      "S1"
+    ]
+  },
+  "y10-9280-b2": {
+    "check": [
+      {
+        "q": "Which sentence is an opinion?",
+        "options": [
+          "Letters are better than messages.",
+          "The letter took nine days.",
+          "Salma lives in Canada."
+        ]
+      },
+      {
+        "q": "What was inside the first letter?",
+        "options": [
+          "Four pages, a photograph and a leaf",
+          "A stamp and a phone",
+          "A plane ticket"
+        ]
+      },
+      {
+        "q": "In 'a real letter', the word 'real' is…",
+        "options": [
+          "an adjective",
+          "a verb",
+          "an adverb"
+        ]
+      },
+      {
+        "q": "A command often starts with the verb.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Voice message from Canada",
+      "text": "Hi, it is Salma! I cannot talk for long because I am waiting for the bus, and it is minus twelve here. Minus twelve! Thank you for your letter. It arrived on Tuesday. I loved the drawing of your new kitten. Two questions: when do your exams finish, and are you still coming in July? My mum says you can stay for three weeks. Write back soon. Oh, here is the bus. Bye!",
+      "questions": [
+        {
+          "q": "What is the temperature?",
+          "options": [
+            "Minus twelve",
+            "Twelve degrees",
+            "Minus two"
+          ]
+        },
+        {
+          "q": "When did the letter arrive?",
+          "options": [
+            "On Tuesday",
+            "In July",
+            "Three weeks ago"
+          ]
+        },
+        {
+          "q": "How long can the listener stay?",
+          "options": [
+            "Three weeks",
+            "Two weeks",
+            "One month"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "How do you keep in touch with friends and family who live far away?",
+      "points": [
+        "Which methods you use",
+        "One advantage and one disadvantage",
+        "A fact and an opinion"
+      ],
+      "starters": [
+        "I usually keep in touch by…",
+        "One advantage is that…",
+        "In my opinion, …"
+      ]
+    },
+    "outcomes": [
+      "R1",
+      "W1",
+      "L1",
+      "S1"
+    ]
+  },
+  "y10-9280-b3": {
+    "check": [
+      {
+        "q": "Who invited the writer to the club?",
+        "options": [
+          "His neighbour",
+          "His maths teacher",
+          "A dentist"
+        ]
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "Sami and I won the match.",
+          "Sami and me won the match.",
+          "Me and Sami won the match."
+        ]
+      },
+      {
+        "q": "Type the missing word: 'the girl ___ beat me was nine'.",
+        "gap": [
+          "who",
+          "that"
+        ]
+      },
+      {
+        "q": "The club is only for young people.",
+        "tf": false,
+        "why": "It has members 'from eight to eighty'."
+      }
+    ],
+    "listening": {
+      "title": "After-school clubs",
+      "text": "Good morning, Year 10. Here are this term's clubs. Basketball is on Mondays in the sports hall, from four until five. The chess club meets on Tuesdays in room twelve; beginners are welcome. On Wednesdays there is a new cooking club, which costs two pounds a week for ingredients. Photography has moved to Thursdays. Finally, the running club meets at the main gate at half past seven on Friday mornings. Please sign up by this Friday. Lists are outside the library.",
+      "questions": [
+        {
+          "q": "When is basketball?",
+          "options": [
+            "On Mondays from four until five",
+            "On Fridays at half past seven",
+            "On Tuesdays in room twelve"
+          ]
+        },
+        {
+          "q": "How much does the cooking club cost?",
+          "options": [
+            "Two pounds a week",
+            "Nothing",
+            "Twelve pounds a term"
+          ]
+        },
+        {
+          "q": "Where are the sign-up lists?",
+          "options": [
+            "Outside the library",
+            "At the main gate",
+            "In the sports hall"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a sport or hobby you enjoy, or would like to try.",
+      "points": [
+        "What it is and where you do it",
+        "Who you do it with",
+        "Why you would recommend it"
+      ],
+      "starters": [
+        "In my free time I…",
+        "I took it up when…",
+        "I would recommend it because…"
+      ]
+    },
+    "outcomes": [
+      "R1",
+      "W1",
+      "L1",
+      "S1"
+    ]
+  }
+}

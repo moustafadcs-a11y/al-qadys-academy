@@ -1,0 +1,14 @@
+# Blueprint for Render (render.com). Other providers can use the Dockerfile directly.
+services:
+  - type: web
+    name: english-classes
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/content
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ACCESS_CODES
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false

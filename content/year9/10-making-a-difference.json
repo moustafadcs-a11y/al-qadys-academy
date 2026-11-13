@@ -1,0 +1,152 @@
+{
+  "id": "y9-b10",
+  "title": "Student Book Unit 10: Making a difference",
+  "description": "People and groups who bring about change, and the language they use to persuade. Unit 10 starts on page 149 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b10-r",
+      "title": "Reading a campaign speech",
+      "summary": "Identify purpose and audience and explain the persuasive choices a speaker makes.",
+      "minutes": 45,
+      "book": { "section": "Unit 10: Making a difference", "pages": "149", "task": "Unit 10 starts on page 149. Read the texts about people who made a difference that your teacher sets, then practise on the companion speech below." },
+      "objectives": [
+        "Identify the purpose and audience of a text",
+        "Explain how persuasive choices influence an audience",
+        "Interpret idiomatic phrases"
+      ],
+      "notes": [
+        { "heading": "Purpose and audience", "body": "Purpose is what the text is for: to persuade, inform, thank or inspire. Audience is who it is for. A speech to classmates sounds different from a letter to a mayor. Identify both before you analyse anything else." },
+        { "heading": "Persuasive choices", "body": "Look for 'we' and 'you' (inclusive language), repetition, groups of three, a personal story, facts and figures, and a clear call to action at the end telling the audience exactly what to do." },
+        { "heading": "Idioms", "body": "An idiom is a phrase whose meaning is different from its individual words: 'a drop in the ocean' (a tiny amount compared with what is needed), 'turn a blind eye' (pretend not to notice). Idioms cannot be translated word for word; learn the meaning of the whole phrase." }
+      ],
+      "vocab": [
+        { "term": "campaign", "meaning": "organised action to achieve a change" },
+        { "term": "idiom", "meaning": "a phrase with a meaning different from its separate words" },
+        { "term": "call to action", "meaning": "the part of a speech that tells the audience what to do" }
+      ],
+      "source": {
+        "title": "One Bench",
+        "type": "Non-fiction: campaign speech",
+        "attribution": "Original companion text written for this course",
+        "text": "Good morning, everyone. I am Rania from 9B, and I want to talk to you about a bench.\n\nLast term, some of us noticed that the same few students spent every break standing alone at the edge of the yard. We noticed, and for a while we turned a blind eye, because it is easier to walk past than to walk over.\n\nThen three of us painted an old bench yellow and put up a sign: 'Sit here if you would like company.' People said it was a drop in the ocean. Perhaps it was. But in the first week, nine students sat on that bench, and nine times somebody went over to join them.\n\nWe did not change the school. We changed nine lunchtimes. That is how every difference begins: not with a crowd, not with a speech, not with a hero, but with one person deciding to go first.\n\nSo here is what I am asking. This week, if you see someone on the yellow bench, do not leave it to somebody else. Break the ice. Say hello. You already know how it feels to be new."
+      },
+      "questions": [
+        {
+          "q": "What is the purpose of Rania's speech, and who is her audience? How do you know?",
+          "marks": 4,
+          "guidance": [
+            "Purpose: to persuade students to join people sitting on the bench",
+            "Audience: fellow students at assembly: 'Good morning, everyone', 'Rania from 9B'",
+            "The call to action 'This week...' confirms the purpose",
+            "'You already know how it feels' shows she is speaking to people like herself"
+          ]
+        },
+        {
+          "q": "Explain the meaning of these idioms as Rania uses them: 'turned a blind eye', 'a drop in the ocean', 'break the ice'.",
+          "marks": 3,
+          "guidance": [
+            "'turned a blind eye': pretended not to notice",
+            "'a drop in the ocean': far too small to make a real difference",
+            "'break the ice': start a conversation with someone you do not know"
+          ]
+        },
+        {
+          "q": "How does Rania use language to persuade her audience?",
+          "marks": 8,
+          "guidance": [
+            "Starts with a surprising, small subject: 'a bench'",
+            "Inclusive 'we' admits shared fault, so she does not sound superior",
+            "Specific figures: 'nine students', 'nine times'",
+            "Contrast: 'We did not change the school. We changed nine lunchtimes.'",
+            "Repetition in three: 'not with a crowd, not with a speech, not with a hero'",
+            "Short commands in the call to action: 'Break the ice. Say hello.'",
+            "Final appeal to the listener's own experience"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Match each idiom to its meaning: (a) a piece of cake (b) in the same boat (c) go the extra mile. Meanings: in the same difficult situation; do more than is expected; very easy.",
+          "marks": 3,
+          "model": "(a) very easy (b) in the same difficult situation (c) do more than is expected"
+        },
+        {
+          "q": "Why is 'because it is easier to walk past than to walk over' an effective phrase?",
+          "marks": 3,
+          "model": "It balances two similar phrases, 'walk past' and 'walk over', to contrast ignoring someone with helping them. It also admits honestly why people do nothing, which makes the audience recognise themselves."
+        }
+      ]
+    },
+    {
+      "id": "y9-b10-w",
+      "title": "Writing a profile of someone who helped others",
+      "summary": "Write an organised profile that combines facts, quotations and your own judgement.",
+      "minutes": 55,
+      "book": { "section": "Unit 10: Making a difference", "pages": "149", "task": "Use this lesson with the speech, campaign and profile writing tasks in Unit 10 (from page 149)." },
+      "objectives": [
+        "Structure a profile of a person",
+        "Combine factual detail with quotations",
+        "Use idioms appropriately in your own writing"
+      ],
+      "notes": [
+        { "heading": "Profile structure", "body": "Open with a moment or image that shows the person in action. Then give the background: who they are and what the problem was. Next, what they did and its results. End with what their example means for the rest of us." },
+        { "heading": "Facts and quotations", "body": "Facts (dates, numbers, places) make a profile believable. Quotations make it human. Introduce a quotation with a verb other than 'said' where it fits: explains, remembers, admits, insists." },
+        { "heading": "Using idioms well", "body": "One or two idioms make writing sound natural; too many make it sound forced. Use them in articles, speeches and profiles, but not in very formal letters. Make sure the idiom fits the meaning exactly." }
+      ],
+      "vocab": [
+        { "term": "profile", "meaning": "a short article describing a person and what they have done" },
+        { "term": "volunteer", "meaning": "a person who works without being paid" },
+        { "term": "to inspire", "meaning": "to make someone want to do something good" }
+      ],
+      "source": {
+        "title": "The Saturday Library",
+        "type": "Model answer: profile",
+        "attribution": "Original companion text written for this course",
+        "text": "Every Saturday at nine, a retired bus driver called Hassan Demir unlocks the back of an old delivery van, and a queue of children climbs in to choose a book.\n\nHassan started his travelling library six years ago, after he discovered that the nearest public library was two bus rides from his neighbourhood. 'The children here are as bright as any in the city,' he explains. 'They were simply starting the race fifty metres behind.'\n\nHe began with forty of his own books and a folding table. Today the van carries more than two thousand, all donated, and visits four neighbourhoods. Last year 312 children borrowed from it, and eleven teenagers now give up their Saturdays to help.\n\nIt has not been plain sailing. The first van broke down twice, and for one winter Hassan paid for the petrol out of his pension. 'I nearly threw in the towel,' he admits. 'Then a girl of seven told me off because I was late.'\n\nHassan insists that he has done nothing special. The children who wait for him each Saturday would not agree."
+      },
+      "questions": [
+        {
+          "q": "Write a profile of a person, famous or not, who has made a difference to other people's lives.",
+          "marks": 20,
+          "guidance": [
+            "An opening that shows the person in action",
+            "Background, actions and results in a clear order",
+            "Facts and at least two quotations",
+            "A final paragraph on what their example means",
+            "Third person; one or two well-chosen idioms; accurate writing"
+          ]
+        },
+        {
+          "q": "Find four facts and two quotations in the profile. What does each kind of detail add?",
+          "marks": 6,
+          "guidance": [
+            "Facts: six years ago; forty books; more than two thousand now; four neighbourhoods; 312 children; eleven teenage helpers",
+            "Quotations: 'starting the race fifty metres behind'; 'I nearly threw in the towel'",
+            "Facts show the scale and make it believable; quotations reveal his character and feelings"
+          ]
+        },
+        {
+          "q": "Explain the idioms 'plain sailing' and 'threw in the towel'. Why are they suitable in this profile?",
+          "marks": 4,
+          "guidance": [
+            "'plain sailing': easy, without problems",
+            "'threw in the towel': gave up",
+            "They suit the friendly, magazine style and Hassan's natural spoken voice"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Replace 'said' with a more precise verb: (a) 'I was terrified,' she said. (b) 'We must act now,' he said. (c) 'It began by accident,' she said.",
+          "marks": 3,
+          "model": "(a) she admitted (b) he insisted (c) she explained"
+        },
+        {
+          "q": "Write an opening sentence for a profile that shows a person in action.",
+          "marks": 3,
+          "model": "At five every morning, while the rest of the street is asleep, Mrs Okoye is already stirring a pot big enough to feed sixty people."
+        }
+      ]
+    }
+  ]
+}

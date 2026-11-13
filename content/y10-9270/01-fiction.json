@@ -1,0 +1,963 @@
+{
+  "id": "y10-9270-a",
+  "title": "Student Book Section A: Fiction",
+  "description": "Ten fiction texts, pages 2 to 65 of your Student Book. Each lesson follows one unit and practises its reading, language and writing focus.",
+  "lessons": [
+    {
+      "id": "y10-9270-a1",
+      "title": "A1 We Were Just Driving Around: clues and a speaking voice",
+      "summary": "Trace the clues a writer plants before an ending, and study how a narrator can sound as if he is talking.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 1: We Were Just Driving Around by Jon McGregor",
+        "pages": "2-6",
+        "task": "Read the text on pages 2 to 6 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Trace clues that forewarn the reader of what is to come",
+        "Explain how a writer creates a conversational voice",
+        "Use apostrophes for omission accurately"
+      ],
+      "notes": [
+        {
+          "heading": "Clues before the ending",
+          "body": "Writers prepare an ending by planting small details early: speed, noise, a warning nobody hears. On a second reading these details look different. Ask of each one: what does it make possible later?"
+        },
+        {
+          "heading": "A voice that talks",
+          "body": "A narrator sounds spoken when the writer uses fillers ('like', 'anyway', 'sort of'), statements that end in question marks, long loose sentences and contractions."
+        },
+        {
+          "heading": "Apostrophes for omission",
+          "body": "The apostrophe replaces the missing letter or letters when two words join: did not becomes didn't, we had becomes we'd, it is becomes it's. 'Its' without an apostrophe shows possession."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "foreshadowing",
+          "meaning": "a hint of something that will happen later"
+        },
+        {
+          "term": "filler",
+          "meaning": "a word such as 'like' or 'anyway' that fills a pause in speech"
+        },
+        {
+          "term": "omission",
+          "meaning": "leaving something out"
+        }
+      ],
+      "source": {
+        "title": "Down Mill Hill",
+        "type": "Fiction: short story",
+        "attribution": "Original companion text written for this course",
+        "text": "So we were just, like, riding down Mill Hill? All four of us, in a line, and it was that time in the evening when the midges come out and you have to keep your mouth shut. Anyway.\n\nDan was at the front, obviously. He'd got this new bike off his cousin and he hadn't stopped talking about it since Tuesday. Twenty-one gears, he kept saying. Twenty-one! He'd not actually checked the brakes yet but his cousin said they were fine, sort of, and his cousin knows about bikes.\n\nIt's steep, Mill Hill. There's a sign at the top that says so, with a little picture, and we'd all gone past it without really looking. Priya shouted something about the bend. I couldn't hear because of the wind in my ears and because Dan was laughing, this big mad laugh, with his feet off the pedals and his arms out like a plane.\n\nAnd that's why he didn't see the gate was shut."
+      },
+      "questions": [
+        {
+          "q": "List four things you learn about Dan from the text.",
+          "marks": 4,
+          "guidance": [
+            "He rides at the front",
+            "He has a new bike from his cousin",
+            "He has not checked the brakes",
+            "He is laughing, feet off the pedals, arms out"
+          ]
+        },
+        {
+          "q": "How does the writer prepare the reader for the ending?",
+          "marks": 8,
+          "guidance": [
+            "The unchecked brakes: 'fine, sort of'",
+            "The warning sign they pass 'without really looking'",
+            "Priya's shout about the bend, which is not heard",
+            "Dan's growing recklessness: 'feet off the pedals'",
+            "The final sentence explains, as if answering a question"
+          ]
+        },
+        {
+          "q": "Write the opening of a story in which the narrator sounds as if he or she is talking to a friend about something that went wrong.",
+          "marks": 16,
+          "guidance": [
+            "A consistent spoken voice: fillers, questioning statements, contractions",
+            "Clues planted early that prepare the ending",
+            "Apostrophes for omission used correctly",
+            "A final sentence that reveals what happened"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write these in their contracted forms: he had not, it is, they will, could not, we would.",
+          "marks": 5,
+          "model": "he hadn't, it's, they'll, couldn't, we'd"
+        },
+        {
+          "q": "Rewrite in a formal written voice: 'So we were just, like, riding down Mill Hill?'",
+          "marks": 2,
+          "model": "We were cycling down Mill Hill."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a2",
+      "title": "A2 I Used to Live Here Once: genre and narrative voice",
+      "summary": "Explore how a writer drops clues towards a twist, and choose between first and third person.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 2: I Used to Live Here Once by Jean Rhys",
+        "pages": "7-11",
+        "task": "Read the text on pages 7 to 11 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify the genre of a story from its features",
+        "Explain how clues prepare the reader for a twist",
+        "Weigh up first-person and third-person narration"
+      ],
+      "notes": [
+        {
+          "heading": "Genre",
+          "body": "A genre is a type of story with features readers expect: crime has a puzzle, a ghost story has unease and a revelation. Writers can follow these expectations or surprise us."
+        },
+        {
+          "heading": "Clues towards a twist",
+          "body": "A twist feels fair when the clues were there all along: people who do not answer, a sudden chill, things that have changed. Re-read and collect them in order."
+        },
+        {
+          "heading": "First or third person",
+          "body": "First person (I) shares the narrator's senses and feelings but knows only what that character knows. Third person (he, she) can stand outside and show more, or stay close to one character."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "genre",
+          "meaning": "a type of story, such as crime or ghost story"
+        },
+        {
+          "term": "twist",
+          "meaning": "an unexpected turn at the end of a story"
+        },
+        {
+          "term": "narrator",
+          "meaning": "the voice that tells the story"
+        }
+      ],
+      "source": {
+        "title": "The Shop on Tanner Street",
+        "type": "Fiction: short story",
+        "attribution": "Original companion text written for this course",
+        "text": "He knew every step of Tanner Street: the kerb that tripped strangers, the lamp that leaned. The shop was still there, though somebody had painted his green door white.\n\nInside, a young woman was arranging bread where the newspapers used to be. He waited politely by the counter.\n\n'Good morning,' he said. 'I kept this shop for forty years.'\n\nShe went on arranging loaves. A boy came in, walked straight to the counter and stood so close that the old man had to step back.\n\n'Cold in here today,' the boy said, rubbing his arms.\n\n'It comes and goes,' said the woman. 'Always by the counter.'\n\nThe old man looked at the window. The street was reflected in it, and the boy, and the bread. He put out his hand towards the glass, and watched nothing move.\n\nThat was the first time he understood."
+      },
+      "questions": [
+        {
+          "q": "Find four details which suggest that the old man is not seen or heard by the others.",
+          "marks": 4,
+          "guidance": [
+            "The woman does not answer his greeting",
+            "The boy stands where he is standing",
+            "The cold 'always by the counter'",
+            "He has no reflection in the window"
+          ]
+        },
+        {
+          "q": "How does the writer structure this story to prepare the reader for its ending?",
+          "marks": 8,
+          "guidance": [
+            "Begins with his confident knowledge of the street",
+            "Small changes: the door painted white, bread replacing newspapers",
+            "Other characters ignore him; clues build one by one",
+            "The window withholds the proof until the end",
+            "Final short sentence leaves the reader to finish the thought"
+          ]
+        },
+        {
+          "q": "Write a story in which a character returns to a place he or she once knew well.",
+          "marks": 16,
+          "guidance": [
+            "A deliberate choice of first or third person",
+            "Details showing what has changed",
+            "Clues that build towards the ending",
+            "Controlled paragraphs and accurate punctuation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite the first paragraph in the first person. What is gained?",
+          "marks": 4,
+          "model": "I knew every step of Tanner Street: the kerb that tripped strangers, the lamp that leaned. My shop was still there, though somebody had painted my green door white. The first person brings us closer to his pride and his shock."
+        },
+        {
+          "q": "Name the genre of the story and give two features that show it.",
+          "marks": 3,
+          "model": "A ghost story: unexplained cold, a character nobody answers, and a final revelation that he is dead."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a3",
+      "title": "A3 Land of the Purple Evening: character through dialogue",
+      "summary": "Study how speech verbs, adverbs and dialogue reveal character, and punctuate direct speech.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 3: Land of the Purple Evening by Diane Browne",
+        "pages": "12-19",
+        "task": "Read the text on pages 12 to 19 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Work out character from what people say and how they say it",
+        "Choose precise verbs and adverbs for speech",
+        "Punctuate direct speech using the four basic rules"
+      ],
+      "notes": [
+        {
+          "heading": "Telling and showing character",
+          "body": "A writer may tell us about a character directly, or let us judge from speech and action. What a person refuses to say can be as revealing as what they say."
+        },
+        {
+          "heading": "Verbs and adverbs for speech",
+          "body": "'Said' is useful but flat. 'Muttered', 'snapped' and 'insisted' show feeling; so do adverbs such as 'quietly' or 'stiffly'. Use them sparingly so that each one counts."
+        },
+        {
+          "heading": "Four rules of direct speech",
+          "body": "Speech begins and ends with inverted commas. Start a new line for each new speaker. Punctuation that belongs to the speech goes inside the inverted commas. A comma separates the speech from the reporting clause."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "dialogue",
+          "meaning": "the words characters speak to each other"
+        },
+        {
+          "term": "grievance",
+          "meaning": "a feeling of having been treated unfairly"
+        },
+        {
+          "term": "reporting clause",
+          "meaning": "the words that say who spoke, such as 'she said'"
+        }
+      ],
+      "source": {
+        "title": "Notice",
+        "type": "Fiction: short story",
+        "attribution": "Original companion text written for this course",
+        "text": "Mr Castell was counting the day's money when Joseph came to the stall and stood there, turning his cap in his hands.\n\n'Well?' said Mr Castell, without looking up.\n\n'I have come to say I cannot work for you after Friday,' Joseph said quietly.\n\nThe counting stopped. 'Cannot? Six years I have fed you, boy.'\n\n'Six years I have carried your crates, sir,' Joseph replied. 'Since I was eleven.'\n\n'And who else would have taken you?' Mr Castell snapped. He swept the coins into the tin. 'You think the garage will pay you more? They will pay you once and laugh at you twice.'\n\n'Perhaps,' said Joseph. He put his cap on carefully, as if it were new. 'But they asked my name, sir. In six years you never have.'\n\nMr Castell opened his mouth. Then, slowly, he began to count the money again."
+      },
+      "questions": [
+        {
+          "q": "What do you learn about Joseph from this extract?",
+          "marks": 4,
+          "guidance": [
+            "He has worked at the stall for six years, since he was eleven",
+            "He is nervous: turning his cap",
+            "He is polite: 'sir'",
+            "He has found work at a garage"
+          ]
+        },
+        {
+          "q": "How does the writer use dialogue to present Mr Castell?",
+          "marks": 8,
+          "guidance": [
+            "'Well?' without looking up: dismissive",
+            "'Six years I have fed you, boy': sees himself as generous; 'boy' belittles",
+            "'snapped' shows his temper",
+            "His prediction shows contempt and fear of losing Joseph",
+            "His silence at the end suggests the truth has reached him"
+          ]
+        },
+        {
+          "q": "Write a scene in which one character tells another some unwelcome news. Use dialogue to show both characters.",
+          "marks": 16,
+          "guidance": [
+            "Dialogue set out and punctuated correctly",
+            "A range of speech verbs and occasional adverbs",
+            "Character shown through speech, not explained",
+            "Narrative detail between the lines of speech"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Punctuate: where will you go asked mr castell i do not know said joseph",
+          "marks": 4,
+          "model": "'Where will you go?' asked Mr Castell.\n'I do not know,' said Joseph."
+        },
+        {
+          "q": "Replace 'said' with a more precise verb: (a) 'Leave me alone,' she said. (b) 'I think it was me,' he said.",
+          "marks": 2,
+          "model": "(a) she snapped (b) he admitted"
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a4",
+      "title": "A4 The Secret of Crickley Hall: building tension",
+      "summary": "Analyse how a writer turns comfort into fear through mood, sentence length and the ellipsis.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 4: The Secret of Crickley Hall by James Herbert",
+        "pages": "20-25",
+        "task": "Read the text on pages 20 to 25 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain how a writer changes the mood of a scene",
+        "Comment on short sentences, participles and the ellipsis",
+        "Bring together details from across a text in one answer"
+      ],
+      "notes": [
+        {
+          "heading": "From safe to threatening",
+          "body": "Horror works by contrast. The writer first makes the reader comfortable, then changes one thing: the temperature, the light, a sound. The earlier calm makes the change frightening."
+        },
+        {
+          "heading": "Sentences that tighten",
+          "body": "Short simple sentences speed the pace and sound like held breath. Verbs ending in -ing ('gripping', 'listening') make actions feel as if they are happening now."
+        },
+        {
+          "heading": "The ellipsis",
+          "body": "Three dots can end a paragraph on something suggested but unsaid, or show a thought trailing away. Used rarely, they make the reader supply the fear."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "tension",
+          "meaning": "a feeling of nervous expectation"
+        },
+        {
+          "term": "participle",
+          "meaning": "a verb form such as 'waiting' or 'waited'"
+        },
+        {
+          "term": "ellipsis",
+          "meaning": "three dots showing that something is left unsaid"
+        }
+      ],
+      "source": {
+        "title": "Stack Seven",
+        "type": "Fiction: suspense",
+        "attribution": "Original companion text written for this course",
+        "text": "The library basement was the warmest place in the school, and Hana liked it best after four, when the pipes ticked gently and nobody came down. She sat cross-legged on the carpet between the stacks, drifting through a book she had read twice before.\n\nThe ticking stopped.\n\nShe noticed it the way you notice a clock that has died. Then the lamp above stack seven went out. Not all the lamps. Just that one.\n\nHana closed the book, keeping her finger in the page. Cold was moving along the floor now, sliding over her ankles like water. She listened. Nothing. She told herself it was a fuse. She told herself to stand up.\n\nSomewhere beyond stack seven, a single book slid from its shelf and landed, softly, on the carpet.\n\nShe had been quite sure she was alone..."
+      },
+      "questions": [
+        {
+          "q": "How does the writer make the basement seem safe at the start?",
+          "marks": 4,
+          "guidance": [
+            "'the warmest place in the school'",
+            "Pipes 'ticked gently'",
+            "She sits 'cross-legged', relaxed",
+            "A familiar book 'read twice before'"
+          ]
+        },
+        {
+          "q": "How does the writer create a sense of fear in the rest of the extract?",
+          "marks": 8,
+          "guidance": [
+            "One-line paragraph: 'The ticking stopped.'",
+            "Short fragments: 'Not all the lamps. Just that one.'",
+            "Simile of cold 'like water' on her ankles",
+            "Repetition: 'She told herself…'",
+            "The quiet word 'softly' is more sinister than a crash",
+            "The ellipsis leaves the threat unstated"
+          ]
+        },
+        {
+          "q": "Write a description of a moment when a familiar place suddenly feels unsafe.",
+          "marks": 16,
+          "guidance": [
+            "A calm opening that sets up the contrast",
+            "One small change that shifts the mood",
+            "Varied sentence lengths, including very short ones",
+            "Sense details; an ending that suggests more than it states"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite as three short sentences to increase the tension: 'She listened but she could hear nothing so she decided that it must be a fuse.'",
+          "marks": 3,
+          "model": "She listened. Nothing. It must be a fuse."
+        },
+        {
+          "q": "Explain the effect of the ellipsis in the final line.",
+          "marks": 3,
+          "model": "It breaks off the thought, suggesting that she is no longer sure she is alone, and leaves the reader to imagine who or what is there."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a5",
+      "title": "A5 The Cleaning: narrative perspective",
+      "summary": "Explore a limited third-person viewpoint and what a story leaves unsaid about a relationship.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 5: The Cleaning by Jon McGregor",
+        "pages": "26-31",
+        "task": "Read the text on pages 26 to 31 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify a limited third-person perspective",
+        "Infer what is happening in a relationship from small details",
+        "Write the same event from two narrators' viewpoints"
+      ],
+      "notes": [
+        {
+          "heading": "Limited perspective",
+          "body": "A story can be told in the third person yet stay inside one character's head. We see only what he notices and must guess what the others think from what they do."
+        },
+        {
+          "heading": "The story under the story",
+          "body": "The surface subject (clearing up after a disaster) can carry a second subject, such as a damaged marriage. Look for gaps, silences and things done separately."
+        },
+        {
+          "heading": "Two narrators",
+          "body": "Telling one event through two first-person voices shows how differently people experience it. Give each narrator different details and a different way of speaking."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "perspective",
+          "meaning": "the viewpoint from which a story is told"
+        },
+        {
+          "term": "aftermath",
+          "meaning": "the period following a damaging event"
+        },
+        {
+          "term": "irreparable",
+          "meaning": "impossible to mend"
+        }
+      ],
+      "source": {
+        "title": "After the Fire",
+        "type": "Fiction: short story",
+        "attribution": "Original companion text written for this course",
+        "text": "He started with the glass. There was a lot of it, and it was something he could do.\n\nThe kitchen window had gone in the heat. He swept from the door towards the sink, in lines, the way his father had swept the yard. Behind him he could hear her opening cupboards and closing them again. She did not say what she was looking for.\n\nThe table had survived. He wiped it twice. On the second wipe he found the ring where her cup always stood, and he wiped round it.\n\n'The insurance man is coming at two,' he said.\n\nA cupboard closed.\n\nHe filled a bucket. The water ran brown, then grey, then clear, and he watched it for longer than he needed to. When he turned round she was holding the photograph from the fridge door, the one from the beach. Its edges had curled. She put it in her pocket, not on the table, and went upstairs."
+      },
+      "questions": [
+        {
+          "q": "What has happened before this extract begins, and how do you know?",
+          "marks": 4,
+          "guidance": [
+            "There has been a fire in the house",
+            "The window 'had gone in the heat'",
+            "Smoke-stained water runs 'brown, then grey'",
+            "An insurance man is expected"
+          ]
+        },
+        {
+          "q": "How does the writer use the man's perspective to suggest that the marriage is damaged?",
+          "marks": 8,
+          "guidance": [
+            "We are told only what he notices; her thoughts are withheld",
+            "She opens cupboards but 'did not say' why",
+            "His remark is answered only by 'A cupboard closed'",
+            "He wipes round the mark of her cup: care he cannot voice",
+            "She pockets the photograph and leaves: keeping the past to herself"
+          ]
+        },
+        {
+          "q": "Write about the same morning from the woman's point of view, in the first person.",
+          "marks": 16,
+          "guidance": [
+            "A distinct first-person voice",
+            "Details the man did not notice",
+            "Feelings implied through actions",
+            "Consistent tense and accurate sentences"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Why does the writer end with 'not on the table'?",
+          "marks": 3,
+          "model": "The table is the shared space he has cleaned. By putting the photograph in her pocket she keeps the memory for herself, which suggests she is withdrawing from him."
+        },
+        {
+          "q": "Write two sentences about a family meal in a limited third-person perspective.",
+          "marks": 3,
+          "model": "He passed the salt before she asked for it. She thanked the plate, not him, and he wondered when that had started."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a6",
+      "title": "A6 The Invisible Man: first person and older vocabulary",
+      "summary": "Work out unfamiliar words from context and show a narrator's character with evidence.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 6: The Invisible Man by H. G. Wells",
+        "pages": "32-37",
+        "task": "Read the text on pages 32 to 37 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Work out the meaning of unfamiliar or archaic words from context",
+        "Support statements about character with evidence",
+        "Use compound sentences and detail to describe a crowd"
+      ],
+      "notes": [
+        {
+          "heading": "Words from context",
+          "body": "When a word is unfamiliar or old-fashioned, read the whole sentence, decide its word class, and try a simpler word in its place. If the sentence still makes sense, you are close."
+        },
+        {
+          "heading": "Characteristic plus evidence",
+          "body": "Name a quality (mischievous, quick-tempered) and prove it with a short quotation. One quality, one piece of evidence, one comment on what it shows."
+        },
+        {
+          "heading": "Compound sentences",
+          "body": "A compound sentence joins two main clauses with and, but, or, so. It can show actions piling up one after another, which suits a narrator swept along by events."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "archaic",
+          "meaning": "old-fashioned and no longer in everyday use"
+        },
+        {
+          "term": "impulse",
+          "meaning": "a sudden wish to do something"
+        },
+        {
+          "term": "jostle",
+          "meaning": "to push roughly against others in a crowd"
+        }
+      ],
+      "source": {
+        "title": "Inside the Lion",
+        "type": "Fiction: first-person narrative",
+        "attribution": "Original companion text written for this course",
+        "text": "For the first ten minutes inside the lion, I was a king.\n\nNobody knew it was me. I could wave at the head teacher, and she waved back. I danced, badly, and the Year 7s cheered. A wild notion seized me to steal the referee's whistle, and I did, and three hundred people roared.\n\nThen the crowd came down from the stand. The head of the costume was heavy and I could see only through the mouth: knees, bags, a spilled drink. Somebody trod on my tail and I went down on one paw. I shouted, but the fur swallowed my voice, and the crowd pressed on, laughing, patting my mane, pushing me towards the gate.\n\nIt had not occurred to me before that a person nobody can recognise is also a person nobody can hear.\n\nI got the head off in the car park. The air had never tasted so much like air."
+      },
+      "questions": [
+        {
+          "q": "Find evidence for each statement: (a) the narrator is mischievous; (b) the narrator becomes frightened.",
+          "marks": 4,
+          "guidance": [
+            "(a) He steals the referee's whistle",
+            "(a) He dances and waves at the head teacher",
+            "(b) 'I shouted, but the fur swallowed my voice'",
+            "(b) His relief when the head comes off"
+          ]
+        },
+        {
+          "q": "How does the writer help the reader to share the narrator's experience inside the costume?",
+          "marks": 8,
+          "guidance": [
+            "First person: we see only what he sees",
+            "Limited view 'through the mouth': 'knees, bags, a spilled drink'",
+            "Compound sentences pile up events: 'and I did, and three hundred people roared'",
+            "Metaphor: 'the fur swallowed my voice'",
+            "The reflective sentence about not being heard",
+            "Final short sentence conveys relief"
+          ]
+        },
+        {
+          "q": "Describe being in a large crowd. Include other people in the crowd and your own thoughts and feelings.",
+          "marks": 16,
+          "guidance": [
+            "First person, with a clear sense of place",
+            "Specific details of people, sound and movement",
+            "A change of feeling during the description",
+            "Varied sentences, including compound sentences"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Use the context to explain 'a wild notion seized me'.",
+          "marks": 2,
+          "model": "A sudden, reckless idea took hold of him. 'Notion' means idea, and 'seized' suggests it was too strong to resist."
+        },
+        {
+          "q": "Join into one compound sentence: 'I shouted. Nobody heard me.'",
+          "marks": 1,
+          "model": "I shouted, but nobody heard me."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a7",
+      "title": "A7 Housekeeping: imagery and sound",
+      "summary": "Analyse metaphor, simile and sound in description, and build complex sentences of your own.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 7: Housekeeping by Marilynne Robinson",
+        "pages": "38-43",
+        "task": "Read the text on pages 38 to 43 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain the effect of a metaphor or simile",
+        "Comment on how a writer describes sound",
+        "Use complex sentences in descriptive writing"
+      ],
+      "notes": [
+        {
+          "heading": "Metaphor and simile",
+          "body": "A metaphor says one thing is another; a simile compares using 'like' or 'as'. To comment, ask what the two things share and what feeling the comparison adds."
+        },
+        {
+          "heading": "Writing sound",
+          "body": "Sound makes a scene real. Writers choose verbs that carry sound (groan, crack, tick) and sometimes give objects a voice. Notice whether sounds are loud, small, near or far."
+        },
+        {
+          "heading": "Complex sentences",
+          "body": "A complex sentence has a main clause and at least one subordinate clause, introduced by words such as when, as, although, which. It lets you add detail without starting again."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "imagery",
+          "meaning": "language that creates pictures in the mind"
+        },
+        {
+          "term": "subordinate clause",
+          "meaning": "a clause that cannot stand alone as a sentence"
+        },
+        {
+          "term": "thaw",
+          "meaning": "the melting of ice and snow"
+        }
+      ],
+      "source": {
+        "title": "The Thaw",
+        "type": "Fiction: descriptive extract",
+        "attribution": "Original companion text written for this course",
+        "text": "On the ninth morning the snow let go of the town.\n\nWe heard it before we saw it. All night the roof had talked to itself, ticking and sighing, and at dawn a slab the size of a door slid from the gutter and burst on the path like a dropped plate. After that the whole street began to drip. Every gate, every branch, every washing line kept its own slow time, so that walking to the corner was like passing through a shop full of clocks.\n\nThe pond in the park, which had been a white lid for a week, turned grey and then black at the edges. When my brother threw a stone, it did not skip as it had on Saturday. It went through with a small, swallowing sound, and the ice around the hole creaked, as though the pond were clearing its throat.\n\nBy noon the snowman had become a pair of gloves and a carrot, lying in the wet grass."
+      },
+      "questions": [
+        {
+          "q": "List four sounds described in the extract.",
+          "marks": 4,
+          "guidance": [
+            "The roof 'ticking and sighing'",
+            "The slab of snow bursting on the path",
+            "The street dripping",
+            "The ice creaking; the stone's 'swallowing sound'"
+          ]
+        },
+        {
+          "q": "How does the writer use imagery and sound to describe the thaw?",
+          "marks": 8,
+          "guidance": [
+            "Personification: 'the snow let go of the town', the roof 'talked to itself'",
+            "Simile: burst 'like a dropped plate': sudden, brittle",
+            "Simile: 'a shop full of clocks' for the dripping",
+            "Metaphor: the frozen pond as 'a white lid'",
+            "'as though the pond were clearing its throat'",
+            "Final image of the snowman: gentle, slightly sad"
+          ]
+        },
+        {
+          "q": "Describe a place as the weather changes. Use at least one simile, one metaphor and the sounds of the scene.",
+          "marks": 16,
+          "guidance": [
+            "Clear sense of change over time",
+            "Imagery that is original and exact",
+            "Sounds chosen with precise verbs",
+            "Complex sentences used for detail"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Explain the effect of the simile 'like passing through a shop full of clocks'.",
+          "marks": 3,
+          "model": "Each drip keeps its own rhythm, like many clocks ticking at different speeds. It makes the street sound busy and alive, and also suggests time moving on as winter ends."
+        },
+        {
+          "q": "Turn into one complex sentence: 'My brother threw a stone. It went through the ice.'",
+          "marks": 2,
+          "model": "When my brother threw a stone, it went through the ice."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a8",
+      "title": "A8 The Machine Stops: an imagined future",
+      "summary": "Interpret a writer's ideas about the future and study the dash and paragraph structure.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 8: The Machine Stops by E. M. Forster",
+        "pages": "44-51",
+        "task": "Read the text on pages 44 to 51 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explore what a simile or detail suggests beyond its surface meaning",
+        "Discuss how convincing a writer's picture of the future is",
+        "Use the dash and structure a paragraph deliberately"
+      ],
+      "notes": [
+        {
+          "heading": "Reading for ideas",
+          "body": "Writers do not explain everything. A room compared with a cell, a character who dislikes being touched: such details carry ideas about isolation or dependence that the reader must interpret."
+        },
+        {
+          "heading": "The dash",
+          "body": "A dash can add a comment or afterthought at the end of a sentence, mark an interruption in speech, or (in pairs) set extra information inside a sentence."
+        },
+        {
+          "heading": "A shaped paragraph",
+          "body": "A paragraph can begin and end on the same focus, with the middle developing one detail from the first sentence. Deciding the first and last sentence before you write gives control."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "futuristic",
+          "meaning": "imagining life in the future"
+        },
+        {
+          "term": "isolation",
+          "meaning": "being separate from other people"
+        },
+        {
+          "term": "to predict",
+          "meaning": "to say what you think will happen"
+        }
+      ],
+      "source": {
+        "title": "The Quiet Floor",
+        "type": "Fiction: science fiction",
+        "attribution": "Original companion text written for this course",
+        "text": "Mr Okoro lived on the ninety-first floor, in a room as smooth as the inside of an egg. He had not left it for six years. He had not needed to.\n\n'Good morning,' said the room. 'Your breakfast is the one you like.'\n\nIt was. The wall slid open and offered it. Another wall became his daughter, forty floors below, smiling in a square of light.\n\n'Come down and see us,' she said. 'The children want to show you the garden.'\n\n'I can see the garden,' he said, and asked the room to show it. Tomatoes appeared, very red - redder, he suspected, than tomatoes are.\n\n'It is not the same, Papa. You cannot smell it.'\n\n'Smell is untidy,' he said. But after the wall went blank he sat for some time with his hand flat against it, as a man might rest his hand on a door - not pushing, only checking that it was still a door."
+      },
+      "questions": [
+        {
+          "q": "What does the room do for Mr Okoro? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "Greets him",
+            "Chooses and serves his breakfast",
+            "Connects him to his daughter by screen",
+            "Shows him pictures of the garden"
+          ]
+        },
+        {
+          "q": "How does the writer suggest that Mr Okoro's way of life has cost him something?",
+          "marks": 8,
+          "guidance": [
+            "Simile 'the inside of an egg': safe but sealed, unborn",
+            "'He had not needed to' leave: need is not the same as want",
+            "The tomatoes are 'redder… than tomatoes are': the picture is false",
+            "'Smell is untidy': he rejects real experience",
+            "The final image of the hand on the wall: longing, uncertainty",
+            "The dash delays the last thought"
+          ]
+        },
+        {
+          "q": "'Technology brings people together.' Write an article for your school magazine in which you discuss this statement.",
+          "marks": 16,
+          "guidance": [
+            "Clear viewpoint with reasons and examples",
+            "The other side considered",
+            "Deliberately structured paragraphs",
+            "Dashes used correctly at least once"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add a dash and an afterthought to this sentence: 'The room knew what he wanted.'",
+          "marks": 2,
+          "model": "The room knew what he wanted - or what he used to want."
+        },
+        {
+          "q": "What is suggested by 'checking that it was still a door'?",
+          "marks": 3,
+          "model": "He half-knows the wall has become a barrier that keeps him in. Touching it shows a wish to leave that he will not admit."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a9",
+      "title": "A9 Cranford: nineteenth-century sentences",
+      "summary": "Read long nineteenth-century sentences with confidence and use the semicolon to describe a group.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 9: Cranford by Elizabeth Gaskell",
+        "pages": "52-57",
+        "task": "Read the text on pages 52 to 57 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Follow long, multi-clause sentences by finding the main clause",
+        "Use the semicolon between closely linked sentences and in lists",
+        "Describe a group through its shared characteristics"
+      ],
+      "notes": [
+        {
+          "heading": "Long sentences",
+          "body": "Nineteenth-century writers often built long sentences from many clauses. Find the main clause first (who does what), then see how each extra clause adds a detail or a condition."
+        },
+        {
+          "heading": "The semicolon",
+          "body": "A semicolon can replace a full stop between two sentences that are closely linked in meaning. It also separates items in a list when the items are long or contain commas."
+        },
+        {
+          "heading": "Borrowed words",
+          "body": "English has taken many words and phrases from French, such as 'esprit de corps' (a strong sense of fellowship), cafe and menu. Knowing the origin often helps with spelling and meaning."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "multi-clause",
+          "meaning": "containing several clauses"
+        },
+        {
+          "term": "gentility",
+          "meaning": "polite, respectable manners"
+        },
+        {
+          "term": "esprit de corps",
+          "meaning": "a strong sense of loyalty shared by a group"
+        }
+      ],
+      "source": {
+        "title": "The Gentlemen of the Harbour Cafe",
+        "type": "Fiction: descriptive opening",
+        "attribution": "Original companion text written for this course",
+        "text": "In the first place, the Harbour Cafe belongs to the retired fishermen; nobody else would dare to take the window table before ten. They arrive in order of age, which is also the order of importance, and each hangs his cap on the same hook he has used since the cafe opened.\n\nThey have rules, though none is written down. A man may complain about the weather, the council or his knees; he may not complain about his wife, his catch or another man's boat. Tea is ordered by nodding. Anyone who asks for a menu is understood to be a tourist, and is treated with great kindness and no respect.\n\nIt would be wrong to call them idle. Between them they have mended the lifeboat shed, taught four generations to tie a bowline, and attended every funeral in the town for thirty years; and although they would deny it fiercely, there is not a widow on the quay whose coal they have not carried."
+      },
+      "questions": [
+        {
+          "q": "List four unwritten rules of the Harbour Cafe.",
+          "marks": 4,
+          "guidance": [
+            "Only the retired fishermen take the window table before ten",
+            "They arrive in order of age",
+            "Complaints are allowed only about certain subjects",
+            "Tea is ordered by nodding"
+          ]
+        },
+        {
+          "q": "What impression of the fishermen does the writer create, and how?",
+          "marks": 8,
+          "guidance": [
+            "Proud and set in their ways: 'the same hook'",
+            "Gently comic tone: 'great kindness and no respect'",
+            "Lists of three joined by semicolons give an air of authority",
+            "The long final sentence builds up their good deeds",
+            "'although they would deny it fiercely': modest, kind beneath the gruffness",
+            "They are described as a group, not as individuals"
+          ]
+        },
+        {
+          "q": "Describe a group of people you know well, such as a team, a class or the regulars at a shop, through their shared habits.",
+          "marks": 16,
+          "guidance": [
+            "The group presented as a whole",
+            "Characteristics illustrated with examples",
+            "Semicolons used correctly",
+            "A controlled, lightly humorous tone"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Join with a semicolon: 'The cafe opens at seven. The fishermen arrive at eight.'",
+          "marks": 1,
+          "model": "The cafe opens at seven; the fishermen arrive at eight."
+        },
+        {
+          "q": "Find the main clause in the final sentence of the first paragraph.",
+          "marks": 2,
+          "model": "'They arrive in order of age'. The rest adds detail about importance and the caps."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-a10",
+      "title": "A10 The Museum of Final Journeys: narrator and order",
+      "summary": "Build a picture of a narrator from evidence and experiment with the order in which a story is told.",
+      "minutes": 50,
+      "book": {
+        "section": "Section A Fiction, Unit 10: The Museum of Final Journeys by Anita Desai",
+        "pages": "58-65",
+        "task": "Read the text on pages 58 to 65 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Select evidence to describe a narrator's character",
+        "Comment on how language conveys sound",
+        "Use brackets, and choose between chronological and non-chronological order"
+      ],
+      "notes": [
+        {
+          "heading": "Reading the narrator",
+          "body": "A first-person narrator describes a place and, without meaning to, describes himself. What he complains about, expects and notices reveals his age, status and attitudes."
+        },
+        {
+          "heading": "Brackets",
+          "body": "Brackets add information or an aside without interrupting the flow of a sentence. The sentence must still make sense if the bracketed words are removed."
+        },
+        {
+          "heading": "Order of events",
+          "body": "Chronological order follows events as they happened. A writer can instead start at a later moment and look back, which changes what the reader knows and wonders."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "chronological",
+          "meaning": "in the order in which events happened"
+        },
+        {
+          "term": "colonial",
+          "meaning": "relating to a country ruled by another country"
+        },
+        {
+          "term": "aside",
+          "meaning": "a remark added to the main point"
+        }
+      ],
+      "source": {
+        "title": "First Posting",
+        "type": "Fiction: first-person narrative",
+        "attribution": "Original companion text written for this course",
+        "text": "I arrived at Kessel Bridge at dusk, in the back of a lorry that also contained forty hens. The driver (who had not spoken since noon) set down my trunk in the road and pointed at a building with a tin roof. That, I understood, was the school; and I, at twenty-two, was its entire staff.\n\nThe caretaker met me with a lamp. He showed me a room, a bed and a jug of water with the air of a man displaying a palace. I thanked him rather shortly. I had been promised a house.\n\nSupper was rice and an egg. I ate it alone at a pupil's desk, listening to the roof ticking as it cooled and, further off, a dry rattling that I took to be rain and later learned was the river on its stones.\n\nI wrote to my mother that the posting was most satisfactory. Then I lay awake, composing in my head the letter of resignation I intended to send within the month."
+      },
+      "questions": [
+        {
+          "q": "What do you learn about the narrator's situation? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "He is twenty-two",
+            "He is the school's only teacher",
+            "He arrives by lorry at dusk",
+            "He was promised a house but is given a room"
+          ]
+        },
+        {
+          "q": "What impression do you form of the narrator's character? Support your answer with evidence.",
+          "marks": 8,
+          "guidance": [
+            "Self-important: expects a house; thanks the caretaker 'rather shortly'",
+            "Out of his depth: mistakes the river for rain",
+            "Dry humour: the forty hens, 'its entire staff'",
+            "Proud: tells his mother it is 'most satisfactory'",
+            "Unhappy: plans his resignation on the first night",
+            "The older narrator looks back with some irony: 'later learned'"
+          ]
+        },
+        {
+          "q": "Rewrite the story of an arrival somewhere new, beginning at the end of the day and looking back.",
+          "marks": 16,
+          "guidance": [
+            "Non-chronological order handled clearly",
+            "A narrator whose character shows through the telling",
+            "Sense details, especially sound",
+            "Brackets used correctly at least once"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add a bracketed aside: 'The caretaker met me with a lamp.'",
+          "marks": 2,
+          "model": "The caretaker (a small man in a very large coat) met me with a lamp."
+        },
+        {
+          "q": "Put the events in chronological order: supper; the letter; the lorry journey; meeting the caretaker.",
+          "marks": 2,
+          "model": "The lorry journey; meeting the caretaker; supper; the letter."
+        }
+      ]
+    }
+  ]
+}

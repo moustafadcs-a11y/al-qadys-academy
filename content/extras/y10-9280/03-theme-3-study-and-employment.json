@@ -1,0 +1,331 @@
+{
+  "y10-9280-b8": {
+    "check": [
+      {
+        "q": "What happened when PE was moved to the morning in one school?",
+        "options": [
+          "Maths results improved",
+          "Students were late",
+          "PE was cancelled"
+        ]
+      },
+      {
+        "q": "Which connective shows a contrast?",
+        "options": [
+          "However",
+          "In addition",
+          "Firstly"
+        ]
+      },
+      {
+        "q": "Type the opposite of 'agree' using a prefix.",
+        "gap": [
+          "disagree"
+        ]
+      },
+      {
+        "q": "The suffix '-less' in 'careless' means 'full of'.",
+        "tf": false,
+        "why": "'-less' means 'without'; '-ful' means 'full of'."
+      }
+    ],
+    "listening": {
+      "title": "Choosing subjects",
+      "text": "Sameera: Have you chosen your options for next year?\nOmar: Nearly. Maths, English and science are compulsory, so I have three choices left.\nSameera: What are you thinking?\nOmar: Geography, definitely. Then either art or computer science.\nSameera: You are good at art.\nOmar: I enjoy it. However, computer science might be more useful for a job.\nSameera: Could you do both?\nOmar: Only if I drop history, and my mother would disagree strongly.\nSameera: Forms are due on Thursday.",
+      "questions": [
+        {
+          "q": "Which subjects are compulsory?",
+          "options": [
+            "Maths, English and science",
+            "Geography and art",
+            "History and computer science"
+          ]
+        },
+        {
+          "q": "Why might Omar choose computer science?",
+          "options": [
+            "It might be more useful for a job",
+            "He is better at it than art",
+            "His mother chose it"
+          ]
+        },
+        {
+          "q": "When are the forms due?",
+          "options": [
+            "On Thursday",
+            "On Friday",
+            "Next year"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Talk about your favourite and least favourite subjects.",
+      "points": [
+        "Which subjects you study",
+        "Your favourite, with reasons",
+        "A subject you find difficult and how you manage"
+      ],
+      "starters": [
+        "This year I am studying…",
+        "My favourite is… because…",
+        "On the other hand, …"
+      ]
+    },
+    "outcomes": [
+      "R3",
+      "W3",
+      "L3",
+      "S3"
+    ]
+  },
+  "y10-9280-b9": {
+    "check": [
+      {
+        "q": "Who guides each new student in the buddy system?",
+        "options": [
+          "An older student",
+          "A teacher",
+          "A parent"
+        ]
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "They're late for their lesson.",
+          "Their late for they're lesson.",
+          "There late for their lesson."
+        ]
+      },
+      {
+        "q": "How is a report organised?",
+        "options": [
+          "By topic, under subheadings",
+          "As a story in time order",
+          "As a list of questions"
+        ]
+      },
+      {
+        "q": "Type the contracted form of 'do not'.",
+        "gap": [
+          "don't"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Head teacher's welcome",
+      "text": "Good morning, and welcome to Hillside. I will be brief, because I remember my own first day, and I heard nothing the head teacher said. Three things. First, you will get lost. Everybody does; ask anyone in a green tie, and they will help you. Second, lunch is at half past twelve - bring your card, not cash. Third, there is no homework this week. Use the time to learn names. By Friday, I would like each of you to know ten people you did not know today.",
+      "questions": [
+        {
+          "q": "Who should lost students ask?",
+          "options": [
+            "Anyone in a green tie",
+            "The head teacher only",
+            "The canteen staff"
+          ]
+        },
+        {
+          "q": "What must students bring to lunch?",
+          "options": [
+            "Their card",
+            "Cash",
+            "A packed lunch"
+          ]
+        },
+        {
+          "q": "What is the target for Friday?",
+          "options": [
+            "To know ten new people",
+            "To finish all homework",
+            "To learn the school rules"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a typical day at your school and suggest one improvement.",
+      "points": [
+        "How the day is organised",
+        "The best and worst parts",
+        "One recommendation, with a reason"
+      ],
+      "starters": [
+        "The school day begins at…",
+        "The part I enjoy most is…",
+        "I would recommend that…"
+      ]
+    },
+    "outcomes": [
+      "R3",
+      "W3",
+      "L3",
+      "S3"
+    ]
+  },
+  "y10-9280-b10": {
+    "check": [
+      {
+        "q": "What can you infer from 'I am not homesick, obviously. I simply like bread'?",
+        "options": [
+          "He is homesick but does not want to admit it",
+          "He dislikes his new home",
+          "He wants to become a baker"
+        ]
+      },
+      {
+        "q": "What has the writer eaten for dinner four times?",
+        "options": [
+          "Toast",
+          "Rice",
+          "Bread from his grandmother"
+        ]
+      },
+      {
+        "q": "Choose the correct reported speech for: 'I miss home,' she said.",
+        "options": [
+          "She said that she missed home.",
+          "She said that I miss home.",
+          "She said that she miss home."
+        ]
+      },
+      {
+        "q": "Type an antonym of 'familiar'.",
+        "gap": [
+          "strange",
+          "unfamiliar",
+          "new"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Careers evening",
+      "text": "Student: I am not sure what to do after my exams. Everyone says I should stay on and take A levels.\nAdviser: What do you enjoy?\nStudent: Fixing things. I repaired my uncle's motorbike last summer.\nAdviser: And how do you feel in a classroom?\nStudent: Fine. Well. I look at the clock quite often.\nAdviser: Have you thought about an engineering apprenticeship? You would work four days and study one.\nStudent: Is that allowed? My parents think apprenticeships are for people who fail.\nAdviser: Bring them to see me. The last apprentice I placed now manages forty people.",
+      "questions": [
+        {
+          "q": "What does the student enjoy?",
+          "options": [
+            "Fixing things",
+            "Writing essays",
+            "Managing people"
+          ]
+        },
+        {
+          "q": "What can you infer from 'I look at the clock quite often'?",
+          "options": [
+            "He finds classroom learning boring",
+            "He is always late",
+            "He likes clocks"
+          ]
+        },
+        {
+          "q": "What does the adviser suggest?",
+          "options": [
+            "An engineering apprenticeship",
+            "Staying on for A levels",
+            "Leaving education"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "What do you plan to do after you are 16? Explain your choice and one worry about it.",
+      "points": [
+        "Your plan and the reasons",
+        "What other people have said about it (use reported speech)",
+        "One possible difficulty"
+      ],
+      "starters": [
+        "After my exams I hope to…",
+        "My teacher said that…",
+        "The hardest part might be…"
+      ]
+    },
+    "outcomes": [
+      "R4",
+      "W4",
+      "L4",
+      "S4"
+    ]
+  },
+  "y10-9280-b11": {
+    "check": [
+      {
+        "q": "How did Salwa learn to mend radios?",
+        "options": [
+          "She studied broken ones in the evenings",
+          "She went to college",
+          "The owner taught her"
+        ]
+      },
+      {
+        "q": "What does 'He did not thank her; he doubled her wages' imply?",
+        "options": [
+          "He showed his respect through pay, not words",
+          "He was angry with her",
+          "He wanted her to leave"
+        ]
+      },
+      {
+        "q": "Which modal verb gives advice?",
+        "options": [
+          "should",
+          "might",
+          "can"
+        ]
+      },
+      {
+        "q": "A semicolon can join two complete, closely linked sentences.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Careers adviser's talk",
+      "text": "Let me be honest with you. When I was sixteen, I wanted to be a pilot. My eyesight was not good enough, and I was told so in a letter of two lines. I was upset for a month. Then I took a holiday job at an airport, moving luggage. I noticed that the people who solved problems were not the pilots; they were the planners in the control room. I am not saying your first ambition is wrong. I am saying it may be a door, not a destination. Go through it and look around.",
+      "questions": [
+        {
+          "q": "What did the speaker first want to be?",
+          "options": [
+            "A pilot",
+            "A planner",
+            "A teacher"
+          ]
+        },
+        {
+          "q": "Why did that not happen?",
+          "options": [
+            "His eyesight was not good enough",
+            "He failed his exams",
+            "He changed his mind"
+          ]
+        },
+        {
+          "q": "What does 'a door, not a destination' imply?",
+          "options": [
+            "A first ambition can lead you to something else",
+            "You should never change your plans",
+            "Airports have many doors"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "What is your ambition? Describe the job, the skills it needs and what might be difficult.",
+      "points": [
+        "The job and what attracts you",
+        "Skills and qualifications you must or should have",
+        "A difficulty you might face"
+      ],
+      "starters": [
+        "My ambition is to…",
+        "To do this, you must…",
+        "It might be difficult because…"
+      ]
+    },
+    "outcomes": [
+      "R4",
+      "W4",
+      "L4",
+      "S4"
+    ]
+  }
+}

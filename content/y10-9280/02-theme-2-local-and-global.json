@@ -1,0 +1,399 @@
+{
+  "id": "y10-9280-t2",
+  "title": "Student Book Theme 2: Local, national, international and global areas of interest",
+  "description": "Units 4 to 7, pages 56 to 123 of your Student Book: where you live, social issues, global issues, and travel and tourism.",
+  "lessons": [
+    {
+      "id": "y10-9280-b4",
+      "title": "Unit 4 Where I live: describing places",
+      "summary": "Describe your home and area in detail using prepositions, adjectives and word families.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 4: Where I live",
+        "pages": "56-71",
+        "task": "Work through Unit 4 on pages 56 to 71 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Understand vocabulary and the purpose of a descriptive text",
+        "Use prepositions of place accurately",
+        "Add detail with adjectives and word families",
+        "Describe where you live"
+      ],
+      "notes": [
+        {
+          "heading": "Prepositions of place",
+          "body": "Prepositions show where things are in relation to each other: in, on, under, next to, opposite, between, behind, in front of. 'The bakery is opposite the mosque, between the bank and the school.'"
+        },
+        {
+          "heading": "Adjectives for detail",
+          "body": "Choose adjectives that are exact: not 'a nice street' but 'a narrow, shady street'. When you use two, put opinion before fact: 'a beautiful old bridge'."
+        },
+        {
+          "heading": "Word families",
+          "body": "Many words grow from one root: live, lively, living; neighbour, neighbourhood, neighbourly. Learning the family helps you to be precise and to guess new words."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "neighbourhood",
+          "meaning": "the area around your home"
+        },
+        {
+          "term": "landlocked",
+          "meaning": "surrounded by land, with no coast"
+        },
+        {
+          "term": "resident",
+          "meaning": "a person who lives in a place"
+        },
+        {
+          "term": "facilities",
+          "meaning": "useful buildings and services such as shops and sports centres"
+        }
+      ],
+      "source": {
+        "title": "Life on a small island",
+        "type": "Non-fiction: information text",
+        "attribution": "Original companion text written for this course",
+        "text": "Kerran is a small island with only 900 residents. It is six kilometres long, and you can cycle around it in an hour.\n\nThe harbour is on the east coast. Next to it there is a shop, a cafe and a tiny post office. The school stands on a hill behind the harbour, between the church and the lighthouse. It has forty-two pupils and three teachers.\n\nIsland life is peaceful. There are no traffic lights, and children walk to school alone. Everybody knows everybody.\n\nHowever, it is not always easy. The ferry to the mainland takes two hours and does not sail in stormy weather. There is no hospital, and fresh fruit is expensive in winter. Many young people leave to find work.\n\n'I love it here,' says Morag, 15. 'But I want to see a city before I decide to stay.'"
+      },
+      "questions": [
+        {
+          "q": "Where exactly is the school? Use the prepositions from the text.",
+          "marks": 2,
+          "guidance": [
+            "On a hill behind the harbour",
+            "Between the church and the lighthouse"
+          ]
+        },
+        {
+          "q": "What is the purpose of the text, and how do you know?",
+          "marks": 3,
+          "guidance": [
+            "To inform readers about life on the island",
+            "It gives facts and figures: 900 residents, forty-two pupils",
+            "It shows both good and bad points"
+          ]
+        },
+        {
+          "q": "Write a description (about 90 words) of the area where you live for a visitor who has never been there.",
+          "marks": 12,
+          "guidance": [
+            "Where things are, with prepositions",
+            "Exact adjectives",
+            "One thing you like and one problem",
+            "Clear paragraphs"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Complete with prepositions: 'The cafe is ___ the harbour. The school is ___ the church and the lighthouse.'",
+          "marks": 2,
+          "model": "The cafe is next to the harbour. The school is between the church and the lighthouse."
+        },
+        {
+          "q": "Write three words from the same family as 'neighbour'.",
+          "marks": 3,
+          "model": "neighbourhood, neighbourly, neighbouring"
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b5",
+      "title": "Unit 5 Social issues: healthy living and persuasion",
+      "summary": "Organise information from a text about health and write persuasively with positive and negative vocabulary.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 5: Social issues",
+        "pages": "72-87",
+        "task": "Work through Unit 5 on pages 72 to 87 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Understand ideas in a more complex text and organise them",
+        "Identify the subject and object of a sentence",
+        "Recognise positive and negative vocabulary",
+        "Write a short persuasive text"
+      ],
+      "notes": [
+        {
+          "heading": "Subject and object",
+          "body": "The subject does the action; the object receives it. 'Teenagers (subject) need sleep (object).' Use I, he, she, we, they as subjects and me, him, her, us, them as objects."
+        },
+        {
+          "heading": "Positive and negative words",
+          "body": "Writers choose words to shape your feelings. Fresh, energetic and balanced are positive; greasy, exhausted and harmful are negative. Notice them, and use them when you want to persuade."
+        },
+        {
+          "heading": "Persuasive writing",
+          "body": "To persuade, speak to the reader as 'you', give clear reasons, use strong positive or negative words and finish by telling the reader what to do."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "balanced diet",
+          "meaning": "the right amounts of different healthy foods"
+        },
+        {
+          "term": "lifestyle",
+          "meaning": "the way a person lives"
+        },
+        {
+          "term": "harmful",
+          "meaning": "causing damage"
+        },
+        {
+          "term": "to persuade",
+          "meaning": "to make someone agree to do or believe something"
+        }
+      ],
+      "source": {
+        "title": "Are you getting enough sleep?",
+        "type": "Non-fiction: health leaflet",
+        "attribution": "Original companion text written for this course",
+        "text": "Most teenagers need between eight and ten hours of sleep each night. Most teenagers get about seven.\n\nWhy does it matter? While you sleep, your brain stores what you learned during the day. Tired students remember less, feel more anxious and catch more colds. One study found that students who slept well scored higher in tests than students who studied for an extra hour.\n\nThe biggest enemy of sleep is the phone. Bright screens tell your brain that it is still daytime. Messages keep you awake, and worrying about them keeps you awake even longer.\n\nThe good news is that small changes help. Put your phone in another room an hour before bed. Go to bed at the same time each night, even at weekends. Avoid sweet, fizzy drinks in the evening.\n\nTry it for one week. You will feel fresher, calmer and ready to learn."
+      },
+      "questions": [
+        {
+          "q": "How much sleep do teenagers need, and how much do most of them get?",
+          "marks": 2,
+          "guidance": [
+            "Between eight and ten hours",
+            "About seven hours"
+          ]
+        },
+        {
+          "q": "Complete the notes: three effects of too little sleep; three pieces of advice.",
+          "marks": 6,
+          "guidance": [
+            "Remember less",
+            "Feel more anxious",
+            "Catch more colds",
+            "Phone in another room an hour before bed",
+            "Same bedtime each night",
+            "Avoid sweet, fizzy drinks in the evening"
+          ]
+        },
+        {
+          "q": "Write a short leaflet (about 90 words) persuading students at your school to eat a healthy breakfast.",
+          "marks": 12,
+          "guidance": [
+            "Addresses the reader as 'you'",
+            "Two or three clear reasons",
+            "Positive and negative vocabulary",
+            "A final instruction or call to action"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Underline the subject and the object: 'Bright screens confuse your brain.'",
+          "marks": 2,
+          "model": "Subject: Bright screens. Object: your brain."
+        },
+        {
+          "q": "Sort into positive and negative: fresh, exhausted, harmful, energetic, calm, greasy.",
+          "marks": 3,
+          "model": "Positive: fresh, energetic, calm. Negative: exhausted, harmful, greasy."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b6",
+      "title": "Unit 6 Global issues: water, oceans and wildlife",
+      "summary": "Recognise the purpose of a text, weigh arguments for and against, and keep verbs and tenses consistent.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 6: Global issues",
+        "pages": "88-105",
+        "task": "Work through Unit 6 on pages 88 to 105 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Recognise the purpose of a text",
+        "Follow arguments for and against a view",
+        "Make verbs agree with their subjects",
+        "Keep tenses consistent and join clauses"
+      ],
+      "notes": [
+        {
+          "heading": "Purpose",
+          "body": "Writers write to inform, explain, persuade, argue or entertain. Ask: what does the writer want me to know, feel or do? The purpose decides the kind of language used."
+        },
+        {
+          "heading": "Subject-verb agreement",
+          "body": "A singular subject takes a singular verb; a plural subject takes a plural verb. 'The river is dry.' 'The rivers are dry.' Watch for long subjects: 'The level of the lakes is falling.'"
+        },
+        {
+          "heading": "Tense consistency and joining clauses",
+          "body": "Stay in one tense unless the time changes. Join clauses with and, but, so, because, although and while to show how ideas are connected."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "shortage",
+          "meaning": "a situation where there is not enough of something"
+        },
+        {
+          "term": "to pollute",
+          "meaning": "to make air, water or land dirty"
+        },
+        {
+          "term": "endangered",
+          "meaning": "in danger of dying out"
+        },
+        {
+          "term": "conservation",
+          "meaning": "the protection of nature"
+        }
+      ],
+      "source": {
+        "title": "Should zoos try to save endangered animals?",
+        "type": "Non-fiction: discussion article",
+        "attribution": "Original companion text written for this course",
+        "text": "More than forty thousand species of animals and plants are now in danger of extinction. Some zoos say that they can help. Are they right?\n\nSupporters of zoos point to their successes. The Arabian oryx died out in the wild in 1972, but zoos bred the animals and returned them to the desert. Today there are over a thousand. Zoos also teach visitors about wildlife, and many children see their first elephant there.\n\nHowever, critics argue that zoos save only a few famous animals. It costs far more to keep one rhino in a zoo than to protect it in its natural home. Some animals, such as polar bears, become unhappy in small spaces, although they are well fed.\n\nPerhaps the answer is both. We need good zoos, but we need wild places more, because an animal with nowhere to live is not really saved."
+      },
+      "questions": [
+        {
+          "q": "What is the purpose of the article? Choose and explain: to entertain, to argue one side, or to discuss both sides.",
+          "marks": 2,
+          "guidance": [
+            "To discuss both sides",
+            "It gives supporters' and critics' arguments before a conclusion"
+          ]
+        },
+        {
+          "q": "Give two arguments for zoos and two against, from the text.",
+          "marks": 4,
+          "guidance": [
+            "For: zoos bred and returned the Arabian oryx",
+            "For: zoos teach visitors about wildlife",
+            "Against: they save only a few famous animals",
+            "Against: it costs more than protecting animals in the wild; some animals are unhappy"
+          ]
+        },
+        {
+          "q": "Write about 100 words giving your opinion: 'Everybody should use less water.' Give reasons.",
+          "marks": 12,
+          "guidance": [
+            "A clear opinion",
+            "Two or three reasons with examples",
+            "Clauses joined with because, although, so",
+            "Consistent tense and subject-verb agreement"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Choose the correct verb: (a) The level of the lakes (is / are) falling. (b) Plastic bags (take / takes) years to break down.",
+          "marks": 2,
+          "model": "(a) is (b) take"
+        },
+        {
+          "q": "Correct the tenses: 'Last year the river dries up and the farmers lose their crops.'",
+          "marks": 2,
+          "model": "Last year the river dried up and the farmers lost their crops."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b7",
+      "title": "Unit 7 Travel and tourism: the passive and modal verbs",
+      "summary": "Collate information about tourism from texts and conversations, and use passives and modal verbs.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 7: Travel and tourism",
+        "pages": "106-123",
+        "task": "Work through Unit 7 on pages 106 to 123 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Collate and organise information from a longer text",
+        "Use the passive in the past and present",
+        "Use modal verbs to show the future and how certain you are",
+        "Discuss the effects of tourism"
+      ],
+      "notes": [
+        {
+          "heading": "Collating information",
+          "body": "To collate is to gather details from different parts of a text and present them together, often as notes under headings or in a table. Use your own words where you can."
+        },
+        {
+          "heading": "Active and passive",
+          "body": "Active: 'Tourists visit the islands.' Passive: 'The islands are visited by tourists.' The passive (be + past participle) is useful when the action matters more than who does it: 'The beach was cleaned.'"
+        },
+        {
+          "heading": "Modal verbs",
+          "body": "Modal verbs show how certain something is. Will: certain. Should: expected. May, might, could: possible. 'Numbers will rise; prices may rise too.'"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "destination",
+          "meaning": "the place someone is travelling to"
+        },
+        {
+          "term": "remote",
+          "meaning": "far away from towns and cities"
+        },
+        {
+          "term": "unspoilt",
+          "meaning": "still natural and beautiful"
+        },
+        {
+          "term": "sustainable",
+          "meaning": "able to continue without causing damage"
+        }
+      ],
+      "source": {
+        "title": "The village that limits its visitors",
+        "type": "Non-fiction: travel article",
+        "attribution": "Original companion text written for this course",
+        "text": "The mountain village of Alta has 300 residents and one narrow street. Ten years ago it was almost unknown. Then a photograph of its blue lake was shared online, and everything changed.\n\nLast summer the village was visited by 4,000 people a day. Cars were parked in fields. Paths were worn away, and litter was left beside the lake. Local shops earned more, but house prices doubled, and several families moved away.\n\nThis year new rules have been introduced. Only 800 tickets are sold each day, and they must be booked in advance. Visitors are taken from the valley by electric bus. Part of every ticket is spent on repairing paths.\n\nNot everyone is pleased. Cafe owners say they may lose money. However, the mayor believes the rules will protect the village. 'If the lake is ruined,' she says, 'nobody will come at all.'"
+      },
+      "questions": [
+        {
+          "q": "Collate the information: list three problems caused by tourism in Alta and three new rules.",
+          "marks": 6,
+          "guidance": [
+            "Parked cars filled the fields",
+            "Paths were worn away and litter was left",
+            "House prices doubled and families left",
+            "Only 800 tickets a day, booked in advance",
+            "Visitors arrive by electric bus",
+            "Part of each ticket pays for path repairs"
+          ]
+        },
+        {
+          "q": "Find three passive verbs in the text.",
+          "marks": 3,
+          "guidance": [
+            "was visited",
+            "were parked / were worn away / was left",
+            "have been introduced / are sold / are taken / is spent"
+          ]
+        },
+        {
+          "q": "Write about 110 words: 'Tourism does more harm than good.' Do you agree?",
+          "marks": 12,
+          "guidance": [
+            "Your opinion stated clearly",
+            "Advantages and disadvantages with examples",
+            "Modal verbs to show possibility and certainty",
+            "A conclusion"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Change to the passive: 'Volunteers repair the paths every spring.'",
+          "marks": 2,
+          "model": "The paths are repaired by volunteers every spring."
+        },
+        {
+          "q": "Complete with will, may or should: 'Tickets ___ sell out by noon, so you ___ book early. It ___ rain; nobody knows.'",
+          "marks": 3,
+          "model": "Tickets will sell out by noon, so you should book early. It may rain; nobody knows."
+        }
+      ]
+    }
+  ]
+}

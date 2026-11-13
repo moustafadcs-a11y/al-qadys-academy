@@ -1,0 +1,204 @@
+{
+  "id": "y10-9280-u1",
+  "title": "Exam skills: Paper 1: Reading",
+  "description": "Understand short and longer texts on everyday topics.",
+  "lessons": [
+    {
+      "id": "y10-9280-u1-l1",
+      "title": "Short texts: gist and detail",
+      "summary": "Read notices and adverts quickly and match them to people's needs.",
+      "minutes": 40,
+      "objectives": [
+        "Read for gist to find the general meaning",
+        "Scan for specific details such as times, prices and places",
+        "Match information when different words are used"
+      ],
+      "notes": [
+        {
+          "heading": "Gist and detail",
+          "body": "Reading for gist means reading quickly to get the main idea. Reading for detail means looking carefully for one fact. Do the gist reading first, then go back for details."
+        },
+        {
+          "heading": "Watch for synonyms",
+          "body": "The question and the text usually use different words for the same idea. If the question says 'cheap', the text might say 'low cost' or 'only 2 pounds'."
+        },
+        {
+          "heading": "Do not be tricked",
+          "body": "A text may mention a word from the question but say the opposite. Read the whole sentence: 'no experience needed' and 'experience needed' are very different."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "gist",
+          "meaning": "the main idea"
+        },
+        {
+          "term": "synonym",
+          "meaning": "a word with the same meaning as another"
+        },
+        {
+          "term": "beginner",
+          "meaning": "a person who is starting to learn something"
+        },
+        {
+          "term": "free of charge",
+          "meaning": "costing no money"
+        }
+      ],
+      "source": {
+        "title": "After-school clubs",
+        "type": "Reading: four short notices",
+        "theme": "Identity and culture: free-time activities",
+        "attribution": "Original text written for this course",
+        "text": "A. FILM CLUB\nEvery Tuesday, 3.30 to 5.30, in the library. We watch a film from a different country each week and talk about it afterwards. Free of charge. Bring your own snacks.\n\nB. RUNNING GROUP\nMonday and Thursday mornings, 7.00 at the school gate. All speeds welcome, from walkers to racers. You only need a pair of trainers. We finish in time for breakfast in the canteen.\n\nC. CODING WORKSHOP\nSaturdays, 10.00 to 12.00, Room 14. Build your own simple game in six weeks. No experience needed. The cost is 20 pounds for the full course and places are limited to twelve students.\n\nD. COOKING CLUB\nWednesdays, 4.00 to 5.30, in the food room. Learn one dish from around the world each week and take it home for dinner. 3 pounds per session for ingredients. Please tell us about any food allergies before you join."
+      },
+      "questions": [
+        {
+          "q": "Which club (A, B, C or D) is best for each person? (a) Sami wants an activity that costs nothing and is indoors. (b) Lina cannot stay after school but is free before lessons. (c) Omar is a beginner who wants to learn about computers. (d) Hana wants to make something her family can eat.",
+          "marks": 4,
+          "guidance": [
+            "(a) A, Film Club: 'Free of charge', in the library",
+            "(b) B, Running Group: mornings at 7.00",
+            "(c) C, Coding Workshop: 'No experience needed'",
+            "(d) D, Cooking Club: 'take it home for dinner'"
+          ]
+        },
+        {
+          "q": "Answer in short phrases. (a) How long does the coding course last? (b) What must you bring to Film Club? (c) How much does one cooking session cost? (d) How many students can join the coding workshop?",
+          "marks": 4,
+          "guidance": [
+            "(a) six weeks",
+            "(b) your own snacks",
+            "(c) 3 pounds",
+            "(d) twelve"
+          ]
+        },
+        {
+          "q": "True, false or not given? (a) Running Group is only for fast runners. (b) Film Club shows films from many countries. (c) Cooking Club is taught by a professional chef. (d) The coding workshop takes place at the weekend.",
+          "marks": 4,
+          "guidance": [
+            "(a) False: 'All speeds welcome'",
+            "(b) True: 'a film from a different country each week'",
+            "(c) Not given: the teacher is not mentioned",
+            "(d) True: Saturdays"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find words or phrases in the notices that mean: (a) costing nothing (b) a person's sports shoes (c) the number of places is small.",
+          "marks": 3,
+          "model": "(a) free of charge (b) trainers (c) places are limited"
+        },
+        {
+          "q": "Which two clubs teach you about other countries? Give evidence for each.",
+          "marks": 4,
+          "model": "Film Club, which shows 'a film from a different country each week', and Cooking Club, where you 'learn one dish from around the world each week'."
+        },
+        {
+          "q": "Write a short notice of about 40 words for a new after-school club. Include the day, time, place and cost.",
+          "marks": 5,
+          "model": "CHESS CLUB. Fridays, 3.30 to 4.30, Room 6. Beginners and experts are welcome and we will teach you the rules. Free of charge. Boards are provided, so just bring yourself and a friend."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-u1-l2",
+      "title": "Longer texts: opinions and inference",
+      "summary": "Follow a writer's opinions and understand what is suggested.",
+      "minutes": 50,
+      "objectives": [
+        "Identify a writer's opinions and attitudes",
+        "Tell the difference between fact and opinion",
+        "Work out the meaning of new words from context"
+      ],
+      "notes": [
+        {
+          "heading": "Fact or opinion?",
+          "body": "A fact can be checked: 'I got my first phone at twelve'. An opinion is what someone thinks: 'Phones are bad for teenagers'. Opinion words include 'I think', 'in my view', 'should', 'best' and 'worst'."
+        },
+        {
+          "heading": "Attitude words",
+          "body": "Writers show their attitude through adjectives and adverbs. 'Sadly', 'luckily', 'surprisingly' and 'unfortunately' tell you how the writer feels about the information that follows."
+        },
+        {
+          "heading": "Guessing new words",
+          "body": "Do not stop at an unknown word. Read the sentences before and after it. Often the meaning is explained, or an example or an opposite gives you a clue."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "attitude",
+          "meaning": "the way someone thinks or feels about something"
+        },
+        {
+          "term": "context",
+          "meaning": "the words around a word that help explain it"
+        },
+        {
+          "term": "habit",
+          "meaning": "something you do regularly"
+        },
+        {
+          "term": "to rely on",
+          "meaning": "to need or depend on"
+        }
+      ],
+      "source": {
+        "title": "A week without my phone",
+        "type": "Reading: blog post",
+        "theme": "Identity and culture: technology in everyday life",
+        "attribution": "Original text written for this course",
+        "text": "Last month my phone fell into the sink and stopped working. The shop said the repair would take seven days. I honestly believed it would be the worst week of my life.\n\nThe first two days were terrible. I kept reaching into my pocket for something that was not there. I missed a message about football practice and arrived an hour late. I also got lost on the way to my cousin's new flat, because I rely on the map on my phone for everything.\n\nThen something surprising happened. On the third evening I was so bored that I picked up a novel my aunt gave me two years ago. I read ninety pages without stopping. On the fourth day I walked to school with my neighbour instead of listening to music, and I found out that she plays the drums. We had never really spoken before.\n\nI am not going to pretend that life is better without a phone. It is a useful tool, and I was very happy to get it back. However, I have changed two habits. I now leave my phone downstairs at night, and I sleep much better. And on the walk to school, my headphones stay in my bag.\n\nMy friends think I have gone a little mad. Perhaps I have. But I have also finished three books this month, and I have a new friend who is teaching me the drums."
+      },
+      "questions": [
+        {
+          "q": "Answer the questions. (a) Why did the writer have no phone? (b) Give two problems the writer had in the first two days. (c) What did the writer learn about the neighbour?",
+          "marks": 4,
+          "guidance": [
+            "(a) It fell into the sink / it was being repaired",
+            "(b) Any two: kept reaching for it, missed a message and was late for football, got lost",
+            "(c) She plays the drums"
+          ]
+        },
+        {
+          "q": "Choose the correct answer and explain your choice. At the end of the week the writer thinks that phones are: A. dangerous and should be avoided. B. useful, but should not be used all the time. C. more important than books and friends.",
+          "marks": 3,
+          "guidance": [
+            "B is correct",
+            "'It is a useful tool' and 'very happy to get it back' show the writer still values the phone",
+            "The two changed habits show the writer now uses it less"
+          ]
+        },
+        {
+          "q": "What changes has the writer made since getting the phone back, and what are the results? Answer in full sentences.",
+          "marks": 5,
+          "guidance": [
+            "Leaves the phone downstairs at night",
+            "Result: sleeps much better",
+            "Does not use headphones on the walk to school",
+            "Result: has a new friend / is learning the drums",
+            "Also reads more: three books this month"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Is each sentence a fact or an opinion? (a) 'The shop said the repair would take seven days.' (b) 'It would be the worst week of my life.' (c) 'I read ninety pages without stopping.'",
+          "marks": 3,
+          "model": "(a) Fact (b) Opinion (c) Fact"
+        },
+        {
+          "q": "What does 'gone a little mad' mean in the final paragraph? Use the context to explain.",
+          "marks": 2,
+          "model": "It means the friends think the writer is behaving strangely, because choosing to use a phone less seems unusual to them. It is not meant seriously."
+        },
+        {
+          "q": "Write three or four sentences giving your own opinion: could you live for a week without your phone?",
+          "marks": 5,
+          "model": "I think I could live without my phone for a week, but it would be difficult. I use it to talk to my friends and to check my homework. However, I would probably spend more time with my family. In my opinion, it would be a good experiment."
+        }
+      ]
+    }
+  ]
+}

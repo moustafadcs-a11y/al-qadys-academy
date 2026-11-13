@@ -1,0 +1,209 @@
+{
+  "id": "y10-9270-u4",
+  "title": "Exam skills: Paper 2 Section B: Directed writing",
+  "description": "Write for a specific audience, purpose and form.",
+  "lessons": [
+    {
+      "id": "y10-9270-u4-l1",
+      "title": "Writing an article for audience and purpose",
+      "summary": "Match your content, tone and form to the task you are given.",
+      "minutes": 55,
+      "objectives": [
+        "Identify audience, purpose and form in a task",
+        "Use the conventions of an article",
+        "Adapt tone and vocabulary for the reader"
+      ],
+      "notes": [
+        {
+          "heading": "Read the task three ways",
+          "body": "Before planning, underline the form (what you are writing), the audience (who will read it) and the purpose (what it should achieve). Every choice you make should fit all three."
+        },
+        {
+          "heading": "Article conventions",
+          "body": "A headline, an opening that hooks the reader, clear paragraphs with one idea each, and a strong final line. Subheadings are optional. Do not write in columns or draw pictures."
+        },
+        {
+          "heading": "Tone follows audience",
+          "body": "An article for teenagers can be lively and direct. An article for parents or a national newspaper should be more formal. Either way, keep to standard English and avoid slang."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "audience",
+          "meaning": "the people a text is written for"
+        },
+        {
+          "term": "purpose",
+          "meaning": "what a text is meant to achieve"
+        },
+        {
+          "term": "convention",
+          "meaning": "an expected feature of a type of text"
+        },
+        {
+          "term": "register",
+          "meaning": "the level of formality in language"
+        }
+      ],
+      "source": {
+        "title": "Task and model opening: 'The Lost Art of Being Bored'",
+        "type": "Model answer: article",
+        "attribution": "Original text written for this course",
+        "text": "TASK\n\nWrite an article for a magazine read by teenagers, in which you give your views on how young people spend their free time.\n\nMODEL OPENING\n\nThe Lost Art of Being Bored\n\nWhen did you last do nothing? Not nothing with a phone in your hand. Actual nothing: staring out of a bus window, lying on the floor, waiting for a kettle without checking a single notification.\n\nIf you cannot remember, you are not alone. The average teenager now fills every spare minute. We stream on the way to school, scroll between lessons and fall asleep to videos of strangers cleaning their kitchens. Boredom, the great enemy of every childhood summer, has been quietly defeated.\n\nAnd I think we should want it back.\n\nBoredom is where ideas come from. The world's best songs, inventions and terrible-but-brilliant plans began with someone who had nothing better to do. A mind that is never left alone never gets the chance to surprise itself.\n\nSo here is a modest proposal. This weekend, give yourself one hour with no screen and no plan. You will hate the first ten minutes. After that, something interesting might happen, and for once you will be the one who thought of it."
+      },
+      "questions": [
+        {
+          "q": "Write an article for a magazine read by teenagers, in which you give your views on how young people spend their free time.",
+          "marks": 40,
+          "guidance": [
+            "A headline and an opening that hooks a teenage reader",
+            "A clear viewpoint, developed in well-ordered paragraphs",
+            "Tone and vocabulary suited to the audience",
+            "Rhetorical devices used with control",
+            "A deliberate, memorable ending",
+            "Accurate spelling, punctuation and grammar throughout"
+          ]
+        },
+        {
+          "q": "Identify three features of the model opening that suit a teenage audience and explain why each works.",
+          "marks": 6,
+          "guidance": [
+            "Direct address and questions: 'When did you last do nothing?'",
+            "Familiar examples: scrolling between lessons, cleaning videos",
+            "Use of 'we' places the writer on the reader's side",
+            "Light humour: 'terrible-but-brilliant plans'",
+            "A practical, small challenge at the end"
+          ]
+        },
+        {
+          "q": "For this task, identify the form, audience and purpose: 'Write a letter to your local newspaper arguing that your town needs better facilities for young people.'",
+          "marks": 3,
+          "guidance": [
+            "Form: formal letter to a newspaper",
+            "Audience: adult readers of the paper, including local decision-makers",
+            "Purpose: to argue and persuade"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write a headline and first sentence for an article for parents about teenagers and sleep.",
+          "marks": 4,
+          "model": "Why Your Teenager Is Not Lazy. If your child cannot get out of bed on a school morning, the problem may not be attitude but biology."
+        },
+        {
+          "q": "Rewrite this sentence for an audience of school governors: 'The canteen food is honestly disgusting and everyone hates it.'",
+          "marks": 3,
+          "model": "Many students are dissatisfied with the quality of the food currently served in the canteen."
+        },
+        {
+          "q": "Explain why the one-line paragraph 'And I think we should want it back.' is effective in the model.",
+          "marks": 3,
+          "model": "It is the turning point of the article, where the writer's viewpoint is finally stated. Standing alone, it gains emphasis, and beginning with 'And' gives it a conversational tone that suits teenage readers."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-u4-l2",
+      "title": "Formal letters and speeches",
+      "summary": "Persuade a formal audience using the right structure and register.",
+      "minutes": 55,
+      "objectives": [
+        "Use the layout and register of a formal letter",
+        "Shape a speech for listeners, not readers",
+        "Balance politeness with a firm argument"
+      ],
+      "notes": [
+        {
+          "heading": "Formal letter essentials",
+          "body": "Begin 'Dear Mr / Ms Surname' and end 'Yours sincerely', or begin 'Dear Sir or Madam' and end 'Yours faithfully'. State your reason for writing in the first paragraph. Stay polite even when you disagree."
+        },
+        {
+          "heading": "Speeches are for the ear",
+          "body": "Listeners cannot re-read. Use clear signposts ('first', 'finally'), repetition, groups of three and direct address. Open by greeting the audience and close with a line they will remember."
+        },
+        {
+          "heading": "Firm but courteous",
+          "body": "Replace demands with reasoned requests: 'I would urge you to consider' is stronger than 'You must'. Acknowledge the reader's position before asking them to change it."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "formal register",
+          "meaning": "polite, standard language without slang or contractions"
+        },
+        {
+          "term": "salutation",
+          "meaning": "the greeting at the start of a letter"
+        },
+        {
+          "term": "signpost",
+          "meaning": "a word or phrase showing where the argument is going"
+        },
+        {
+          "term": "courteous",
+          "meaning": "polite and respectful"
+        }
+      ],
+      "source": {
+        "title": "Model letter to a headteacher",
+        "type": "Model answer: formal letter",
+        "attribution": "Original text written for this course",
+        "text": "Dear Mrs Okafor,\n\nI am writing on behalf of the Year 10 student council to ask you to reconsider the decision to close the school library at lunchtime.\n\nWe understand that the closure was made for good reasons. Staffing is limited, and we recognise that supervising the library every day places a burden on teachers who already give up a great deal of their time.\n\nHowever, the library is not simply a room full of books. For many students it is the only quiet place in the school. It is where homework is finished by those who cannot work at home, where new students sit until they find friends, and where a surprising number of us first discovered that we enjoy reading.\n\nWe would therefore like to propose a solution. Twelve members of the council have volunteered to act as library monitors, working in pairs under the supervision of a single member of staff. This would reduce the demand on teachers from five lunchtimes a week to one each.\n\nWe would be grateful for the opportunity to discuss this proposal with you in person. Thank you for taking the time to consider our request.\n\nYours sincerely,\n\nDaniel Mensah\nChair, Year 10 Student Council"
+      },
+      "questions": [
+        {
+          "q": "Write a letter to your headteacher in which you argue for a change that would improve school life for students.",
+          "marks": 40,
+          "guidance": [
+            "Correct salutation and matching sign-off",
+            "Purpose stated clearly in the opening paragraph",
+            "The reader's position acknowledged respectfully",
+            "A reasoned argument with a practical proposal",
+            "Consistent formal register",
+            "Accurate spelling, punctuation and grammar throughout"
+          ]
+        },
+        {
+          "q": "How does the writer of the model letter show respect for the headteacher while still disagreeing with her decision?",
+          "marks": 6,
+          "guidance": [
+            "Accepts the decision 'was made for good reasons'",
+            "Shows understanding of the staffing 'burden'",
+            "Turns politely with 'However'",
+            "Offers a solution instead of only complaining",
+            "Polite requests: 'We would be grateful', 'Thank you'"
+          ]
+        },
+        {
+          "q": "Write the opening of a speech to your year group persuading them to volunteer in the local community.",
+          "marks": 10,
+          "guidance": [
+            "Greets the audience and states the topic",
+            "Direct address and inclusive 'we'",
+            "A group of three or deliberate repetition",
+            "Clear signposting for listeners",
+            "A confident, suitable tone for fellow students"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Which sign-off matches 'Dear Sir or Madam'? Explain the rule.",
+          "marks": 2,
+          "model": "'Yours faithfully'. Use it when you do not know the reader's name; use 'Yours sincerely' when you have addressed them by name."
+        },
+        {
+          "q": "Rewrite as a courteous formal request: 'You need to fix the broken heating in the science block right now.'",
+          "marks": 3,
+          "model": "I would be grateful if the heating in the science block could be repaired as a matter of urgency."
+        },
+        {
+          "q": "Write a memorable closing line for a speech about protecting a local park.",
+          "marks": 3,
+          "model": "We did not plant these trees, but we can decide whether our children will sit beneath them."
+        }
+      ]
+    }
+  ]
+}

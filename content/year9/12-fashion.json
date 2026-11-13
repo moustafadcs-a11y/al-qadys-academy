@@ -1,0 +1,154 @@
+{
+  "id": "y9-b12",
+  "title": "Student Book Unit 12: Fashion conscious",
+  "description": "Clothing, appearance and self-expression, and how language influences what we buy and think. Unit 12 starts on page 178 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b12-r",
+      "title": "Two viewpoints on fashion",
+      "summary": "Analyse how language influences an audience and compare two opposing viewpoints.",
+      "minutes": 45,
+      "book": { "section": "Unit 12: Fashion conscious", "pages": "178", "task": "Unit 12 starts on page 178. Read the fashion texts your teacher sets, then practise comparing viewpoints on the two companion texts below." },
+      "objectives": [
+        "Analyse how language is used to influence an audience",
+        "Compare two viewpoints on the same topic",
+        "Understand hyphenated compounds and words beginning with up- and down-"
+      ],
+      "notes": [
+        { "heading": "Language that sells", "body": "Fashion writing flatters the reader and creates a need. Look for words suggesting newness ('this season', 'must-have'), belonging ('everyone is wearing'), and urgency ('before it sells out'). Ask what the writer wants you to feel about yourself." },
+        { "heading": "Hyphenated compounds", "body": "Two or more words joined by hyphens can act as one adjective before a noun: a must-have jacket, second-hand clothes, a well-made coat, eye-catching colours. The hyphens show that the words belong together." },
+        { "heading": "Words with up- and down-", "body": "The prefixes up- and down- often show direction, improvement or decline: upgrade, update, upmarket, upcycle; downgrade, downmarket, downplay, downside. Use the root word and the prefix to work out the meaning." }
+      ],
+      "vocab": [
+        { "term": "trend", "meaning": "a fashion that is popular for a time" },
+        { "term": "to upcycle", "meaning": "to turn something old into something better" },
+        { "term": "downside", "meaning": "a disadvantage" }
+      ],
+      "source": {
+        "title": "What we wear: two views",
+        "type": "Non-fiction: advertisement and opinion column",
+        "attribution": "Original companion texts written for this course",
+        "text": "TEXT A: FROM A CLOTHING ADVERT\n\nStill wearing last season? Upgrade your wardrobe with this autumn's must-have collection. Our eye-catching jackets and ready-to-wear trainers are what everyone will be talking about, and at these never-to-be-repeated prices they will not stay on the shelves for long. Be the first. Be noticed. Be you.\n\nTEXT B: FROM A STUDENT'S COLUMN\n\nI have a confession: my favourite jacket is older than I am. It belonged to my uncle, and I have updated it with new buttons and a patch on one elbow.\n\nEvery week an advert tells me it is out of date. The downside of listening is obvious to anyone who has looked in their own wardrobe: half of what we buy is worn twice and forgotten. We are told that new clothes will make us stand out, yet we all end up in the same must-have trainers.\n\nReal style is not bought on Saturday and downgraded by Monday. It is a second-hand coat that fits, a well-made bag that lasts, and the confidence not to care what this season says."
+      },
+      "questions": [
+        {
+          "q": "How does the advert in Text A use language to influence the reader?",
+          "marks": 6,
+          "guidance": [
+            "Opening question 'Still wearing last season?' makes the reader feel behind",
+            "'must-have' and 'everyone will be talking about' create pressure to belong",
+            "'never-to-be-repeated prices' and 'will not stay on the shelves' create urgency",
+            "Commands in three: 'Be the first. Be noticed. Be you.'",
+            "'Be you' suggests buying is a way of expressing yourself"
+          ]
+        },
+        {
+          "q": "Compare the two writers' views of what makes someone stylish.",
+          "marks": 6,
+          "guidance": [
+            "A: style means owning the newest items: 'this autumn's must-have collection'",
+            "B: style means lasting, personal clothes: 'older than I am', 'a second-hand coat that fits'",
+            "A says buying makes you 'noticed'; B says 'we all end up in the same' trainers",
+            "Both use 'must-have', but B uses it mockingly",
+            "Both texts discussed together with comparing words"
+          ]
+        },
+        {
+          "q": "Find four hyphenated compounds and three words beginning with up- or down- in the two texts. Explain two of them.",
+          "marks": 6,
+          "guidance": [
+            "Hyphenated: must-have, eye-catching, ready-to-wear, never-to-be-repeated, second-hand, well-made",
+            "up-/down-: upgrade, updated, downside, downgraded",
+            "Explanations, for example 'upgrade': improve to a better version; 'second-hand': owned by someone before"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Join the words with hyphens to make one adjective before the noun: (a) a jacket that is brand new (b) a shirt with long sleeves (c) a designer who is well known.",
+          "marks": 3,
+          "model": "(a) a brand-new jacket (b) a long-sleeved shirt (c) a well-known designer"
+        },
+        {
+          "q": "Explain the meaning of 'downplay' and 'upmarket', then use one in a sentence.",
+          "marks": 3,
+          "model": "'Downplay' means to make something seem less important; 'upmarket' means expensive and of high quality. The shop moved to an upmarket street and doubled its prices."
+        }
+      ]
+    },
+    {
+      "id": "y9-b12-w",
+      "title": "Writing an opinion article about fashion",
+      "summary": "Write a lively article for teenagers that argues a clear view about clothes and appearance.",
+      "minutes": 50,
+      "book": { "section": "Unit 12: Fashion conscious", "pages": "178", "task": "Use this lesson with the opinion article and discussion tasks in Unit 12 (from page 178)." },
+      "objectives": [
+        "Write an opinion article with a clear viewpoint",
+        "Match tone and vocabulary to a teenage audience",
+        "Use hyphenated compounds and up-/down- words accurately"
+      ],
+      "notes": [
+        { "heading": "Article features", "body": "A headline that catches attention, an opening hook, one idea per paragraph, and a strong final line. An opinion article can use 'I', humour and direct questions to the reader." },
+        { "heading": "Voice for teenagers", "body": "Be lively and direct but stay in standard English. Use examples your readers recognise: school corridors, online shopping, hand-me-down clothes. Laugh with your readers, not at them." },
+        { "heading": "Argue, do not just describe", "body": "Every paragraph should push your view forward. State a point, give an example, and say why it matters. Mention the other side once and answer it." }
+      ],
+      "vocab": [
+        { "term": "headline", "meaning": "the title of a newspaper or magazine article" },
+        { "term": "self-expression", "meaning": "showing who you are through what you do, say or wear" },
+        { "term": "hand-me-down", "meaning": "a piece of clothing passed on from an older person" }
+      ],
+      "source": {
+        "title": "Does it matter what we wear?",
+        "type": "Model answer: opinion article",
+        "attribution": "Original companion text written for this course",
+        "text": "Uniform: the Great Leveller, or the Great Grey Blanket?\n\nEvery September, parents sigh with relief and students sigh with despair. The uniform is back.\n\nI used to hate mine. It is an itchy, navy-blue, one-size-fits-nobody jumper, and I believed it was erasing my personality one wash at a time.\n\nThen my cousin's school held a non-uniform week, and I changed my mind. By Wednesday she had run out of 'good' outfits. By Friday half her class had been quietly ranked by the labels on their trainers. The upside of choice, it turned out, came with a serious downside: suddenly everybody knew exactly whose family could afford what.\n\nSome people say uniform crushes self-expression. But nobody ever expressed their true self through a logo. We do that through what we say, what we make and how we treat the new student in the hand-me-down blazer.\n\nSo keep the jumper. Upgrade the fabric, by all means. But let us stop pretending that a brand-new hoodie is a personality."
+      },
+      "questions": [
+        {
+          "q": "Write an article for a teenage magazine giving your opinion on this question: 'Do people care too much about clothes and appearance?'",
+          "marks": 20,
+          "guidance": [
+            "A headline and an opening hook",
+            "A clear viewpoint developed in ordered paragraphs",
+            "Examples a teenage reader will recognise",
+            "The opposing view mentioned and answered",
+            "A memorable final line; accurate spelling, punctuation and hyphens"
+          ]
+        },
+        {
+          "q": "How does the writer of the model article make it engaging for teenage readers?",
+          "marks": 6,
+          "guidance": [
+            "A playful headline built on contrast",
+            "Humour: 'one-size-fits-nobody jumper', 'erasing my personality one wash at a time'",
+            "A personal change of mind makes the argument a story",
+            "Familiar examples: non-uniform week, labels on trainers",
+            "A punchy final line: 'a brand-new hoodie is a personality'"
+          ]
+        },
+        {
+          "q": "How does the writer answer the argument that uniform crushes self-expression?",
+          "marks": 4,
+          "guidance": [
+            "States the opposing view: 'Some people say...'",
+            "Replies that a logo is not real self-expression",
+            "Offers alternatives: 'what we say, what we make and how we treat' others",
+            "The group of three makes the reply memorable"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write a headline and a hook for an article arguing that second-hand clothes are better than new ones.",
+          "marks": 4,
+          "model": "Somebody Else's Jacket, My Favourite Thing. The best item in my wardrobe cost less than a sandwich and has already lived a more interesting life than I have."
+        },
+        {
+          "q": "Find the 'up-' and 'down-' words in the model article and explain how two of them are used.",
+          "marks": 3,
+          "model": "'upside', 'downside' and 'Upgrade'. 'The upside of choice' means its advantage, and 'a serious downside' means its disadvantage: they are set against each other to show the cost of non-uniform week."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "y9-u3",
+  "title": "Creative writing",
+  "description": "Write descriptions and stories that hold a reader's attention.",
+  "lessons": [
+    {
+      "id": "y9-u3-l1",
+      "title": "Descriptive writing: show, don't tell",
+      "summary": "Use the senses and precise detail to bring a place to life.",
+      "minutes": 50,
+      "objectives": [
+        "Use sensory detail in a description",
+        "Replace general statements with specific images",
+        "Organise a description so it moves like a camera"
+      ],
+      "notes": [
+        {
+          "heading": "Show, don't tell",
+          "body": "'The room was old and messy' tells. 'Dust lay on the desks like grey snow' shows. Showing gives the reader a picture and lets them reach the conclusion themselves."
+        },
+        {
+          "heading": "Use more than sight",
+          "body": "Sound, smell, touch and even taste make a place feel real. One unexpected sense detail is often worth more than three adjectives."
+        },
+        {
+          "heading": "Move like a camera",
+          "body": "Plan your paragraphs as camera shots: a wide view first, then move closer, then focus on one small detail, then pull back out for the ending."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "sensory detail",
+          "meaning": "description using sight, sound, smell, touch or taste"
+        },
+        {
+          "term": "atmosphere",
+          "meaning": "the mood or feeling of a place"
+        },
+        {
+          "term": "specific",
+          "meaning": "exact and particular, not general"
+        }
+      ],
+      "source": {
+        "title": "The Abandoned Classroom",
+        "type": "Model answer: description",
+        "attribution": "Original text written for this course",
+        "text": "From the doorway, the classroom looks as if the lesson has only just ended. Thirty desks still face the board in obedient rows. A coat hangs on the last peg.\n\nStep inside and the illusion breaks. Dust lies on every desk like grey snow, and the air tastes of chalk and damp paper. Somewhere above the ceiling, water drips with the patience of a clock.\n\nOn the board, half a sentence remains in faded yellow: 'Tomorrow we will'. Whatever tomorrow was meant to bring, nobody came back to finish it.\n\nThe teacher's desk is at the front. Its top drawer hangs open like a mouth about to speak. Inside there is a register, its pages swollen and soft, and a red pen with the cap still on.\n\nThrough the cracked window the playground is slowly turning into a field. Grass has split the painted lines of the football pitch. A single swing moves in the wind, backwards and forwards, keeping time for children who are now grown."
+      },
+      "questions": [
+        {
+          "q": "Write a description of an empty place at night. You could choose a station, a market, a school or a beach.",
+          "marks": 20,
+          "guidance": [
+            "A clear camera plan: wide view, closer, one small detail, pull back",
+            "At least three different senses",
+            "Specific images instead of general adjectives",
+            "Varied sentence lengths, including one very short sentence for effect",
+            "Accurate spelling and punctuation"
+          ]
+        },
+        {
+          "q": "Identify two sensory details in the model text that are not about sight, and explain why each one works.",
+          "marks": 4,
+          "guidance": [
+            "Taste: 'the air tastes of chalk and damp paper' makes the reader feel inside the room",
+            "Sound: 'water drips with the patience of a clock' suggests time passing slowly",
+            "Each detail should be quoted and its effect explained"
+          ]
+        },
+        {
+          "q": "Rewrite this sentence so that it shows instead of tells: 'The garden was very overgrown and nobody looked after it.'",
+          "marks": 4,
+          "guidance": [
+            "Removes general words like 'overgrown'",
+            "Gives specific images, for example weeds through a path or a rusted gate",
+            "Uses at least one sense or image",
+            "Lets the reader infer that the garden is neglected"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write three sentences describing a kitchen early in the morning, using sound, smell and touch.",
+          "marks": 6,
+          "model": "The fridge hums to itself in the dark. Yesterday's coffee still hangs in the air, bitter and faintly sweet. The floor tiles are so cold that I cross the room on my toes."
+        },
+        {
+          "q": "Improve this sentence by making it specific: 'There were some old things on the shelf.'",
+          "marks": 3,
+          "model": "On the shelf sat a clock that had stopped at ten past four, a jar of rusted keys and a photograph bleached almost white by the sun."
+        },
+        {
+          "q": "Write a final sentence for a description of a busy street that pulls the camera back out.",
+          "marks": 3,
+          "model": "From the bridge above, the street is only a river of lights, and every one of them is in a hurry to be somewhere else."
+        }
+      ]
+    },
+    {
+      "id": "y9-u3-l2",
+      "title": "Narrative writing: openings and endings",
+      "summary": "Start a story with a hook and finish it with purpose.",
+      "minutes": 50,
+      "objectives": [
+        "Write an opening that hooks the reader",
+        "Plan a story with a clear turning point",
+        "Choose an ending that fits the story"
+      ],
+      "notes": [
+        {
+          "heading": "Start late",
+          "body": "Begin as close to the main event as you can. Skip waking up, breakfast and the journey. Open with action, a striking image, a line of speech or a puzzle."
+        },
+        {
+          "heading": "Keep the story small",
+          "body": "In a short piece, use one or two characters, one place and one event. A small story told well always beats a huge story told in a rush."
+        },
+        {
+          "heading": "Endings that work",
+          "body": "Avoid 'it was all a dream'. Try a circular ending that returns to the opening image, a quiet moment of change in the character, or a final line that leaves one question open."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "hook",
+          "meaning": "an opening that makes the reader want to continue"
+        },
+        {
+          "term": "turning point",
+          "meaning": "the moment when things change"
+        },
+        {
+          "term": "circular ending",
+          "meaning": "an ending that returns to the opening"
+        }
+      ],
+      "source": {
+        "title": "Salt",
+        "type": "Model answer: story opening and ending",
+        "attribution": "Original text written for this course",
+        "text": "OPENING\n\nMy grandfather taught me to swim by throwing me off the end of the pier.\n\nI was six. I remember the slap of the water and then the green silence underneath, and my own hands in front of my face, pale as fish. I remember deciding, quite calmly, that I was going to be angry with him for the rest of my life.\n\nThen his arm came down through the water like a rope, and I was in the air again, coughing salt.\n\n'There,' he said. 'Now you know it won't kill you.'\n\nENDING\n\nThe pier is shorter than I remember. They have put up a railing and a sign about deep water.\n\nI stand at the end with the small wooden box and wait for the wind to drop. He would have laughed at me for waiting.\n\nWhen it is done, I take off my shoes. The water is exactly as cold as it was when I was six, and exactly as green. I am not angry. I have not been angry for a long time."
+      },
+      "questions": [
+        {
+          "q": "Write the opening of a story that begins with a character receiving unexpected news.",
+          "marks": 20,
+          "guidance": [
+            "Opens close to the main event, with a hook in the first two lines",
+            "One or two characters and a single setting",
+            "Shows feelings through actions and details",
+            "Paragraphs and sentence lengths varied for effect",
+            "Accurate spelling, punctuation and tenses"
+          ]
+        },
+        {
+          "q": "How does the first sentence of 'Salt' hook the reader?",
+          "marks": 4,
+          "guidance": [
+            "It is surprising: being thrown off a pier sounds dangerous",
+            "It introduces both main characters and their relationship",
+            "The calm, matter-of-fact tone makes the reader curious",
+            "It raises the question of what happened next"
+          ]
+        },
+        {
+          "q": "Explain how the ending of 'Salt' links back to the opening.",
+          "marks": 4,
+          "guidance": [
+            "Same place: the pier",
+            "Repeated details: cold, green water, being six",
+            "'I am not angry' answers the promise to be angry for life",
+            "The circular ending shows how the narrator has changed"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write three different first sentences for a story about a lost key: one with action, one with speech and one with a striking image.",
+          "marks": 6,
+          "model": "Action: I was already halfway through the window when I remembered the dog. Speech: 'You had one job,' my brother said, holding up the empty hook. Image: The key lay at the bottom of the drain, winking up at us like a coin in a wishing well."
+        },
+        {
+          "q": "Write a circular final sentence for a story that began: 'The clock in the hall had been wrong for years.'",
+          "marks": 3,
+          "model": "On my way out I stopped, opened the glass and, for the first time in years, set the clock in the hall to the right time."
+        },
+        {
+          "q": "Plan a five-point story about a missed train: opening, build-up, turning point, result, ending.",
+          "marks": 5,
+          "model": "Opening: the doors close in front of her. Build-up: she waits beside a stranger who is also stranded. Turning point: he turns out to be the brother of the friend she is travelling to apologise to. Result: he tells her what her friend really thinks. Ending: the next train arrives and she decides whether to board it."
+        }
+      ]
+    }
+  ]
+}

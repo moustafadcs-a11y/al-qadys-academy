@@ -1,0 +1,198 @@
+{
+  "id": "y9-u1",
+  "title": "Reading for meaning",
+  "description": "Find what a text says, then work out what it suggests.",
+  "lessons": [
+    {
+      "id": "y9-u1-l1",
+      "title": "Finding and selecting information",
+      "summary": "Locate explicit details quickly and answer in your own words.",
+      "minutes": 40,
+      "objectives": [
+        "Identify explicit information in a non-fiction text",
+        "Select short, relevant quotations",
+        "Put information into your own words"
+      ],
+      "notes": [
+        {
+          "heading": "Explicit information",
+          "body": "Explicit information is stated directly in the text. You do not need to guess. If the text says 'the market opens at dusk', then the opening time is explicit."
+        },
+        {
+          "heading": "Scan, then read closely",
+          "body": "Underline the key words in the question first. Scan the text for those words or words with a similar meaning, then read the sentences around them carefully before you answer."
+        },
+        {
+          "heading": "Short quotations",
+          "body": "A good quotation is usually between one and six words. Choose only the words that prove your point and put them inside quotation marks."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "explicit",
+          "meaning": "clearly stated in the text"
+        },
+        {
+          "term": "retrieve",
+          "meaning": "find and take out information"
+        },
+        {
+          "term": "paraphrase",
+          "meaning": "say the same idea in your own words"
+        }
+      ],
+      "source": {
+        "title": "The Night Market",
+        "type": "Non-fiction: travel writing",
+        "attribution": "Original text written for this course",
+        "text": "The night market begins at dusk, when the heat finally loosens its grip on the city. By seven o'clock, more than two hundred stalls have appeared along Harbour Road, as if they had grown out of the pavement.\n\nI followed the smell of charcoal to a stall run by a woman called Mrs Tan. She has sold grilled corn in the same spot for thirty-one years. 'My mother stood here before me,' she told me, turning the cobs with her bare fingers. She did not flinch at the heat.\n\nFurther along, a boy of about twelve was selling paper lanterns. Each one took him an hour to make, he said, and he sold them for less than the price of a bus ticket. Behind him, tourists photographed the lanterns but rarely bought one.\n\nBy midnight the crowds had thinned. The stallholders packed away in silence, folding tables and stacking plastic stools. By one o'clock Harbour Road was an ordinary street again, with only the smell of smoke to prove that the market had ever been there."
+      },
+      "questions": [
+        {
+          "q": "List four things you learn about Mrs Tan from the second paragraph.",
+          "marks": 4,
+          "guidance": [
+            "One mark for each correct point, up to four",
+            "She runs a stall / sells grilled corn",
+            "She has worked in the same spot for thirty-one years",
+            "Her mother worked there before her",
+            "She turns the cobs with her bare fingers / is not bothered by the heat"
+          ]
+        },
+        {
+          "q": "Using your own words, explain what happens to Harbour Road between dusk and one o'clock in the morning.",
+          "marks": 4,
+          "guidance": [
+            "The market appears at dusk as it gets cooler",
+            "It becomes very busy, with over two hundred stalls",
+            "After midnight there are fewer people and the sellers pack up",
+            "By one o'clock the street looks normal again",
+            "Top marks need your own words, not copied sentences"
+          ]
+        },
+        {
+          "q": "What does the writer tell us about the boy selling lanterns? Support your answer with two short quotations.",
+          "marks": 4,
+          "guidance": [
+            "He is young: 'about twelve'",
+            "He works hard: each lantern 'took him an hour to make'",
+            "He earns very little: 'less than the price of a bus ticket'",
+            "Tourists 'rarely bought one'",
+            "Two clear points, each supported by a short quotation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find two details from the final paragraph that show the market ends quietly.",
+          "marks": 2,
+          "model": "The stallholders 'packed away in silence' and 'the crowds had thinned'. Both details show that the noise and energy have gone."
+        },
+        {
+          "q": "In one sentence of your own words, explain why the writer followed 'the smell of charcoal'.",
+          "marks": 2,
+          "model": "The writer was drawn towards the cooking smell, which led to Mrs Tan's grilled corn stall."
+        },
+        {
+          "q": "Write a three-sentence summary of the whole text. Do not copy any full sentence.",
+          "marks": 5,
+          "model": "A busy market fills Harbour Road every evening once the day cools down. The writer meets a woman who has sold corn there for decades and a boy who earns very little from his handmade lanterns. After midnight the sellers quietly clear everything away, leaving an ordinary street."
+        }
+      ]
+    },
+    {
+      "id": "y9-u1-l2",
+      "title": "Reading between the lines",
+      "summary": "Use clues in a text to work out feelings and ideas that are not stated.",
+      "minutes": 45,
+      "objectives": [
+        "Explain the difference between explicit and implicit meaning",
+        "Make inferences about a character's feelings",
+        "Support each inference with evidence"
+      ],
+      "notes": [
+        {
+          "heading": "Implicit meaning",
+          "body": "Implicit meaning is suggested, not stated. Writers often show a feeling through what a character does, says or notices, and leave the reader to work it out."
+        },
+        {
+          "heading": "Point, evidence, inference",
+          "body": "Make a point, give a short quotation, then explain what the quotation suggests. Useful phrases: 'this suggests', 'this implies', 'the reader can infer that'."
+        },
+        {
+          "heading": "Look at small actions",
+          "body": "Small physical details are often the best clues. Someone who checks the time again and again is probably anxious, even if the writer never uses that word."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "implicit",
+          "meaning": "suggested but not directly stated"
+        },
+        {
+          "term": "infer",
+          "meaning": "work something out from clues"
+        },
+        {
+          "term": "imply",
+          "meaning": "suggest something without saying it"
+        }
+      ],
+      "source": {
+        "title": "The Envelope",
+        "type": "Fiction: short story extract",
+        "attribution": "Original text written for this course",
+        "text": "The envelope had been on the kitchen table since eight o'clock. Karim had walked past it eleven times. He knew, because he had counted.\n\nHis sister was eating toast as though it were any other morning. 'Just open it,' she said, with her mouth full.\n\n'I will. In a minute.' He filled the kettle, although he did not want tea. He wiped a counter that was already clean.\n\nOutside, the postman was whistling his way down the street, handing out other people's futures as if they were nothing more than paper.\n\nKarim picked up the envelope. It was lighter than he expected. He turned it over, ran his thumb along the seal, and put it down again.\n\n'It won't change what's inside,' his sister said, more gently this time. She pushed her plate away and looked at him properly for the first time that morning.\n\nHe nodded. His hands, he noticed, were not quite steady. He tore the envelope open in one quick movement, the way you pull off a plaster."
+      },
+      "questions": [
+        {
+          "q": "How does Karim feel about the envelope at the start of the extract? Use evidence to support your answer.",
+          "marks": 4,
+          "guidance": [
+            "He is nervous or afraid of what is inside",
+            "'walked past it eleven times' and 'he had counted' suggest he cannot stop thinking about it",
+            "He avoids it with pointless jobs: fills a kettle he does not want, wipes a clean counter",
+            "Each inference should be linked to a quotation"
+          ]
+        },
+        {
+          "q": "What do you learn about the relationship between Karim and his sister?",
+          "marks": 4,
+          "guidance": [
+            "At first she seems casual or impatient: 'Just open it'",
+            "Her attitude changes: 'more gently this time'",
+            "She 'looked at him properly', which suggests she realises how worried he is",
+            "Overall she cares about him and supports him"
+          ]
+        },
+        {
+          "q": "Explain what the writer suggests by the phrase 'handing out other people's futures as if they were nothing more than paper'.",
+          "marks": 4,
+          "guidance": [
+            "The letters contain important news, probably results or decisions",
+            "'futures' shows how much the letter matters to Karim",
+            "The contrast with 'nothing more than paper' shows the postman does not share his worry",
+            "It makes Karim seem alone with his fear"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "What does the simile 'the way you pull off a plaster' suggest about how Karim opens the envelope?",
+          "marks": 3,
+          "model": "It suggests he expects it to hurt and wants to get it over with quickly. You pull a plaster off fast so the pain is short, which implies he is bracing himself for bad news."
+        },
+        {
+          "q": "Why do you think the writer never tells us what is in the envelope?",
+          "marks": 3,
+          "model": "Keeping the contents secret builds tension and keeps the focus on Karim's feelings. The reader shares his uncertainty instead of simply being told the answer."
+        },
+        {
+          "q": "Write a point-evidence-inference paragraph about Karim's hands being 'not quite steady'.",
+          "marks": 4,
+          "model": "Karim is frightened even though he is trying to stay calm. The writer says his hands were 'not quite steady'. This implies his body is showing the fear he is hiding, and the phrase 'he noticed' suggests the shaking surprises even him."
+        }
+      ]
+    }
+  ]
+}

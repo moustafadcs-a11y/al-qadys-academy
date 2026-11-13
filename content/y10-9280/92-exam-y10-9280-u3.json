@@ -1,0 +1,203 @@
+{
+  "id": "y10-9280-u3",
+  "title": "Exam skills: Paper 3: Listening",
+  "description": "Understand conversations and talks. Press Listen to hear each recording.",
+  "lessons": [
+    {
+      "id": "y10-9280-u3-l1",
+      "title": "Listening to a conversation",
+      "summary": "Pick out key facts and changes of plan in a dialogue.",
+      "minutes": 40,
+      "objectives": [
+        "Predict the kind of answer before listening",
+        "Identify key details such as times, dates and subjects",
+        "Notice when a speaker corrects or changes information"
+      ],
+      "notes": [
+        {
+          "heading": "Read before you listen",
+          "body": "Use the time before the recording to read the questions. Decide what kind of answer you need: a number, a day, a place, a reason. You will then know what to listen for."
+        },
+        {
+          "heading": "Listen for corrections",
+          "body": "Speakers often change their minds: 'Let's meet on Monday. Oh no, I have training. Tuesday?' The first answer you hear is not always the correct one. Wait for the final decision."
+        },
+        {
+          "heading": "Use the second listening",
+          "body": "You usually hear each recording twice. Answer what you can the first time, then use the second listening to check and fill the gaps. Never leave a blank."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "deadline",
+          "meaning": "the latest time by which something must be done"
+        },
+        {
+          "term": "to revise",
+          "meaning": "to study again before a test"
+        },
+        {
+          "term": "presentation",
+          "meaning": "a talk given to a group"
+        },
+        {
+          "term": "to borrow",
+          "meaning": "to take something and give it back later"
+        }
+      ],
+      "source": {
+        "title": "Planning the science project",
+        "type": "Listening: dialogue",
+        "listening": true,
+        "theme": "Current and future study and employment: school life",
+        "attribution": "Original text written for this course",
+        "text": "Adam: Hi Sara. Have you started the science project yet?\n\nSara: Not really. I've chosen the topic, though. I want to do it on volcanoes.\n\nAdam: Volcanoes? I thought we agreed on the solar system.\n\nSara: We did, but three other groups are doing that. Mr Hill said we should choose something different.\n\nAdam: All right, volcanoes. When is the deadline?\n\nSara: The presentation is on Friday the fourteenth, but we have to give him the written report two days before that, on Wednesday.\n\nAdam: That's soon. Shall we meet at the library on Saturday morning?\n\nSara: I can't on Saturday morning. I have a swimming lesson until twelve. How about the afternoon, at two?\n\nAdam: Two is fine. I'll borrow my brother's laptop. Can you bring the big paper for the poster?\n\nSara: Yes, and I'll bring some coloured pens. Oh, and Adam? Please don't be late this time. Last time I waited for forty minutes.\n\nAdam: I know, I'm sorry. I'll be there at two. I promise."
+      },
+      "questions": [
+        {
+          "q": "Listen and answer. (a) What topic will Adam and Sara do their project on? (b) Why did they change the topic? (c) On which day must they hand in the written report? (d) What time will they meet on Saturday?",
+          "marks": 4,
+          "guidance": [
+            "(a) Volcanoes",
+            "(b) Three other groups are doing the solar system / the teacher told them to choose something different",
+            "(c) Wednesday",
+            "(d) Two o'clock in the afternoon"
+          ]
+        },
+        {
+          "q": "Who will bring each thing: Adam or Sara? (a) a laptop (b) paper for the poster (c) coloured pens",
+          "marks": 3,
+          "guidance": [
+            "(a) Adam (his brother's laptop)",
+            "(b) Sara",
+            "(c) Sara"
+          ]
+        },
+        {
+          "q": "How does Sara feel about Adam's timekeeping? Give a reason from the conversation.",
+          "marks": 3,
+          "guidance": [
+            "She is annoyed or worried that he will be late",
+            "'Please don't be late this time'",
+            "Last time she waited for forty minutes"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Listen again. Why can't Sara meet on Saturday morning?",
+          "marks": 1,
+          "model": "She has a swimming lesson until twelve."
+        },
+        {
+          "q": "Which topic did the first suggestion mention, and why is it a wrong answer for question (a)?",
+          "marks": 2,
+          "model": "The solar system. It was the original plan, but Sara explains that they changed it to volcanoes, so you must listen for the final decision."
+        },
+        {
+          "q": "Write three sentences to a classmate arranging to meet to revise for a test. Include a day, a time and a place.",
+          "marks": 4,
+          "model": "Shall we revise for the history test together? I'm free on Sunday at four o'clock. We could meet at the library near the park."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-u3-l2",
+      "title": "Listening to a talk",
+      "summary": "Follow a longer talk and note the speaker's main points and opinions.",
+      "minutes": 45,
+      "objectives": [
+        "Follow the structure of a longer talk",
+        "Note key facts while listening",
+        "Recognise the speaker's opinions and advice"
+      ],
+      "notes": [
+        {
+          "heading": "Listen for signposts",
+          "body": "Speakers guide you with phrases like 'First', 'After that', 'The best part' and 'Finally'. Each signpost tells you a new point is coming, and questions usually follow the same order."
+        },
+        {
+          "heading": "Write notes, not sentences",
+          "body": "While listening, write only key words and numbers. You can complete your answers when the recording stops. Spelling matters for common words, so check them afterwards."
+        },
+        {
+          "heading": "Opinion and advice",
+          "body": "Listen for 'I think', 'I'd say', 'the hardest thing' and 'my advice is'. Questions about attitude often depend on one of these phrases."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "vet",
+          "meaning": "a doctor for animals (veterinary surgeon)"
+        },
+        {
+          "term": "work experience",
+          "meaning": "a short time spent working to learn about a job"
+        },
+        {
+          "term": "qualification",
+          "meaning": "an exam result or certificate needed for a job"
+        },
+        {
+          "term": "rewarding",
+          "meaning": "giving you a good feeling of success"
+        }
+      ],
+      "source": {
+        "title": "A day in the life of a vet",
+        "type": "Listening: talk",
+        "listening": true,
+        "theme": "Current and future study and employment: jobs and career ambitions",
+        "attribution": "Original text written for this course",
+        "text": "Good morning, everyone. My name is Doctor Rana Aziz, and I have been a vet for eleven years. Your teacher asked me to tell you what my job is really like.\n\nFirst, the hours. I start work at half past seven, and I am supposed to finish at six. In reality, animals do not get ill on a timetable, so I often work late. Last week I was called out at three in the morning to help a horse.\n\nMost of my patients are cats and dogs, but I also treat rabbits, birds and, once, a snake that had swallowed a golf ball. It survived, I am happy to say.\n\nPeople imagine that the hardest part of the job is the science. It is not. The hardest part is talking to owners when the news is bad. You need to be kind and honest at the same time, and nobody teaches you that at university.\n\nThe best part is easy to describe. It is when a very sick animal walks out of the door, well again, and its owner is smiling. That is the most rewarding feeling in the world.\n\nIf you want to become a vet, you will need excellent grades in science, especially biology and chemistry, and the university course takes five years. My advice is to get some work experience first. Spend a week at a farm or an animal shelter. You will soon find out whether this is the job for you."
+      },
+      "questions": [
+        {
+          "q": "Complete the notes with a word or number. (a) Years working as a vet: ___ (b) Starts work at: ___ (c) Animal she helped at three in the morning: ___ (d) Length of the university course: ___ years",
+          "marks": 4,
+          "guidance": [
+            "(a) eleven / 11",
+            "(b) half past seven / 7.30",
+            "(c) a horse",
+            "(d) five / 5"
+          ]
+        },
+        {
+          "q": "According to Doctor Aziz, what is the hardest part of her job, and why?",
+          "marks": 3,
+          "guidance": [
+            "Talking to owners when the news is bad",
+            "You have to be kind and honest at the same time",
+            "It is not taught at university"
+          ]
+        },
+        {
+          "q": "What advice does she give to students who want to become vets? Give two points.",
+          "marks": 3,
+          "guidance": [
+            "Get excellent grades in science, especially biology and chemistry",
+            "Get work experience first, for example at a farm or animal shelter",
+            "This helps you find out if the job suits you"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "What unusual patient does Doctor Aziz mention, and what was wrong with it?",
+          "marks": 2,
+          "model": "A snake that had swallowed a golf ball."
+        },
+        {
+          "q": "What does she say is the best part of the job?",
+          "marks": 2,
+          "model": "Seeing a very sick animal leave healthy again while its owner is smiling."
+        },
+        {
+          "q": "Write three or four sentences about a job you would like to do in the future and why.",
+          "marks": 5,
+          "model": "In the future I would like to be an engineer because I enjoy maths and solving problems. I think it would be a rewarding job, as engineers design things that help people. I will need good grades in maths and physics. I hope to get some work experience at a local company next summer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "id": "y9-b1",
+  "title": "Student Book Unit 1: Friendship",
+  "description": "Follows Unit 1 of your Student Book section by section. Keep your book open at the pages shown.",
+  "lessons": [
+    {
+      "id": "y9-b1-1a",
+      "title": "1A Non-fiction: An expert's view",
+      "summary": "Study how a Q&A article uses complex and conditional sentences to explain ideas.",
+      "minutes": 45,
+      "book": {
+        "section": "1A Non-fiction Reading",
+        "pages": "4-5",
+        "task": "Read 'Q&A: Friendship' on page 5 and the Language tip on conditional sentences before you start. The companion text below practises the same skills."
+      },
+      "objectives": [
+        "Examine how a writer's language and grammar create effect and meaning",
+        "Work out and discuss the meaning of new and unfamiliar words",
+        "Recognise and write conditional sentences"
+      ],
+      "notes": [
+        {
+          "heading": "How a Q&A article works",
+          "body": "The writer asks the questions a reader might ask and answers each one in a short paragraph. The questions act as subheadings, so the reader can find what they need. The tone is expert but friendly, often using 'we' and 'you'."
+        },
+        {
+          "heading": "Conditional sentences",
+          "body": "A conditional sentence shows that one thing depends on another. It has two clauses, often joined by 'if' or 'unless': 'If you listen, people will trust you.' 'A friendship will not last unless both people make an effort.' You can also use a comparison: 'The more you share, the closer you become.'"
+        },
+        {
+          "heading": "The suffix -ship",
+          "body": "Adding -ship to a noun makes a new noun for a state or condition: friend becomes friendship, member becomes membership, partner becomes partnership. Spotting the root word helps you work out unfamiliar words such as 'acquaintanceship'."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "acquaintance",
+          "meaning": "someone you know a little, but not well"
+        },
+        {
+          "term": "self-disclosure",
+          "meaning": "telling another person something private about yourself"
+        },
+        {
+          "term": "reciprocity",
+          "meaning": "giving back the same kind of thing you receive"
+        },
+        {
+          "term": "intimacy",
+          "meaning": "closeness and trust between people"
+        }
+      ],
+      "source": {
+        "title": "Q&A: When friendships fade",
+        "type": "Non-fiction: magazine Q&A",
+        "attribution": "Original companion text written for this course. The Student Book text is on page 5.",
+        "text": "Why do some friendships fade?\n\nMost friendships do not end with an argument. They end with silence. If two people stop sharing a classroom, a team or a street, they lose the easy, everyday contact that kept them close. Unless one of them makes an effort, the gap grows a little wider each month.\n\nIs it anybody's fault?\n\nUsually not. People change, and the things that once connected them change too. If your friend now spends every weekend at swimming competitions, there is simply less time for you. That is not betrayal; it is a timetable.\n\nCan a fading friendship be rescued?\n\nOften it can, provided that somebody is brave enough to go first. A message that says 'I miss talking to you' takes ten seconds to write, although it can feel like climbing a mountain. The more honest you are, the more likely your friend is to be honest in return.\n\nWhat if it cannot be rescued?\n\nThen it is worth remembering that a friendship does not have to last forever to have mattered. If someone made you laugh through a difficult year, that kindness stays with you, even when the person does not."
+      },
+      "questions": [
+        {
+          "q": "According to the writer, why do most friendships fade? Give three reasons from the first two answers.",
+          "marks": 3,
+          "guidance": [
+            "People stop sharing a place or activity, so they lose everyday contact",
+            "Nobody makes an effort to stay in touch",
+            "People change and have less time, for example because of new activities"
+          ]
+        },
+        {
+          "q": "Find two conditional sentences in the text. For each one, explain what depends on what.",
+          "marks": 4,
+          "guidance": [
+            "Any two, for example 'If two people stop sharing a classroom... they lose the easy, everyday contact'",
+            "'Unless one of them makes an effort, the gap grows a little wider'",
+            "'The more honest you are, the more likely your friend is to be honest in return'",
+            "One mark for each sentence and one for explaining the condition and its result"
+          ]
+        },
+        {
+          "q": "How does the writer use language to make the advice sound both expert and friendly?",
+          "marks": 6,
+          "guidance": [
+            "Questions as subheadings sound like a real reader asking",
+            "Direct address 'you' and 'your friend' makes it personal",
+            "Short, confident statements: 'They end with silence.' / 'Usually not.'",
+            "Everyday examples such as swimming competitions",
+            "Simile 'like climbing a mountain' shows understanding of how hard it feels",
+            "'That is not betrayal; it is a timetable' uses contrast and gentle humour to reassure"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Complete each conditional sentence in your own words: (a) If you never ask your friends about themselves, ... (b) A friendship will not grow unless ...",
+          "marks": 4,
+          "model": "(a) If you never ask your friends about themselves, they may feel that you are not interested in them. (b) A friendship will not grow unless both people are willing to share something of themselves."
+        },
+        {
+          "q": "Make a new noun from each word using -ship and use two of them in sentences: leader, citizen, champion, owner.",
+          "marks": 4,
+          "model": "Leadership, citizenship, championship, ownership. Our captain showed real leadership when we were losing. The team won the championship for the first time in ten years."
+        },
+        {
+          "q": "Write one more question and answer for the article, using at least one conditional sentence.",
+          "marks": 5,
+          "model": "How can I make a new friend? Start small. If you sit next to the same person twice, say hello the second time. The more often you speak, the easier it becomes, and most people are waiting for someone else to go first."
+        }
+      ]
+    },
+    {
+      "id": "y9-b1-1d",
+      "title": "1D Non-fiction: Ancient Greek philosophy",
+      "summary": "Explore Aristotle's three kinds of friendship and learn to write with conviction.",
+      "minutes": 50,
+      "book": {
+        "section": "1D Non-fiction Reading and Writing",
+        "pages": "8",
+        "task": "Read 'The three kinds of friendship' on page 8 and the Language tip on writing with conviction. Then use the companion text below to check your understanding."
+      },
+      "objectives": [
+        "Understand and discuss the ideas in a challenging older text",
+        "Use a text as a model for your own writing",
+        "Write with conviction, then proofread and edit your work"
+      ],
+      "notes": [
+        {
+          "heading": "Reading a difficult text",
+          "body": "Old texts in translation use long sentences and formal words. Read one paragraph at a time and ask: what is the main claim here? Put it into one simple sentence of your own before you move on."
+        },
+        {
+          "heading": "Writing with conviction",
+          "body": "Conviction means sounding completely sure. Writers do this by stating opinions as facts. Compare 'I think friends should perhaps be honest' with 'A true friend is honest.' Remove 'I think', 'maybe' and 'perhaps', and use strong verbs such as 'is', 'must' and 'always'."
+        },
+        {
+          "heading": "Claim, reason, example",
+          "body": "A confident statement still needs support. Make your claim, give a reason with 'because', and add a short example. Finish with a sentence that repeats your belief in different words."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "philosopher",
+          "meaning": "a person who thinks deeply about life and how to live"
+        },
+        {
+          "term": "utility",
+          "meaning": "usefulness"
+        },
+        {
+          "term": "conviction",
+          "meaning": "a very strong belief"
+        },
+        {
+          "term": "assert",
+          "meaning": "to state something firmly as true"
+        }
+      ],
+      "source": {
+        "title": "Three kinds of friends: Aristotle's idea today",
+        "type": "Non-fiction: explanation and model statement",
+        "attribution": "Original companion text written for this course. The Student Book extract is on page 8.",
+        "text": "ARISTOTLE'S IDEA\n\nMore than two thousand years ago, the Greek philosopher Aristotle argued that friendships come in three kinds.\n\nThe first is the useful friend. You help each other with something: homework, a lift to training, a place in the team. When the usefulness ends, the friendship usually ends with it.\n\nThe second is the fun friend. You enjoy the same games, jokes or music. These friendships begin quickly and are common among young people, but they can vanish just as quickly when your tastes change.\n\nThe third is the good friend. This person likes you for who you are, not for what you provide, and wants the best for you even when there is nothing to gain. Aristotle believed that only this kind of friendship lasts.\n\nA MODEL STATEMENT\n\nLoyalty is the most important quality in a friend. A loyal friend defends you when you are not in the room. A loyal friend tells you the truth, because flattery is easy and honesty is a gift. Anyone can stand beside you on a good day. Only a real friend stays when the day goes wrong. Without loyalty, a friendship is nothing more than a habit."
+      },
+      "questions": [
+        {
+          "q": "In your own words, explain the difference between Aristotle's three kinds of friendship.",
+          "marks": 6,
+          "guidance": [
+            "Useful friendship: based on what each person gets; ends when it is no longer needed",
+            "Fun or pleasure friendship: based on shared enjoyment; changes as tastes change",
+            "Good or perfect friendship: based on liking the person's character; it lasts",
+            "Two marks for each kind explained clearly in the student's own words"
+          ]
+        },
+        {
+          "q": "How does the writer of the model statement show conviction? Refer to at least three features.",
+          "marks": 6,
+          "guidance": [
+            "Opinions stated as facts: 'Loyalty is the most important quality'",
+            "No hedging words such as 'I think' or 'perhaps'",
+            "Repetition of 'A loyal friend' for emphasis",
+            "Contrast: 'Anyone can... Only a real friend...'",
+            "Strong final sentence: 'nothing more than a habit'",
+            "Short sentences that sound certain"
+          ]
+        },
+        {
+          "q": "Write a statement presenting your ideas on the value of friendship. Explain the most important qualities in a friend and why they matter. Write with conviction.",
+          "marks": 16,
+          "guidance": [
+            "A clear opening claim stated as fact",
+            "Two or three qualities, each with a reason and an example",
+            "No hedging; strong, confident verbs",
+            "At least one deliberate technique: repetition, contrast or a short sentence",
+            "A final sentence that restates the belief powerfully",
+            "Proofread: accurate spelling, punctuation and sentences"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite with conviction: 'I think that maybe a good friend should probably listen to you sometimes.'",
+          "marks": 2,
+          "model": "A good friend listens."
+        },
+        {
+          "q": "Decide which of Aristotle's three kinds each friendship is, and explain why: (a) two students who only talk when they share revision notes; (b) two friends who have supported each other through good and bad times for ten years.",
+          "marks": 4,
+          "model": "(a) A friendship of utility, because it exists only while the notes are useful. (b) A good or perfect friendship, because they value each other as people and it has lasted through difficulties."
+        },
+        {
+          "q": "Do you agree with Aristotle that friendships based on fun do not last? Write four sentences with conviction.",
+          "marks": 5,
+          "model": "Aristotle is wrong about fun. Laughter is not a weak foundation; it is the strongest one. Friends who laugh together forgive each other faster and remember each other longer. A friendship that begins with a joke can last a lifetime."
+        }
+      ]
+    },
+    {
+      "id": "y9-b1-1e",
+      "title": "1E Poetry: True friendship, a flowing river?",
+      "summary": "Explore how a poem uses form, sound and metaphor to show friendship changing over time.",
+      "minutes": 45,
+      "book": {
+        "section": "1E Poetry Reading and Comprehension",
+        "pages": "9",
+        "task": "Read the poem 'About Friends' on page 9 and answer Comprehension A, B and C in your notebook. Then practise the same skills on the companion poem below."
+      },
+      "objectives": [
+        "Examine how a poet's language and grammar create effect and meaning",
+        "Explain how a poem's form differs from prose",
+        "Interpret a metaphor and investigate the origin of words"
+      ],
+      "notes": [
+        {
+          "heading": "How poems differ from stories",
+          "body": "A poem is arranged in lines and stanzas, and the poet chooses where each line ends. Poems say a lot in few words, leave gaps for the reader to fill, and often use sound: repetition, rhythm and words that imitate noises."
+        },
+        {
+          "heading": "Metaphor",
+          "body": "A metaphor describes one thing as if it were another. When a poem about friendship keeps returning to a river, a road or a season, ask what that image has in common with friendship. A river flows on and never stays the same; perhaps friendships do too."
+        },
+        {
+          "heading": "Word origins",
+          "body": "Knowing where a word comes from can deepen its meaning. 'Friend' comes from an Old English word linked to a verb meaning 'to love'. Related words include 'befriend' and 'friendship'. A good dictionary shows a word's origin in brackets."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "stanza",
+          "meaning": "a group of lines in a poem, like a paragraph"
+        },
+        {
+          "term": "metaphor",
+          "meaning": "describing one thing as if it were something else"
+        },
+        {
+          "term": "onomatopoeia",
+          "meaning": "a word that sounds like the noise it describes"
+        },
+        {
+          "term": "enjambment",
+          "meaning": "when a sentence runs over the end of a line"
+        }
+      ],
+      "source": {
+        "title": "The Bench",
+        "type": "Poetry: companion poem",
+        "attribution": "Original companion poem written for this course. The Student Book poem is on page 9.",
+        "text": "We had a bench behind the science block,\ngreen paint, one broken slat,\nwhere we said nothing much\nfor most of a year.\n\nYou kicked the gravel. I peeled an orange.\nSomebody's radio leaked through a window,\ntick, tick, hiss,\nand that was a whole conversation.\n\nLast week I saw you at the station.\nWe shook hands, like bank managers.\nYou asked about my work. I asked about your flat.\nWe filled the air with careful, finished sentences\nand checked the board for trains.\n\nThe bench is still there.\nSomeone has painted it blue.\nTwo strangers were sitting on it,\nsaying nothing, perfectly."
+      },
+      "questions": [
+        {
+          "q": "What was special about the friendship described in the first two stanzas?",
+          "marks": 4,
+          "guidance": [
+            "They were comfortable in silence: 'we said nothing much'",
+            "Small shared moments were enough: kicking gravel, peeling an orange",
+            "'that was a whole conversation' shows they understood each other without words",
+            "It lasted 'most of a year', so it was steady and regular"
+          ]
+        },
+        {
+          "q": "How has the way the two friends communicate changed when they meet at the station? Support your answer with evidence.",
+          "marks": 6,
+          "guidance": [
+            "Now formal and distant: 'We shook hands, like bank managers'",
+            "They talk a lot but about safe subjects: 'work', 'flat'",
+            "'careful, finished sentences' contrasts with the easy silence before",
+            "'filled the air' suggests talking to avoid awkwardness",
+            "'checked the board for trains' shows they want to leave",
+            "The simile and the contrast show closeness has been lost"
+          ]
+        },
+        {
+          "q": "What do you think the final stanza means? Explain how the bench works as a metaphor.",
+          "marks": 6,
+          "guidance": [
+            "The bench stands for the friendship, or for that time of life",
+            "It is 'still there' but 'painted blue': the place continues but has changed",
+            "The 'two strangers' are a new pair of friends, like the speaker and friend once were",
+            "'saying nothing, perfectly' shows that kind of friendship carries on with other people",
+            "The tone is accepting, not bitter: friendships pass on, like a river flowing",
+            "Any thoughtful interpretation supported by the text is rewarded"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find the onomatopoeia in the second stanza and explain its effect.",
+          "marks": 3,
+          "model": "'tick, tick, hiss' imitates the sound of the radio. It lets the reader hear the quiet background noise, which shows how silent and relaxed the two friends were."
+        },
+        {
+          "q": "Give two ways this poem uses language differently from a short story.",
+          "marks": 4,
+          "model": "It is set out in short lines and stanzas instead of paragraphs, and each stanza jumps to a new moment without explanation. It also leaves out detail a story would give, such as names and reasons, so the reader has to work out what happened between the friends."
+        },
+        {
+          "q": "Write four lines of your own poem about a place you shared with a friend. Include one sound word.",
+          "marks": 5,
+          "model": "The bus shelter with the cracked glass roof,\nrain going tap, tap, tap above our heads,\nyour bag on the seat between us like a wall\nthat neither of us ever needed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "y9-b8",
+  "title": "Student Book Unit 8: A dream of flying",
+  "description": "The human dream of flight, what it gave us and what it cost. Unit 8 starts on page 121 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b8-r",
+      "title": "Fact, opinion and both sides of an argument",
+      "summary": "Separate fact from opinion and collect the arguments for and against flight.",
+      "minutes": 45,
+      "book": { "section": "Unit 8: A dream of flying", "pages": "121", "task": "Unit 8 starts on page 121. Read the texts about flight your teacher sets, then practise separating fact from opinion on the companion article below." },
+      "objectives": [
+        "Distinguish facts from opinions",
+        "Identify arguments for and against an issue",
+        "Recognise language that signals a writer's view"
+      ],
+      "notes": [
+        { "heading": "Fact or opinion?", "body": "A fact can be checked and proved: a date, a number, an event. An opinion is a judgement: it uses words like best, worst, should, wonderful, terrible. A fact can be chosen to support an opinion, so ask why the writer included it." },
+        { "heading": "Collecting both sides", "body": "Draw two columns, For and Against. As you read, note each argument in a few words. A balanced text gives both; a one-sided text gives much more space to one column." },
+        { "heading": "Signal words", "body": "Writers show their view with adverbs and linking words: 'undoubtedly', 'sadly', 'of course', 'yet', 'however'. These small words often tell you which side the writer is really on." }
+      ],
+      "vocab": [
+        { "term": "aviation", "meaning": "the flying of aircraft" },
+        { "term": "emissions", "meaning": "gases released into the air" },
+        { "term": "undoubtedly", "meaning": "without any doubt" }
+      ],
+      "source": {
+        "title": "A century in the air",
+        "type": "Non-fiction: magazine article",
+        "attribution": "Original companion text written for this course",
+        "text": "For thousands of years human beings watched birds and wished. Then, in December 1903, two brothers from Ohio kept a machine in the air for twelve seconds, and the wishing was over.\n\nWhat followed is undoubtedly the most astonishing century of travel in history. A journey from London to Sydney, which once took six weeks by ship, now takes about a day. Medicines, letters and organs for transplant cross oceans in hours. Families separated by continents can meet for a weekend. Flight has made the world smaller, and in my view kinder.\n\nYet there is a bill to pay. Aviation produces roughly two per cent of the world's carbon dioxide emissions, and the figure is rising. People who live beside airports endure noise from dawn until midnight. Sadly, the aeroplane has also been a weapon for most of its existence: the first bombs fell from one only eight years after that first flight.\n\nWas the dream worth it? I believe it was. But a dream that has come true is no longer a dream. It is a responsibility."
+      },
+      "questions": [
+        {
+          "q": "Find three facts and three opinions in the article.",
+          "marks": 6,
+          "guidance": [
+            "Facts: first flight December 1903, lasted twelve seconds; London to Sydney takes about a day; aviation produces about two per cent of carbon dioxide emissions; bombs dropped eight years after the first flight",
+            "Opinions: 'the most astonishing century of travel'; made the world 'kinder'; 'I believe it was' worth it; 'It is a responsibility'",
+            "One mark each"
+          ]
+        },
+        {
+          "q": "List the arguments the writer gives for and against flight.",
+          "marks": 6,
+          "guidance": [
+            "For: much faster journeys; medicines and organs delivered quickly; families can meet",
+            "Against: carbon emissions and climate; noise for people near airports; use in war",
+            "Three on each side"
+          ]
+        },
+        {
+          "q": "What is the writer's overall view? Identify the words that reveal it.",
+          "marks": 4,
+          "guidance": [
+            "Overall positive, but with a warning",
+            "'undoubtedly', 'in my view kinder', 'I believe it was'",
+            "'Yet' and 'Sadly' introduce the costs",
+            "The final lines say flight must now be used responsibly"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Fact or opinion? (a) Flying is the safest way to travel. (b) The first powered flight lasted twelve seconds. (c) Airports are ugly places.",
+          "marks": 3,
+          "model": "(a) Stated as an opinion here: it would need evidence to count as a fact. (b) Fact. (c) Opinion."
+        },
+        {
+          "q": "Explain the final two sentences in your own words.",
+          "marks": 3,
+          "model": "Flying used to be something people only imagined. Now that it is real, we can no longer just enjoy the idea; we have to deal with the problems it causes."
+        }
+      ]
+    },
+    {
+      "id": "y9-b8-w",
+      "title": "Writing an opinion essay",
+      "summary": "Plan and write an essay with a clear position, reasons, an opposing view and a conclusion.",
+      "minutes": 55,
+      "book": { "section": "Unit 8: A dream of flying", "pages": "121", "task": "Use this lesson with the opinion essay and debate tasks in Unit 8 (from page 121)." },
+      "objectives": [
+        "Plan an opinion essay with a clear position",
+        "Support each reason with an example",
+        "Use connectives of comparison, contrast and cause and effect"
+      ],
+      "notes": [
+        { "heading": "Five-paragraph plan", "body": "1: introduce the question and state your position. 2 and 3: your two strongest reasons, each with an example. 4: the opposing view, and why you still disagree. 5: conclusion that restates your position in new words." },
+        { "heading": "Connectives that do a job", "body": "Cause and effect: because, therefore, as a result, consequently. Contrast: however, whereas, on the other hand. Comparison: similarly, in the same way, just as. Choose the one that matches the link between your ideas." },
+        { "heading": "Answering the other side", "body": "State the opposing view fairly, then reply to it: 'It is true that..., but...'. An essay that ignores the other side sounds as if the writer has not thought about it." }
+      ],
+      "vocab": [
+        { "term": "position", "meaning": "your point of view on a question" },
+        { "term": "consequently", "meaning": "as a result" },
+        { "term": "to outweigh", "meaning": "to be more important than" }
+      ],
+      "source": {
+        "title": "Would the world be better if we had never learned to fly?",
+        "type": "Model answer: opinion essay",
+        "attribution": "Original companion text written for this course",
+        "text": "Some people look at a sky full of aircraft and see only pollution. I understand why, but I believe the world is far better for the invention of flight.\n\nFirst, flight saves lives. When an earthquake strikes, doctors and food arrive by air within hours, whereas a ship would take weeks. Consequently, thousands of people survive disasters that would once have killed them.\n\nSecondly, flight has taught us about each other. Because ordinary people can now visit distant countries, strangers have become neighbours. In the same way, students who study abroad bring new ideas home.\n\nIt is true that aircraft damage the environment, and this cannot be ignored. However, the answer is to build cleaner engines, not to give up flying. We did not abandon ships when they burned coal; we improved them.\n\nIn conclusion, the benefits of flight clearly outweigh its costs. Our task is not to wish the aeroplane away but to make it worthy of the dream that built it."
+      },
+      "questions": [
+        {
+          "q": "'The world would have been a better place if the dream of flying had never come true.' Do you agree? Write an opinion essay.",
+          "marks": 20,
+          "guidance": [
+            "A clear position in the first paragraph",
+            "Two developed reasons, each with an example",
+            "The opposing view stated and answered",
+            "A range of connectives used accurately",
+            "A conclusion that does not simply repeat the introduction; accurate writing"
+          ]
+        },
+        {
+          "q": "Identify one connective of cause and effect, one of contrast and one of comparison in the model essay. Explain what each links.",
+          "marks": 6,
+          "guidance": [
+            "Cause and effect: 'Consequently' links fast aid to lives saved; also 'Because'",
+            "Contrast: 'whereas' (air and ship) or 'However' (damage and the solution)",
+            "Comparison: 'In the same way' links tourists and students",
+            "One mark for the word, one for the explanation"
+          ]
+        },
+        {
+          "q": "How does the writer deal with the opposing view in paragraph four?",
+          "marks": 4,
+          "guidance": [
+            "Admits it fairly: 'It is true... this cannot be ignored'",
+            "Turns with 'However' and offers a solution: cleaner engines",
+            "Uses a comparison with ships to support the reply",
+            "This makes the writer sound reasonable and the argument stronger"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Join each pair with a suitable connective: (a) Flights are cheap. More people travel abroad. (b) Trains are slow. Planes are fast.",
+          "marks": 2,
+          "model": "(a) Flights are cheap; as a result, more people travel abroad. (b) Trains are slow, whereas planes are fast."
+        },
+        {
+          "q": "Write an opposing-view paragraph for an essay arguing that every student should have a mobile phone at school.",
+          "marks": 5,
+          "model": "It is true that phones can distract students, and some will always be tempted to play games in lessons. However, the answer is to teach sensible use, not to ban a tool that every adult relies on. We do not ban pencils because some students doodle."
+        }
+      ]
+    }
+  ]
+}

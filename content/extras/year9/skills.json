@@ -1,0 +1,188 @@
+{
+  "y9-u1-l1": {
+    "outcomes": ["9.4c", "9.4a", "9.3a", "9.1a", "9.1b"],
+    "check": [
+      { "q": "When does the night market begin?", "options": ["At dusk", "At midnight", "At one o'clock"] },
+      { "q": "For how long has Mrs Tan sold grilled corn?", "options": ["Thirty-one years", "Twelve years", "Two hundred years"] },
+      { "q": "Explicit information is…", "options": ["stated directly in the text", "suggested but not stated", "the reader's own opinion"] },
+      { "q": "Tourists usually buy the boy's lanterns.", "tf": false, "why": "They 'photographed the lanterns but rarely bought one'." }
+    ],
+    "listening": {
+      "title": "Information line: the City Aquarium",
+      "text": "Thank you for calling the City Aquarium. We are open every day except Monday, from nine in the morning until five in the afternoon. Tickets cost eight pounds for adults and four pounds for children under sixteen. Children under five enter free. The shark feeding takes place at eleven o'clock and again at three. The cafe is closed this week for repairs, so please bring your own lunch. To book a school visit, press two.",
+      "questions": [
+        { "q": "On which day is the aquarium closed?", "options": ["Monday", "Sunday", "Friday"] },
+        { "q": "How much is a ticket for a child of ten?", "options": ["Four pounds", "Eight pounds", "Nothing"] },
+        { "q": "When is the shark feeding?", "options": ["At eleven and at three", "At nine and at five", "At two only"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a market, shop or street you know well, giving precise facts.",
+      "points": ["Where it is and when it is busy", "Two exact details: numbers, names or times", "One person who works there"],
+      "starters": ["The market opens at…", "There are about…", "One stallholder, …, has worked there for…"]
+    }
+  },
+  "y9-u1-l2": {
+    "outcomes": ["9.4a", "9.4h", "9.4g", "9.1a", "9.1d"],
+    "check": [
+      { "q": "How many times had Karim walked past the envelope?", "options": ["Eleven", "Eight", "Three"] },
+      { "q": "Why does Karim fill the kettle?", "options": ["He is putting off opening the envelope", "He is thirsty", "His sister asks for tea"], "why": "He fills it 'although he did not want tea'." },
+      { "q": "'His hands were not quite steady.' What does this imply?", "options": ["He is nervous", "He is cold", "He is tired", "He is angry"] },
+      { "q": "Implicit meaning is…", "options": ["suggested, not stated directly", "written in the first sentence", "always a fact"] }
+    ],
+    "listening": {
+      "title": "At the bus stop",
+      "text": "Mother: You have your bag?\nSon: Yes.\nMother: And your lunch? And your water?\nSon: Mum, you have asked me three times.\nMother: I know. Is that the bus? No. It is only a lorry.\nSon: You do not have to wait with me.\nMother: I am not waiting. I am just standing here.\nSon: I will be fine. It is only a school trip.\nMother: Of course you will. Two nights is nothing. Here is the bus. Go on, then. Do not look back, or I will wave, and you will be embarrassed.",
+      "questions": [
+        { "q": "How does the mother feel, although she never says so?", "options": ["Anxious about her son leaving", "Angry with her son", "Bored of waiting"], "why": "She asks the same questions three times and will not leave." },
+        { "q": "How long is the school trip?", "options": ["Two nights", "Three days", "One week"] },
+        { "q": "Why does she tell him not to look back?", "options": ["She will wave and embarrass him", "The bus will leave without him", "She does not want to see him"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe someone waiting for important news without naming their feeling. Then explain what a listener should infer.",
+      "points": ["Three small actions that show the feeling", "One thing the person says", "Finish: 'These details suggest that…'"],
+      "starters": ["She checked her phone for the…", "Without looking up, he said…", "These details suggest that…"]
+    }
+  },
+  "y9-u2-l1": {
+    "outcomes": ["9.4g", "9.4d", "9.1f", "9.6e", "9.1a"],
+    "check": [
+      { "q": "'It slipped between the houses like a thief' is…", "options": ["a simile", "a metaphor", "a fact"], "why": "It compares the wind to a thief using 'like'." },
+      { "q": "'The thunder growled' is an example of…", "options": ["personification", "simile", "repetition"], "why": "The thunder is given the action of a living creature." },
+      { "q": "How many boats have not returned?", "options": ["One", "Eight", "Nine"], "why": "Nine went out and eight are back." },
+      { "q": "What does 'the colour of an old bruise' suggest about the sky?", "options": ["It is dark and threatening", "It is bright and clear", "It is beautiful"] }
+    ],
+    "listening": {
+      "title": "Three pictures of the sea",
+      "text": "Close your eyes and listen. The morning sea is a sleeping cat. It breathes slowly against the sand and takes no notice of anyone. By noon it has woken up. The waves chase each other up the beach like children let out of school, and the wind throws handfuls of salt in your face. At night the sea changes again. It is a black door, closed and silent, and you cannot tell what is behind it. Same water. Three different animals.",
+      "questions": [
+        { "q": "What is the morning sea compared to?", "options": ["A sleeping cat", "A black door", "A child"] },
+        { "q": "'The waves chase each other… like children let out of school' is…", "options": ["a simile", "a metaphor", "a fact"] },
+        { "q": "How is the sea described at night?", "options": ["As a closed, silent black door", "As a roaring animal", "As a sleeping cat"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a storm aloud, using one simile, one metaphor and one example of personification.",
+      "points": ["A simile with 'like' or 'as'", "A metaphor", "The wind, sea or thunder doing something human"],
+      "starters": ["The sky was…", "The wind crept in like…", "The thunder…"]
+    }
+  },
+  "y9-u2-l2": {
+    "outcomes": ["9.4f", "9.4h", "9.1f", "9.6d", "9.1a"],
+    "check": [
+      { "q": "What does the story open with?", "options": ["Leila missing the last bus", "Her aunt's kitchen", "A pair of headlights"] },
+      { "q": "The paragraph beginning 'An hour earlier' is…", "options": ["a flashback", "a turning point", "the ending"] },
+      { "q": "How much battery does Leila's phone have?", "options": ["Four per cent", "Forty per cent", "None"] },
+      { "q": "Why does the writer end with the headlights coming towards her?", "options": ["To leave the reader in suspense", "To show that it is morning", "To explain how she got home"] }
+    ],
+    "listening": {
+      "title": "A story told backwards",
+      "text": "I am going to tell you how it ended, and then how it began. It ended with me standing on the roof of the school in my pyjamas, holding a cat. It began three hours earlier, when I heard a noise outside my bedroom window. I thought it was a burglar. It was not. It was Biscuit, the caretaker's cat, stuck on the gutter. Now, I am not brave. But the cat was crying, and the ladder was right there. What I did not know was that the ladder belonged to the burglar.",
+      "questions": [
+        { "q": "Where does the speaker end up?", "options": ["On the school roof in pyjamas", "In the caretaker's house", "At the police station"] },
+        { "q": "What made the noise outside the window?", "options": ["A cat", "A burglar", "The wind"] },
+        { "q": "Which piece of information is held back until the last sentence?", "options": ["The ladder belonged to a burglar", "The cat was called Biscuit", "The speaker is not brave"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell a short story that begins at the end, then goes back to explain how it happened.",
+      "points": ["Start with the final moment", "Go back with 'It began…' or 'An hour earlier…'", "Hold one surprise until the last sentence"],
+      "starters": ["It ended with…", "It began three hours earlier, when…", "What I did not know was…"]
+    }
+  },
+  "y9-u3-l1": {
+    "outcomes": ["9.6e", "9.6g", "9.6d", "9.6i", "9.1b"],
+    "check": [
+      { "q": "Which sentence shows rather than tells?", "options": ["Dust lies on every desk like grey snow.", "The room was old and messy.", "It was a sad place.", "The classroom was empty."] },
+      { "q": "'The air tastes of chalk and damp paper' uses which sense?", "options": ["Taste", "Sight", "Hearing", "Touch"] },
+      { "q": "What is written on the board?", "options": ["Tomorrow we will", "Welcome back", "The end"] },
+      { "q": "The description moves like a camera. What does it finish on?", "options": ["One small detail: a single swing", "A wide view of the whole school", "The teacher's desk"] }
+    ],
+    "listening": {
+      "title": "Guess the place",
+      "text": "Listen and decide where I am. The floor is cold under my feet and slightly wet. Every sound echoes: a shout, a whistle, the slap of something hitting water. The air is warm and smells sharply of chemicals. Somewhere to my left a machine hums, and a child is laughing and coughing at the same time. I can taste something bitter on my lips. Blue light moves across the ceiling in slow, shaking lines. I take a breath, bend my knees, and jump.",
+      "questions": [
+        { "q": "Where is the speaker?", "options": ["At a swimming pool", "At the beach", "In a kitchen"] },
+        { "q": "Which sense does the description begin with?", "options": ["Touch", "Sight", "Taste"], "why": "It starts with the cold, wet floor under the speaker's feet." },
+        { "q": "What does the speaker do at the end?", "options": ["Jumps in", "Walks out", "Sits down"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a room you know well so that a listener can picture it. Do not name the room.",
+      "points": ["Start wide, then move closer", "Use three different senses", "End on one small detail"],
+      "starters": ["From the doorway you can see…", "The air smells of…", "On the table there is a single…"]
+    }
+  },
+  "y9-u3-l2": {
+    "outcomes": ["9.6b", "9.6d", "9.6e", "9.4f", "9.1d"],
+    "check": [
+      { "q": "How does the opening hook the reader?", "options": ["It starts with a shocking action", "It describes the weather", "It introduces five characters"], "why": "The grandfather throws the narrator off the end of the pier in the first sentence." },
+      { "q": "The ending returns to the pier from the opening. This is called…", "options": ["a circular ending", "a flashback", "a cliffhanger"] },
+      { "q": "What is most probably in the 'small wooden box'?", "options": ["The grandfather's ashes", "A fishing line", "A photograph"], "why": "The narrator waits for the wind to drop, and says 'When it is done'." },
+      { "q": "A good short story needs many characters and places.", "tf": false, "why": "Keep it small: one or two characters, one place, one event." }
+    ],
+    "listening": {
+      "title": "Three story openings",
+      "text": "Here are three openings. Decide which is best. Opening one: My alarm rang at seven. I got up, brushed my teeth and ate my breakfast. Opening two: It was a normal day, and I had no idea that something amazing was going to happen. Opening three: The letter was addressed to my grandmother, who had been dead for nine years. The first opening starts too early. The second tells us to be excited but gives us nothing. The third starts late, with one strange fact, and makes us ask a question.",
+      "questions": [
+        { "q": "Which opening is the best?", "options": ["Opening three", "Opening one", "Opening two"] },
+        { "q": "What is wrong with opening one?", "options": ["It starts too early", "It is too strange", "It is too short"] },
+        { "q": "For how long had the grandmother been dead?", "options": ["Nine years", "Seven years", "Three years"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell the opening of a story in 45 seconds. Start as late as you can.",
+      "points": ["Open with an action or one strange fact", "One or two characters only", "Stop at a moment that makes the listener want more"],
+      "starters": ["The door was already open when…", "Nobody had told me that…", "That was when I saw…"],
+      "seconds": 45
+    }
+  },
+  "y9-u4-l1": {
+    "outcomes": ["9.6d", "9.6e", "9.6c", "9.1c", "9.1e"],
+    "check": [
+      { "q": "What is the writer's view?", "options": ["Homework for its own sake should be banned", "Students should do nothing at home", "Homework should be doubled"] },
+      { "q": "Which sentence introduces the counter-argument?", "options": ["Some people argue that homework teaches discipline.", "Then there is the question of time.", "A tired child sits in front of a worksheet."] },
+      { "q": "'Is it any surprise that they are exhausted?' is…", "options": ["a rhetorical question", "a topic sentence", "a fact"] },
+      { "q": "What does a topic sentence do?", "options": ["States the main point of the paragraph", "Gives an example", "Ends the essay"] }
+    ],
+    "listening": {
+      "title": "Student council speech",
+      "text": "Fellow students, I am asking for one thing: a later start to the school day. Scientists have shown that teenagers' brains wake up later than adults' brains. One school moved its start from half past eight to ten o'clock, and its exam results improved. Some teachers argue that we would simply go to bed later. Perhaps a few of us would. However, most of us would finally get the nine hours of sleep we need. Are tired students good students? You know the answer. Vote for a ten o'clock start.",
+      "questions": [
+        { "q": "What is the speaker asking for?", "options": ["A later start to the school day", "A shorter lunch break", "Less homework"] },
+        { "q": "What happened at the school that changed its start time?", "options": ["Exam results improved", "Students went to bed later", "Teachers complained"] },
+        { "q": "Which counter-argument does the speaker mention?", "options": ["Students would simply go to bed later", "Buses would be too crowded", "Parents would be late for work"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Argue for or against this statement: 'Homework should be banned.'",
+      "points": ["One point per section, each with a reason", "A rhetorical question", "The other side, answered with 'However'"],
+      "starters": ["Every evening, …", "Some people argue that…", "However, …"]
+    }
+  },
+  "y9-u4-l2": {
+    "outcomes": ["9.5d", "9.5e", "9.5b", "9.6i", "9.1d"],
+    "check": [
+      { "q": "Which of these is a comma splice?", "options": ["I was late, the bus had gone.", "I was late because the bus had gone.", "I was late; the bus had gone.", "I was late. The bus had gone."], "why": "Two complete sentences cannot be joined by a comma alone." },
+      { "q": "What does a colon do?", "options": ["Introduces an explanation or a list", "Joins two words into one", "Shows that a letter is missing"] },
+      { "q": "'Although films can tell wonderful stories, they do the imagining for you.' This is…", "options": ["a complex sentence", "a simple sentence", "a compound sentence"] },
+      { "q": "What is the speaker's challenge to the audience?", "options": ["Read one page tonight", "Finish a novel this week", "Give up their phones"] }
+    ],
+    "listening": {
+      "title": "Punctuation you can hear",
+      "text": "Listen for the pauses. Sentence one: I opened the door. Nobody was there. Sentence two: I opened the door, although nobody had knocked. Sentence three: I opened the door; the corridor was empty. Sentence four: I opened the door and saw one thing only: a single red shoe. A full stop is the longest pause. A semicolon is shorter, and links two related ideas. A comma is shorter still. A colon makes you wait for what comes next. Good writers choose the pause they want you to hear.",
+      "questions": [
+        { "q": "Which punctuation mark is the longest pause?", "options": ["A full stop", "A comma", "A semicolon"] },
+        { "q": "What does a semicolon do?", "options": ["Links two related ideas", "Ends a paragraph", "Introduces a list"] },
+        { "q": "What was behind the door in sentence four?", "options": ["A single red shoe", "An empty corridor", "Nobody"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a 45-second talk persuading your class to read more, or to read less. Use one very short sentence for effect.",
+      "points": ["A surprising first sentence", "One long sentence that builds, then one very short one", "A challenge to the audience at the end"],
+      "starters": ["I want to talk to you about…", "It needs no… It needs no…", "So here is my challenge: …"],
+      "seconds": 45
+    }
+  }
+}

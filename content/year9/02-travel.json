@@ -1,0 +1,310 @@
+{
+  "id": "y9-b2",
+  "title": "Student Book Unit 2: Travel",
+  "description": "What is it like to go on a journey? Unit 2 starts on page 22 of your Student Book with Around the World in Eighty Days.",
+  "lessons": [
+    {
+      "id": "y9-b2-a",
+      "title": "2A and 2B Fiction: A fictional journey",
+      "summary": "Read the start of Phileas Fogg's journey and explore how dialogue reveals character in a nineteenth-century novel.",
+      "minutes": 50,
+      "book": {
+        "section": "2A Fiction Reading and 2B Fiction Comprehension",
+        "pages": "22-26",
+        "task": "Discuss the 'Talk about' questions on page 22, then read the extract from Around the World in Eighty Days on pages 23 to 25. Answer the Comprehension questions on page 26 in your notebook. The companion text below practises the same skills on a modern scene."
+      },
+      "objectives": [
+        "Explain how dialogue reveals character and the balance of power between two people",
+        "Recognise the features that place a text in its historical period",
+        "Investigate the origins of words",
+        "Use a semicolon to join two related clauses"
+      ],
+      "notes": [
+        {
+          "heading": "Character through dialogue",
+          "body": "Almost everything about a character can be shown through speech. In the extract, Mr Fogg speaks in short, calm statements and never explains himself. Passepartout repeats, questions and exclaims. The person who gives brief orders and stays calm holds the power; the person who reacts does not."
+        },
+        {
+          "heading": "A text of its time",
+          "body": "The novel was published in 1872, and the details show it: a master and a servant, a carpet-bag, a mackintosh and travelling-cloak, gas lighting, and a printed guide to railways and steamboats. The style is formal too, with word orders such as 'said he'. Ask what each detail tells you about class and travel at the time."
+        },
+        {
+          "heading": "Word origins",
+          "body": "'Journey' comes from the French 'journée', a day's work or the distance covered in a day. 'Journal' and 'journalist' share the same root. The servant's name is a clue as well: 'passe' (pass) and 'partout' (everywhere) make a man who goes everywhere."
+        },
+        {
+          "heading": "The semicolon",
+          "body": "A semicolon joins two complete clauses that are closely related: 'I know it; I don't blame you.' Test it by replacing the semicolon with a full stop. If both halves still make sense alone, it is correct. Semicolons can also separate long items in a list."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "caricature",
+          "meaning": "an exaggerated picture or description of a person"
+        },
+        {
+          "term": "carpet-bag",
+          "meaning": "a travelling bag made from carpet fabric"
+        },
+        {
+          "term": "astonishment",
+          "meaning": "very great surprise"
+        },
+        {
+          "term": "etymology",
+          "meaning": "the origin and history of a word"
+        }
+      ],
+      "source": {
+        "title": "Ten Minutes",
+        "type": "Fiction: companion scene",
+        "attribution": "Original companion text written for this course. It mirrors the situation in the book extract; it does not reproduce it.",
+        "text": "Aunt Samira came home at four o'clock, which was wrong. On Thursdays she came home at six.\n\n'Bilal,' she said, without taking off her coat.\n\nBilal, who was seventeen and had been her lodger for exactly one day, appeared in the kitchen doorway holding a spoon.\n\n'You are early,' he said.\n\n'I am. Pack a bag; we leave for the airport in ten minutes.'\n\nHe laughed. She did not. He stopped laughing.\n\n'The airport? But where are we going?'\n\n'Everywhere. I have made a bet with my book club that I can visit six continents before the end of term.'\n\n'But I have a chemistry test on Monday!'\n\n'Then bring the textbook. One rucksack, two shirts, no questions.' She was already checking a timetable on her phone; her thumb did not hesitate once.\n\nBilal sat down on the nearest chair, missed it slightly, and held on to the table.\n\n'I only came here,' he said to the spoon, 'because Mum said it would be quiet.'\n\nNine minutes later he was standing by the front door with a rucksack. In the taxi he suddenly groaned.\n\n'The soup. I left the soup on the cooker.'\n\n'Then it will boil dry,' said Aunt Samira calmly, 'and you will buy me a new pan.'"
+      },
+      "questions": [
+        {
+          "q": "Re-read the first page of the book extract (page 23). How does the writer use dialogue to show the difference between Mr Fogg and Passepartout?",
+          "marks": 8,
+          "guidance": [
+            "Fogg speaks in short, calm statements: 'We are going round the world.'",
+            "He repeats the servant's name 'without raising his voice': complete control",
+            "He gives no reasons; he simply states what will happen",
+            "Passepartout questions and echoes: 'Round the world!'",
+            "His body shows his shock: wide eyes, raised eyebrows, hands held up",
+            "'Monsieur' against plain 'Passepartout' shows who has the higher status",
+            "Quotation and explanation of effect for each point"
+          ]
+        },
+        {
+          "q": "Which details in the book extract show that it was written in the nineteenth century? Explain what two of them tell us about life at the time.",
+          "marks": 6,
+          "guidance": [
+            "Master and live-in servant: a society divided by class",
+            "Carpet-bag, mackintosh and travelling-cloak: the luggage and clothing of the period",
+            "A printed guide to railways and steamboats: travel by train and ship, planned on paper",
+            "Gas burning in the servant's room: lighting before electricity",
+            "A roll of banknotes carried in the bag: no cards or bank transfers",
+            "Formal style and word order such as 'said he'"
+          ]
+        },
+        {
+          "q": "Compare how Aunt Samira in 'Ten Minutes' and Mr Fogg in the book extract are presented. Use at least one semicolon in your answer.",
+          "marks": 6,
+          "guidance": [
+            "Both are calm and decisive, and give orders without explaining",
+            "Both travel light: 'two shirts' in each text",
+            "Both answer the forgotten task coolly and make the other person pay",
+            "Difference: Bilal argues openly with his aunt; Passepartout, as a servant, cannot",
+            "Difference of period: airport and phone against railway and printed guide",
+            "A semicolon used correctly between two related clauses"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Join each pair with a semicolon, or explain why you cannot: (a) The train left at nine. We were on it. (b) Because it was raining. We took a taxi.",
+          "marks": 3,
+          "model": "(a) The train left at nine; we were on it. (b) A semicolon cannot be used, because 'Because it was raining' is not a complete clause. Use a comma: Because it was raining, we took a taxi."
+        },
+        {
+          "q": "The name 'Passepartout' means 'goes everywhere'. Explain why it suits the character, and give two English words related to 'journey'.",
+          "marks": 3,
+          "model": "It suits him because he is about to travel round the whole world with his master, although all he wanted was a quiet life, which makes the name gently comic. Related words: journal and journalist, from the French 'jour', meaning day."
+        }
+      ]
+    },
+    {
+      "id": "y9-b2-r",
+      "title": "Reading a journey",
+      "summary": "Follow the order of a journey and work out how the traveller feels.",
+      "minutes": 45,
+      "book": {
+        "section": "Unit 2: Travel",
+        "pages": "22",
+        "task": "Unit 2 starts on page 22. Read the journey texts your teacher sets from this unit, then practise the same reading skills on the companion text below."
+      },
+      "objectives": [
+        "Follow the sequence of events in a journey",
+        "Analyse how a writer describes an unfamiliar place",
+        "Infer a traveller's feelings and punctuate dialogue correctly"
+      ],
+      "notes": [
+        {
+          "heading": "Sequence",
+          "body": "Travel writing usually follows the order of the journey. Time markers show you where you are: 'at midnight', 'an hour later', 'by dawn'. List them to build a timeline before you answer questions."
+        },
+        {
+          "heading": "Describing the unfamiliar",
+          "body": "Writers make a strange place real by comparing it with something familiar and by using the senses. Ask which details show that the traveller is somewhere new."
+        },
+        {
+          "heading": "Punctuating dialogue",
+          "body": "Put the spoken words inside speech marks. Punctuation at the end of the speech goes inside the marks. Start a new paragraph for each new speaker: 'Is this seat free?' she asked."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "compartment",
+          "meaning": "a separate section of a train carriage"
+        },
+        {
+          "term": "itinerary",
+          "meaning": "a plan of the places on a journey"
+        },
+        {
+          "term": "unfamiliar",
+          "meaning": "not known or seen before"
+        }
+      ],
+      "source": {
+        "title": "The Night Train South",
+        "type": "Non-fiction: travel account",
+        "attribution": "Original companion text written for this course",
+        "text": "The train left at midnight, two hours late, with a groan that seemed to come from the ground itself. I found my compartment at the far end of the carriage. Three strangers were already inside, and all three looked up as if I had walked into their sitting room.\n\n'Is this bunk taken?' I asked.\n\n'It is now,' said an old man, and moved his basket of oranges to make room.\n\nFor the first hour I lay awake, holding my bag against my chest. Every station was a blur of yellow lamps and voices calling in a language I could not follow. The names on the signs meant nothing to me.\n\nSome time after three, the old man tapped my shoulder and pointed at the window. The moon had risen over a desert so flat and white that it looked like a frozen sea. Nobody spoke. He handed me an orange.\n\nBy dawn the bag was on the floor and I was asleep. When I woke, the strangers were sharing bread, and somebody had saved me a piece."
+      },
+      "questions": [
+        {
+          "q": "Put these events in the correct order and give the time marker for each: the writer falls asleep; the train leaves; the old man shows the writer the desert; the writer lies awake.",
+          "marks": 4,
+          "guidance": [
+            "The train leaves: 'at midnight'",
+            "The writer lies awake: 'For the first hour'",
+            "The old man shows the desert: 'Some time after three'",
+            "The writer falls asleep: 'By dawn'"
+          ]
+        },
+        {
+          "q": "How do the writer's feelings change during the journey? Support your answer with evidence.",
+          "marks": 6,
+          "guidance": [
+            "At first uncomfortable and unwelcome: 'as if I had walked into their sitting room'",
+            "Anxious and distrustful: 'holding my bag against my chest'",
+            "Lost: station names 'meant nothing to me'",
+            "The shared view and the orange are the turning point",
+            "Finally relaxed and trusting: 'the bag was on the floor'",
+            "Feels accepted: 'somebody had saved me a piece'"
+          ]
+        },
+        {
+          "q": "How does the writer describe the desert, and what effect does the description have?",
+          "marks": 4,
+          "guidance": [
+            "Simile 'like a frozen sea' compares it with something familiar",
+            "'so flat and white' stresses emptiness and stillness",
+            "'Nobody spoke' shows the view fills everyone with wonder",
+            "It is the moment the strangers share something"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Punctuate this dialogue correctly: where are you travelling to asked the woman as far as the coast I replied",
+          "marks": 3,
+          "model": "'Where are you travelling to?' asked the woman.\n\n'As far as the coast,' I replied."
+        },
+        {
+          "q": "What does the bag show about the writer at the start and at the end?",
+          "marks": 3,
+          "model": "At the start the writer holds the bag tightly, which shows fear of the strangers. By dawn it is 'on the floor', which shows the writer now trusts them and feels safe."
+        }
+      ]
+    },
+    {
+      "id": "y9-b2-w",
+      "title": "Travel adverts and formal enquiry letters",
+      "summary": "Analyse how an advert persuades, then write a formal letter asking for information.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 2: Travel",
+        "pages": "22",
+        "task": "Use this lesson with the writing tasks in Unit 2 (from page 22), such as advertisements, postcards, directions and formal letters."
+      },
+      "objectives": [
+        "Explain how travel adverts combine language and layout to persuade",
+        "Use superlatives accurately",
+        "Write a formal enquiry letter"
+      ],
+      "notes": [
+        {
+          "heading": "How adverts persuade",
+          "body": "Adverts use a short headline, direct address ('you'), commands ('Discover', 'Book now'), positive adjectives and groups of three. Layout matters too: bold headings, prices that stand out and a clear way to respond."
+        },
+        {
+          "heading": "Superlatives",
+          "body": "Superlatives compare one thing with all others. Short adjectives add -est (the quietest beach). Longer adjectives use 'most' (the most beautiful bay). Some are irregular: good, best; bad, worst; far, furthest. Always use 'the'."
+        },
+        {
+          "heading": "A formal enquiry letter",
+          "body": "Paragraph 1: say why you are writing. Paragraph 2: give the details of what you need. Paragraph 3: ask your questions clearly. End by thanking the reader. Use 'Dear Sir or Madam' with 'Yours faithfully'. No contractions or slang."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "enquiry",
+          "meaning": "a request for information"
+        },
+        {
+          "term": "superlative",
+          "meaning": "the form of an adjective that means 'the most'"
+        },
+        {
+          "term": "accommodation",
+          "meaning": "a place to stay"
+        }
+      ],
+      "source": {
+        "title": "Advert and model letter: Blue Bay Island",
+        "type": "Non-fiction: advertisement and formal letter",
+        "attribution": "Original companion text written for this course",
+        "text": "THE ADVERT\n\nBLUE BAY ISLAND: THE QUIETEST PLACE YOU WILL EVER LOVE\n\nTired of crowds? Leave them behind. On Blue Bay Island you will find the clearest water, the friendliest welcome and the best grilled fish on the coast. Swim, sail or simply do nothing at all.\n\nFamily rooms from 40 pounds a night. Ferries leave daily. Book before 1 June and children stay free. Write to Blue Bay Holidays today.\n\nTHE LETTER\n\nDear Sir or Madam,\n\nI am writing to enquire about a family holiday on Blue Bay Island, which I saw advertised in this month's Travel Monthly.\n\nWe are a family of five and would like to stay for one week in August. My grandmother, who will be travelling with us, uses a wheelchair.\n\nI would be grateful if you could answer the following questions. First, are the family rooms and the ferry accessible for wheelchair users? Secondly, does the price of 40 pounds include breakfast? Finally, could you tell me how long the ferry crossing takes?\n\nThank you for your help. I look forward to hearing from you.\n\nYours faithfully,\n\nSamir Haddad"
+      },
+      "questions": [
+        {
+          "q": "How does the advert use language to persuade readers to visit Blue Bay Island?",
+          "marks": 6,
+          "guidance": [
+            "Rhetorical question 'Tired of crowds?' names the reader's problem",
+            "Commands: 'Leave them behind', 'Book', 'Write'",
+            "Three superlatives: 'clearest', 'friendliest', 'best'",
+            "Direct address 'you' makes it personal",
+            "The offer 'children stay free' with a deadline creates urgency",
+            "Explain the effect of each feature, not just name it"
+          ]
+        },
+        {
+          "q": "Find three features that make Samir's letter formal.",
+          "marks": 3,
+          "guidance": [
+            "'Dear Sir or Madam' with 'Yours faithfully'",
+            "Polite phrases: 'I would be grateful if you could'",
+            "No contractions or slang; full sentences",
+            "Ordered questions: 'First', 'Secondly', 'Finally'"
+          ]
+        },
+        {
+          "q": "You have seen an advert for a week-long activity camp in the mountains. Write a formal letter to the organisers asking for more information. Include at least three questions.",
+          "marks": 15,
+          "guidance": [
+            "Correct greeting and matching sign-off",
+            "Opening states the reason for writing and where you saw the advert",
+            "Relevant details about who is travelling and when",
+            "At least three clear, polite questions",
+            "Formal register throughout, accurate spelling and punctuation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write the superlative of each adjective in a phrase: high, comfortable, good, busy.",
+          "marks": 4,
+          "model": "the highest mountain; the most comfortable hotel; the best view; the busiest market"
+        },
+        {
+          "q": "Write a three-sentence advert for your own town, using a question, a command and a superlative.",
+          "marks": 5,
+          "model": "Looking for somewhere different this weekend? Come to Marsa and walk the oldest harbour on the coast. You will not want to leave."
+        }
+      ]
+    }
+  ]
+}

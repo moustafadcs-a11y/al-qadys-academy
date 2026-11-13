@@ -1,0 +1,976 @@
+{
+  "id": "y10-9270-c",
+  "title": "Student Book Section C: Journalism",
+  "description": "Ten pieces of journalism, pages 124 to 189 of your Student Book: news reports, features, columns, argument and review.",
+  "lessons": [
+    {
+      "id": "y10-9270-c1",
+      "title": "C1 Man steps on to the moon: news reports and summary",
+      "summary": "Learn how a front-page report is built, summarise it and write a report of your own.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 1: 3.56am: man steps on to the moon by Anthony Tucker",
+        "pages": "124-130",
+        "task": "Read the text on pages 124 to 130 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify the presentational and structural features of a news report",
+        "Summarise the main points of a text",
+        "Write a news report in the past tense and third person"
+      ],
+      "notes": [
+        {
+          "heading": "How a report is built",
+          "body": "A news report has a headline, often a subheading, a first paragraph that answers who, what, where and when, then detail and quotations in order of importance."
+        },
+        {
+          "heading": "Summarising",
+          "body": "A summary gives only the main points, in your own words and in a sensible order. Leave out examples, repetition and quotation. Aim for about a third of the original length."
+        },
+        {
+          "heading": "The reporter's voice",
+          "body": "Reports concern what has happened to other people, so they use the past tense and the third person. The reporter does not appear in the story."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "headline",
+          "meaning": "the title of a news report"
+        },
+        {
+          "term": "to summarise",
+          "meaning": "to give the main points briefly"
+        },
+        {
+          "term": "correspondent",
+          "meaning": "a journalist who reports on a particular subject or place"
+        }
+      ],
+      "source": {
+        "title": "School robot wins national final",
+        "type": "Journalism: news report",
+        "attribution": "Original companion text written for this course",
+        "text": "SCHOOL ROBOT WINS NATIONAL FINAL\n\nSix Year 10 students beat forty teams with a machine built from a shopping trolley\n\nA team from Northgate School won the National Schools Robotics Final in Birmingham on Saturday, defeating forty other schools with a robot built largely from recycled parts.\n\nThe robot, named Trolley, completed an obstacle course in 58 seconds, four seconds faster than its nearest rival. It was assembled over five months in a store cupboard, using the frame of an abandoned supermarket trolley and motors from two broken wheelchairs.\n\n'We had no budget, so we had to have ideas,' said team captain Amira Soliman, 15.\n\nThe judges praised the team's 'ingenuity under pressure' after a wheel came loose minutes before the final run and was reattached with a hair band.\n\nThe school receives 5,000 pounds for science equipment. Head teacher David Okafor said the students would decide how it was spent."
+      },
+      "questions": [
+        {
+          "q": "Who, what, where and when? Answer each from the first paragraph.",
+          "marks": 4,
+          "guidance": [
+            "Who: a team from Northgate School",
+            "What: won the National Schools Robotics Final",
+            "Where: Birmingham",
+            "When: Saturday"
+          ]
+        },
+        {
+          "q": "Summarise the report in no more than 50 words.",
+          "marks": 6,
+          "guidance": [
+            "Northgate School's team won the national robotics final",
+            "Their robot was made from recycled parts",
+            "It was the fastest by four seconds",
+            "A last-minute repair was needed",
+            "The school wins 5,000 pounds",
+            "Own words; no quotation; within the limit"
+          ]
+        },
+        {
+          "q": "Write a news report about a recent event at your school or in your local area.",
+          "marks": 16,
+          "guidance": [
+            "Headline and subheading",
+            "First paragraph answers who, what, where, when",
+            "Past tense and third person throughout",
+            "At least one quotation; details in order of importance"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write a headline of no more than six words for a report about a school closing for a day because of snow.",
+          "marks": 2,
+          "model": "Snow shuts Northgate for a day"
+        },
+        {
+          "q": "Rewrite in the third person and past tense: 'We are so proud of what we have built.'",
+          "marks": 2,
+          "model": "The team said that they were very proud of what they had built."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c2",
+      "title": "C2 Building collapse report: objective writing",
+      "summary": "Study how an international news report stays factual, and how photographs shape a reader's response.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 2: Children among 47 dead as building collapses by Robin Pagnamenta",
+        "pages": "131-135",
+        "task": "Read the text on pages 131 to 135 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Distinguish objective from subjective writing",
+        "Comment on how a photograph supports a report",
+        "Write objectively about an event"
+      ],
+      "notes": [
+        {
+          "heading": "Objective writing",
+          "body": "Objective writing is based on facts that can be checked: numbers, times, places, what named people said. It is not shaped by the writer's feelings, so readers form their own view."
+        },
+        {
+          "heading": "Subjective writing",
+          "body": "Subjective writing includes the writer's opinions and emotions. Words such as 'shocking', 'disgraceful' or 'heroic' are judgements, not facts."
+        },
+        {
+          "heading": "Photographs",
+          "body": "A photograph is chosen for relevance and impact. Ask what it shows, what it leaves out, and how it makes you feel before you have read a word."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "objective",
+          "meaning": "based on facts, not feelings"
+        },
+        {
+          "term": "subjective",
+          "meaning": "influenced by personal opinion"
+        },
+        {
+          "term": "casualty",
+          "meaning": "a person hurt or killed in an accident"
+        }
+      ],
+      "source": {
+        "title": "Footbridge closed after flood damage",
+        "type": "Journalism: news report",
+        "attribution": "Original companion text written for this course",
+        "text": "FOOTBRIDGE CLOSED AFTER FLOOD DAMAGE\n\nThe Mill Lane footbridge in Harford was closed on Tuesday after engineers found cracks in one of its two supporting piers.\n\nThe damage was discovered at 7.30am during a routine inspection that followed three days of heavy rain. The River Har had risen 1.8 metres above its normal level over the weekend.\n\nAround 900 people use the bridge each day, including pupils of Harford Primary School, which stands 200 metres from the east bank. Pupils are now being taken to school by a shuttle bus, which adds about fifteen minutes to the journey.\n\nA council spokesperson said that repairs were expected to take six weeks and would cost an estimated 140,000 pounds. The bridge was last repaired in 2009.\n\nNo one was injured. The council has asked residents not to move the safety barriers."
+      },
+      "questions": [
+        {
+          "q": "Give four facts from the report.",
+          "marks": 4,
+          "guidance": [
+            "The bridge closed on Tuesday",
+            "Cracks were found in a supporting pier",
+            "About 900 people use it each day",
+            "Repairs will take six weeks and cost about 140,000 pounds"
+          ]
+        },
+        {
+          "q": "How does the writer keep this report objective?",
+          "marks": 8,
+          "guidance": [
+            "Exact figures: 1.8 metres, 900 people, 200 metres",
+            "Times and dates: 7.30am, Tuesday, 2009",
+            "Information attributed to a council spokesperson",
+            "No emotive adjectives or opinions",
+            "Third person, past tense",
+            "The reader is left to judge how serious it is"
+          ]
+        },
+        {
+          "q": "Rewrite the report as a subjective comment piece by a parent whose child uses the bridge. Then explain two changes you made.",
+          "marks": 16,
+          "guidance": [
+            "First person and a clear opinion",
+            "Emotive vocabulary and rhetorical questions",
+            "Facts selected to support the view",
+            "A short explanation of the changes"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Objective or subjective? (a) The river rose 1.8 metres. (b) The council's response has been disgracefully slow.",
+          "marks": 2,
+          "model": "(a) Objective: it can be measured. (b) Subjective: 'disgracefully' is a judgement."
+        },
+        {
+          "q": "Suggest a photograph for this report and explain your choice.",
+          "marks": 3,
+          "model": "The closed bridge with safety barriers and the high brown river beneath it. It shows the cause and the result in one image without needing people in distress."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c3",
+      "title": "C3 Rebecca Coriam: lost at sea: the journalist in the story",
+      "summary": "Explore tone in first-person journalism and practise direct and indirect speech.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 3: Rebecca Coriam: lost at sea by Jon Ronson",
+        "pages": "136-141",
+        "task": "Read the text on pages 136 to 141 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify tone and how a writer creates it",
+        "Explain the impression a text gives of an organisation",
+        "Change direct speech into indirect speech and punctuate a quotation inside speech"
+      ],
+      "notes": [
+        {
+          "heading": "Tone",
+          "body": "Tone is the writer's attitude: serious, wry, angry, upbeat. It is created by word choice, by what is left unsaid, and by the contrast between cheerful surfaces and uncomfortable facts."
+        },
+        {
+          "heading": "First-person journalism",
+          "body": "When the journalist becomes part of the story, the writing is more personal and subjective. We follow what he sees, whom he asks and how he is answered."
+        },
+        {
+          "heading": "Speech within speech",
+          "body": "If the main speaker's words are in double inverted commas, a quotation inside them takes single ones, and the other way round. In indirect speech, tenses move back and no inverted commas are used."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "tone",
+          "meaning": "the attitude of a writer shown through language"
+        },
+        {
+          "term": "wry",
+          "meaning": "drily humorous"
+        },
+        {
+          "term": "spokesperson",
+          "meaning": "someone who speaks officially for an organisation"
+        }
+      ],
+      "source": {
+        "title": "The 08.14 that never was",
+        "type": "Journalism: first-person feature",
+        "attribution": "Original companion text written for this course",
+        "text": "I am standing at the Customer Happiness Desk of Brightline Trains, and nobody behind it looks happy.\n\nThree weeks ago, the 08.14 to Leeds was cancelled with eleven minutes' notice. Four hundred people missed work, two missed job interviews and one, I later learned, missed her own graduation. Brightline's website that morning showed a smiling cartoon train and the words 'Enjoy your journey!'\n\nI have come to ask a simple question: why?\n\n'I am not able to comment on individual services,' says the man at the desk. His badge says 'Here to help'.\n\n'Who is able to comment?'\n\n'You would need to email the press office.'\n\nI have emailed the press office four times. Each time I received the same reply: 'Your feedback is important to us.'\n\nBehind me, the departures board flickers. The 10.14 to Leeds has just been cancelled. The cartoon train goes on smiling."
+      },
+      "questions": [
+        {
+          "q": "What happened three weeks ago, and what were the consequences? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "The 08.14 to Leeds was cancelled at eleven minutes' notice",
+            "Four hundred people missed work",
+            "Two missed job interviews",
+            "One missed her graduation"
+          ]
+        },
+        {
+          "q": "What impression does the writer give of Brightline Trains, and how does he create it?",
+          "marks": 8,
+          "guidance": [
+            "Contrast between cheerful branding and reality: 'Customer Happiness Desk'",
+            "The smiling cartoon train repeated at the end",
+            "Staff who cannot answer: 'not able to comment'",
+            "The badge 'Here to help' is ironic",
+            "The identical automatic email reply",
+            "Wry tone: he reports and lets the details condemn the company",
+            "Present tense puts the reader beside him"
+          ]
+        },
+        {
+          "q": "Write the opening of a first-person article in which you try to get an answer from an organisation.",
+          "marks": 16,
+          "guidance": [
+            "First person, present tense",
+            "A consistent tone",
+            "Direct speech correctly punctuated",
+            "Details chosen to give an impression without stating it"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Change to indirect speech: 'I am not able to comment,' said the man.",
+          "marks": 2,
+          "model": "The man said that he was not able to comment."
+        },
+        {
+          "q": "Punctuate: The reply said your feedback is important to us he told me.",
+          "marks": 3,
+          "model": "\"The reply said, 'Your feedback is important to us,'\" he told me."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c4",
+      "title": "C4 Japan earthquake and tsunami: one person's account",
+      "summary": "Use context, follow how a speaker's feelings change, and write a first-person news feature.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 4: Japan earthquake and tsunami by Henry Green",
+        "pages": "142-148",
+        "task": "Read the text on pages 142 to 148 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Use contextual information to understand a text",
+        "Collate details from across a text to trace changing feelings",
+        "Write a first-person account for a newspaper"
+      ],
+      "notes": [
+        {
+          "heading": "Context",
+          "body": "Context is the background against which a text is written: geography, history, social circumstances. A short introductory paragraph often supplies it before the interview begins."
+        },
+        {
+          "heading": "Collating",
+          "body": "Some questions need details from several parts of a text. Note each stage in order, then write it up as a sequence: at first, then, later, finally."
+        },
+        {
+          "heading": "Feel-good journalism",
+          "body": "Newspapers also print good news in the first person: an award, a rescue, a reunion. The writer sets the scene, tells the event in order and ends on what it meant."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to collate",
+          "meaning": "to gather information from different places"
+        },
+        {
+          "term": "aftershock",
+          "meaning": "a smaller earthquake following a large one"
+        },
+        {
+          "term": "to evacuate",
+          "meaning": "to move people from danger to safety"
+        }
+      ],
+      "source": {
+        "title": "'We thought it was only the wind'",
+        "type": "Journalism: interview feature",
+        "attribution": "Original companion text written for this course",
+        "text": "Storm Edda crossed the north coast on 9 January, with gusts of 150 kilometres an hour. Nadia Rahman, 16, was at home with her two younger brothers. She told us what happened.\n\n'At four o'clock it was almost funny. The bins were rolling down the road and we were filming them.\n\n'About five, the power went. I was not worried. I found candles and we played cards. I felt quite grown up, to be honest.\n\n'Then the roof of the garage next door lifted. It did not fly; it folded, like a lid. That was when I stopped feeling grown up. I put the boys under the stairs and told them it was a game.\n\n'The worst part was the noise. You could not tell which sounds mattered.\n\n'Mum got home at nine. She had walked four kilometres. I did not cry until I saw her, and then I could not stop. In the morning the street was unrecognisable, and every single neighbour was outside, helping.'"
+      },
+      "questions": [
+        {
+          "q": "What contextual information does the first paragraph give? List four details.",
+          "marks": 4,
+          "guidance": [
+            "The storm's name: Edda",
+            "The date: 9 January",
+            "Gusts of 150 kilometres an hour",
+            "Nadia is 16 and was at home with two younger brothers"
+          ]
+        },
+        {
+          "q": "How and why do Nadia's feelings change as the storm develops?",
+          "marks": 8,
+          "guidance": [
+            "At four: amused, filming the bins",
+            "At five: calm and proud, 'quite grown up'",
+            "The garage roof: fear; she hides her brothers",
+            "During the noise: confusion, unable to judge the danger",
+            "At nine: relief released as tears",
+            "Next morning: comforted by neighbours helping",
+            "Each stage linked to its cause"
+          ]
+        },
+        {
+          "q": "Write a first-person account for a local newspaper of something good that has happened to you.",
+          "marks": 16,
+          "guidance": [
+            "A short introduction giving the context",
+            "Events in a clear order",
+            "Thoughts and feelings at each stage",
+            "A closing comment on what it meant"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Why did Nadia tell her brothers it was a game?",
+          "marks": 2,
+          "model": "To keep them calm. It shows she took responsibility for them even though she was frightened herself."
+        },
+        {
+          "q": "Write a one-sentence introduction giving the context for an interview with a student who has won a national art prize.",
+          "marks": 2,
+          "model": "Seventeen-year-old Omar Aziz, from Harford, won the National Young Artist Award in London last week for a portrait of his grandfather."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c5",
+      "title": "C5 One perfect hour with mountain gorillas: 'you' and the present tense",
+      "summary": "See how a travel writer uses the present tense and 'you' to put the reader inside an experience.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 5: One perfect hour with Uganda's mountain gorillas by Mark Carwardine",
+        "pages": "149-154",
+        "task": "Read the text on pages 149 to 154 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain the effect of the present tense and the second person",
+        "Analyse how word choice influences a reader's response",
+        "Use these techniques in your own travel writing"
+      ],
+      "notes": [
+        {
+          "heading": "The present tense",
+          "body": "Writing in the present tense makes events feel as if they are happening now. The reader discovers each moment at the same time as the writer."
+        },
+        {
+          "heading": "The second person",
+          "body": "'You' places the reader in the scene: you are the one who is climbing, waiting and watching. It turns a report into an invitation."
+        },
+        {
+          "heading": "Words that work on the reader",
+          "body": "Travel writers choose verbs and adjectives to make us feel effort, then reward. Hard, physical words for the journey make the moment of arrival more powerful."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "second person",
+          "meaning": "writing that addresses the reader as 'you'"
+        },
+        {
+          "term": "conservationist",
+          "meaning": "someone who works to protect nature"
+        },
+        {
+          "term": "precipitous",
+          "meaning": "dangerously steep"
+        }
+      ],
+      "source": {
+        "title": "An hour with the turtles",
+        "type": "Journalism: travel feature",
+        "attribution": "Original companion text written for this course",
+        "text": "You leave the hut at midnight, without torches. The guide has explained why: light confuses them. So you walk the length of the beach by starlight, stumbling over driftwood, sand in your shoes, the surf breathing somewhere to your left.\n\nFor an hour nothing happens. Your feet ache. You begin, privately, to compose a complaint.\n\nThen the guide stops and lowers his hand, and you see that one of the rocks is moving.\n\nShe is enormous - the length of a kitchen table - and she is hauling herself up the beach one heave at a time, sighing like someone carrying shopping. You kneel in the sand, three metres away. You are not allowed closer, and you do not want to be. She digs. She lays. For forty minutes you hardly breathe.\n\nWhen she turns back to the sea, you find that your face is wet, and that you have entirely forgotten your feet."
+      },
+      "questions": [
+        {
+          "q": "What rules must visitors follow, and why? Give two rules and the reasons.",
+          "marks": 4,
+          "guidance": [
+            "No torches",
+            "Because light confuses the turtles",
+            "Stay three metres away",
+            "So as not to disturb her while she lays"
+          ]
+        },
+        {
+          "q": "How does the writer try to influence the reader's response to the experience?",
+          "marks": 8,
+          "guidance": [
+            "Second person: 'You leave the hut': the reader is there",
+            "Present tense: events unfold as we read",
+            "Physical discomfort first: 'stumbling', 'sand in your shoes', 'Your feet ache'",
+            "The turning point: 'one of the rocks is moving'",
+            "Homely comparisons: 'a kitchen table', 'carrying shopping'",
+            "Short sentences: 'She digs. She lays.'",
+            "Ending shows emotion without naming it: 'your face is wet'"
+          ]
+        },
+        {
+          "q": "Write a travel article about an experience you would recommend, using the present tense and 'you'.",
+          "marks": 16,
+          "guidance": [
+            "Present tense sustained",
+            "Second person used to involve the reader",
+            "Effort before reward",
+            "Precise verbs and sense details"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite in the past tense and first person: 'You kneel in the sand, three metres away.' What is lost?",
+          "marks": 3,
+          "model": "I knelt in the sand, three metres away. The moment becomes a finished memory belonging to the writer; the reader is no longer placed in it."
+        },
+        {
+          "q": "Explain the effect of 'sighing like someone carrying shopping'.",
+          "marks": 2,
+          "model": "It compares the huge wild animal to a tired person doing an everyday job, which makes her effort familiar and touching."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c6",
+      "title": "C6 Where the wild things are: detail and fragments",
+      "summary": "Analyse rich descriptive detail and deliberate sentence fragments, then check your own technical accuracy.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 6: Where the wild things are by Isabella Tree",
+        "pages": "155-161",
+        "task": "Read the text on pages 155 to 161 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain what descriptive details suggest",
+        "Comment on the effect of sentence fragments",
+        "Proofread for grammar, spelling and punctuation"
+      ],
+      "notes": [
+        {
+          "heading": "What details suggest",
+          "body": "Each detail in good description suggests more than it states. An empty road suggests isolation; a tree growing through a floor suggests time and nature's return."
+        },
+        {
+          "heading": "Fragments",
+          "body": "A fragment is a group of words punctuated as a sentence but lacking a main verb. Writers use a run of them to list impressions quickly, like a series of photographs."
+        },
+        {
+          "heading": "Technical accuracy",
+          "body": "Accuracy means control of grammar, spelling and punctuation. Proofread in three passes: once for sentences, once for spelling, once for punctuation."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "fragment",
+          "meaning": "an incomplete sentence used for effect"
+        },
+        {
+          "term": "to reclaim",
+          "meaning": "to take back"
+        },
+        {
+          "term": "haphazard",
+          "meaning": "without order or plan"
+        }
+      ],
+      "source": {
+        "title": "The Line to Nowhere",
+        "type": "Journalism: magazine feature",
+        "attribution": "Original companion text written for this course",
+        "text": "The last train left Coldbrook in 1965. Nobody told the trees.\n\nI walk the old line with Peter Hale, who has cut the grass here, unpaid, for thirty years. He points things out with a stick. A signal, arm still raised. A platform bench with a birch growing through the slats. The stationmaster's garden: roses gone wild, a row of gooseberries, a rhubarb patch nobody planted and nobody can kill.\n\nBetween the rails the sleepers have turned to something like chocolate cake, and foxgloves stand in them as if on parade. Where the ticket office was, a family of wrens has taken over the letterbox.\n\n'People say it is sad,' Peter says. 'I never think so. It is the busiest station in the county. You just have to be small to use it.'\n\nA blackbird lands on the signal. It does not wait for permission."
+      },
+      "questions": [
+        {
+          "q": "What evidence is there that nature has taken over the station? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "A birch grows through the bench",
+            "The garden roses have gone wild",
+            "Foxgloves grow between the rails",
+            "Wrens nest in the letterbox"
+          ]
+        },
+        {
+          "q": "How does the writer use descriptive detail and sentence structure to present the abandoned station?",
+          "marks": 8,
+          "guidance": [
+            "Opening pair of short sentences; humour of 'Nobody told the trees'",
+            "Fragments list what Peter points out: 'A signal, arm still raised.'",
+            "The colon introduces a list within the garden",
+            "Simile: sleepers 'like chocolate cake': soft, rotted",
+            "Foxgloves 'as if on parade': order within wildness",
+            "Peter's speech reverses 'sad' into 'busiest'",
+            "Final image of the blackbird: nature needs no permission"
+          ]
+        },
+        {
+          "q": "Describe a place that people have abandoned and nature has reclaimed. Then proofread your work carefully.",
+          "marks": 16,
+          "guidance": [
+            "Details that suggest more than they state",
+            "A deliberate run of fragments",
+            "A clear attitude to the place",
+            "Accurate grammar, spelling and punctuation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Correct the errors: 'their is a bench on the platform, its slats is broken and a tree grow threw it'",
+          "marks": 4,
+          "model": "There is a bench on the platform. Its slats are broken and a tree grows through it."
+        },
+        {
+          "q": "Why does the writer use fragments in the second paragraph?",
+          "marks": 2,
+          "model": "They imitate Peter pointing with his stick: each fragment is one thing noticed, so the reader sees them one after another."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c7",
+      "title": "C7 The Long-Winded Lady: the onlooker",
+      "summary": "Study how an observer captures a moment in a city, respond to a 'to what extent' question and revise conditionals.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 7: I look down from the windows of this old Broadway hotel by Maeve Brennan",
+        "pages": "162-167",
+        "task": "Read the text on pages 162 to 167 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Analyse how a writer packs detail into a sentence",
+        "Give a balanced personal response to a 'to what extent' question",
+        "Write conditional sentences with a range of conjunctions"
+      ],
+      "notes": [
+        {
+          "heading": "The onlooker",
+          "body": "Some columnists never take part in what they describe. They watch from a window or a table and record a single moment exactly, leaving the reader to feel its meaning."
+        },
+        {
+          "heading": "To what extent…?",
+          "body": "There is often no single correct answer to a reading question. State how far you agree, give evidence on both sides and reach a judgement. You are marked on your reading skills."
+        },
+        {
+          "heading": "Conditional sentences",
+          "body": "In a conditional sentence one thing depends on another. Conjunctions include if, unless, provided (that), providing and as long as: 'I shall stay as long as the light lasts.'"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "onlooker",
+          "meaning": "someone who watches without taking part"
+        },
+        {
+          "term": "columnist",
+          "meaning": "a journalist who writes a regular personal piece"
+        },
+        {
+          "term": "solitude",
+          "meaning": "the state of being alone"
+        }
+      ],
+      "source": {
+        "title": "Table by the Window",
+        "type": "Journalism: newspaper column",
+        "attribution": "Original companion text written for this course",
+        "text": "From the corner table of the Cafe Nour you can see the whole crossroads, and at four o'clock on a wet Thursday I had it to myself.\n\nA man in a good coat came out of the bank, opened a black umbrella, looked at the sky, closed the umbrella and went back inside. Two schoolgirls shared one hood, walking in step like a single four-legged animal. A delivery driver ate a sandwich in his cab with great concentration, as if it were the first quiet thing that had happened to him all day.\n\nAt the bus stop an old woman was talking. I thought at first that she was on the telephone. She was not. She was telling the timetable, firmly, what she thought of it.\n\nNobody in the street looked at anybody else. Everybody was, in their own way, keeping an appointment with themselves. I ordered more tea. If the rain had stopped, I would have had to go home, and I was glad that it did not."
+      },
+      "questions": [
+        {
+          "q": "List four people the writer observes and say what each is doing.",
+          "marks": 4,
+          "guidance": [
+            "A man from the bank opens and closes his umbrella",
+            "Two schoolgirls share one hood",
+            "A delivery driver eats a sandwich in his cab",
+            "An old woman talks to the timetable"
+          ]
+        },
+        {
+          "q": "To what extent does the writer present the people at the crossroads as lonely?",
+          "marks": 8,
+          "guidance": [
+            "Each person is alone or closed off: 'Nobody… looked at anybody else'",
+            "The old woman talks to a timetable: possibly lonely, also comic and spirited",
+            "The driver's sandwich: solitude as welcome peace",
+            "The schoolgirls are together: a counter-example",
+            "'keeping an appointment with themselves': solitude, not misery",
+            "The writer herself chooses to stay alone and is 'glad'",
+            "A judgement reached and supported"
+          ]
+        },
+        {
+          "q": "Write a column describing what you can see from a window during ten minutes.",
+          "marks": 16,
+          "guidance": [
+            "The writer as onlooker, not participant",
+            "Exact, selected details",
+            "A closing reflection",
+            "At least two conditional sentences"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write three conditional sentences using unless, provided that and as long as.",
+          "marks": 3,
+          "model": "I never take the bus unless it is raining. You may borrow the umbrella provided that you bring it back. I shall stay as long as the tea is hot."
+        },
+        {
+          "q": "What is suggested by the man who opens and closes his umbrella?",
+          "marks": 2,
+          "model": "He is cautious or cannot face the weather; in a few seconds the writer shows a small private decision without comment."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c8",
+      "title": "C8 The caveman on the 'mill: a light-hearted argument",
+      "summary": "Analyse how a magazine writer argues and persuades with humour and logic, then write for teenagers.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 8: The caveman on the 'mill by Hank Davis, Lisa Jhung and Alissa Hardiman",
+        "pages": "168-174",
+        "task": "Read the text on pages 168 to 174 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify the methods a writer uses to argue and persuade",
+        "Explain the use of colons and semicolons in lists",
+        "Write a magazine article for a teenage audience"
+      ],
+      "notes": [
+        {
+          "heading": "A logical argument",
+          "body": "A persuasive article states a problem, explains its cause, then offers solutions in a clear order. Humour keeps the reader on the writer's side while the logic does the persuading."
+        },
+        {
+          "heading": "Methods",
+          "body": "Look for direct address, questions, comparison with something unexpected, exaggeration, short paragraphs, subheadings and a confident, friendly voice."
+        },
+        {
+          "heading": "Colon and semicolons",
+          "body": "A colon can introduce a list. When the items in the list are phrases, not single words, semicolons separate them: 'three aims: finding food; getting home; staying alive'."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "light-hearted",
+          "meaning": "amusing and not too serious"
+        },
+        {
+          "term": "treadmill",
+          "meaning": "an exercise machine with a moving belt"
+        },
+        {
+          "term": "target audience",
+          "meaning": "the readers a text is written for"
+        }
+      ],
+      "source": {
+        "title": "Why your brain hates revision (and how to trick it)",
+        "type": "Journalism: magazine article",
+        "attribution": "Original companion text written for this course",
+        "text": "Your brain is two hundred thousand years old, and it has never heard of exams.\n\nIt was built for three jobs: finding food; avoiding tigers; remembering which berries made your cousin ill. Notice what is missing from that list? Irregular French verbs.\n\nSo when you sit down with a textbook, your brain looks around for a tiger, finds none, and concludes that nothing important is happening. Then it suggests a snack.\n\nThis is not laziness. It is engineering. And engineering can be fooled.\n\nFirst, add a tiger. Set a timer for twenty minutes: your brain adores a deadline.\n\nSecond, add food. One biscuit per page of notes. (Your ancestors would understand.)\n\nThird, add the tribe. Explain the topic aloud to a friend, a sibling or a patient dog. A brain that has to teach is a brain that pays attention.\n\nTry it tonight. The tiger is optional. The biscuit is not."
+      },
+      "questions": [
+        {
+          "q": "According to the article, why is revision difficult? Give two reasons, then two of the solutions.",
+          "marks": 4,
+          "guidance": [
+            "The brain evolved for survival, not exams",
+            "With no danger, it decides nothing important is happening",
+            "Set a twenty-minute timer",
+            "Reward yourself; explain the topic to someone"
+          ]
+        },
+        {
+          "q": "What methods does the writer use to present the argument and persuade the reader?",
+          "marks": 8,
+          "guidance": [
+            "Direct address throughout: 'Your brain'",
+            "Humour: tigers, the cousin and the berries",
+            "Rhetorical question with a comic answer",
+            "Reassurance: 'This is not laziness. It is engineering.'",
+            "Logical order: problem, cause, three numbered solutions",
+            "Colon and semicolons organise the list of three jobs",
+            "Short final sentences as a punchline and call to action"
+          ]
+        },
+        {
+          "q": "Write a magazine article for teenagers: 'People say schoolwork is dull, but it need not be. Here is how to improve your school experience.'",
+          "marks": 16,
+          "guidance": [
+            "Purpose: to argue and persuade",
+            "Voice suited to teenage readers",
+            "Problem, cause and solutions in a clear order",
+            "Subheadings or signposts; accurate punctuation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Punctuate with a colon and semicolons: 'A good revision plan needs three things a quiet place to work regular short breaks and someone to test you'",
+          "marks": 3,
+          "model": "A good revision plan needs three things: a quiet place to work; regular short breaks; and someone to test you."
+        },
+        {
+          "q": "Why is 'It is engineering' persuasive?",
+          "marks": 2,
+          "model": "It removes the reader's guilt by blaming the design of the brain, so the reader feels understood and is ready to accept the advice."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c9",
+      "title": "C9 Seatbelts in the UAE: presenting a view",
+      "summary": "Follow how writers build a case with evidence, experts and real-life stories, linked by discourse markers.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 9: Seatbelts in UAE: The deadly truth by Sarvy Geranpayeh and Noorhan Barakat",
+        "pages": "175-181",
+        "task": "Read the text on pages 175 to 181 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain how writers present a point of view",
+        "Use discourse markers to add, contrast and show cause and effect",
+        "Use capital letters for names, titles and organisations"
+      ],
+      "notes": [
+        {
+          "heading": "Building a case",
+          "body": "An article that wants to change behaviour combines statistics, expert voices and a real-life story. The numbers convince the mind; the story reaches the feelings."
+        },
+        {
+          "heading": "Discourse markers",
+          "body": "Linking words organise an argument. To add: moreover, in addition. To contrast: however, yet. Cause and effect: therefore, as a result. To emphasise: above all, especially."
+        },
+        {
+          "heading": "Capital letters",
+          "body": "Use capitals for people's names and titles (Colonel, Dr), organisations (Road Safety Council), places, days and months, and at the start of every sentence."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "discourse marker",
+          "meaning": "a linking word or phrase that organises ideas"
+        },
+        {
+          "term": "fatal",
+          "meaning": "causing death"
+        },
+        {
+          "term": "to enforce",
+          "meaning": "to make sure a law is obeyed"
+        }
+      ],
+      "source": {
+        "title": "Helmets: the two-minute habit",
+        "type": "Journalism: online article",
+        "attribution": "Original companion text written for this course",
+        "text": "Every weekday morning, around three hundred students cycle to Riverside College. On the day we counted, sixty-one were wearing helmets.\n\nThe law does not require them. However, the figures are hard to ignore. According to Dr Lena Haddad, a consultant at City Hospital, a helmet reduces the risk of serious head injury by almost seventy per cent. 'We see the difference every week,' she says. 'Moreover, the injuries we treat are often to the fastest, most confident riders.'\n\nWhy, then, do so few students wear one? 'It ruins your hair,' says Karim, 16. 'And nobody else does.'\n\nSara Idris used to agree. Last March a car door opened in front of her on Canal Road. She remembers nothing of the next two days. As a result, she missed her exams; her helmet, which she had borrowed that morning, split in two. 'It did its job,' she says. 'I keep it on my shelf.'\n\nSergeant Paul Reid of the Road Safety Unit wants schools to act. Above all, he says, students listen to each other."
+      },
+      "questions": [
+        {
+          "q": "Give four pieces of evidence the writers use to support helmet-wearing.",
+          "marks": 4,
+          "guidance": [
+            "Only 61 of about 300 cyclists wore helmets",
+            "A helmet cuts serious head injury by almost seventy per cent",
+            "Dr Haddad sees the difference every week",
+            "Sara's helmet split, protecting her head"
+          ]
+        },
+        {
+          "q": "How do the writers present the view that students should wear helmets?",
+          "marks": 8,
+          "guidance": [
+            "Opens with a striking local statistic",
+            "Expert opinion from a named doctor with her title",
+            "The opposing view is given in students' own words, and sounds weak",
+            "Sara's real-life story adds emotion and proof",
+            "Discourse markers guide the argument: 'However', 'Moreover', 'As a result', 'Above all'",
+            "The kept helmet is a memorable final image",
+            "The police officer's comment points to a solution"
+          ]
+        },
+        {
+          "q": "Choose an issue on which you think a law or school rule should change. Write an article presenting your view.",
+          "marks": 16,
+          "guidance": [
+            "A clear viewpoint",
+            "Statistics or facts, an expert voice and a real-life story",
+            "Discourse markers linking the argument",
+            "Capital letters used correctly for names and titles"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add capital letters: 'on monday dr lena haddad of city hospital met sergeant reid in march.'",
+          "marks": 3,
+          "model": "On Monday Dr Lena Haddad of City Hospital met Sergeant Reid in March."
+        },
+        {
+          "q": "Choose a discourse marker for each gap: 'Helmets are cheap. ___, they save lives. ___, few students wear them.'",
+          "marks": 2,
+          "model": "Moreover, they save lives. However, few students wear them."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-c10",
+      "title": "C10 Pompeii exhibition: reading and writing a review",
+      "summary": "Evaluate how a review informs, describes and judges, and write a review of your own.",
+      "minutes": 50,
+      "book": {
+        "section": "Section C Journalism, Unit 10: Pompeii Exhibition: Life and Death in Pompeii and Herculaneum by Richard Dorment",
+        "pages": "182-189",
+        "task": "Read the text on pages 182 to 189 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify shifts in narrative perspective and their purpose",
+        "Explain how word choice suits purpose and audience",
+        "Evaluate how persuasive a review is, and write one"
+      ],
+      "notes": [
+        {
+          "heading": "What a review does",
+          "body": "A review informs the reader about background, describes the thing reviewed and gives an opinion. The best reviews do all three in the same paragraph."
+        },
+        {
+          "heading": "Shifting perspective",
+          "body": "A reviewer may write 'we' to walk the reader through an exhibition, the third person for historical facts, and 'I' for a personal verdict. Each shift has a purpose."
+        },
+        {
+          "heading": "Evaluating",
+          "body": "To evaluate is to make a judgement based on evidence from the text and relevant to the question: how likely is this review to persuade its readers, and why?"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "review",
+          "meaning": "a critical report on a book, film, exhibition or event"
+        },
+        {
+          "term": "exhibit",
+          "meaning": "an object shown in a museum"
+        },
+        {
+          "term": "verdict",
+          "meaning": "a final judgement or opinion"
+        }
+      ],
+      "source": {
+        "title": "Review: 'Deep' at the Science Museum",
+        "type": "Journalism: review",
+        "attribution": "Original companion text written for this course",
+        "text": "We enter 'Deep' through a tunnel the colour of midnight, and for a moment we can see nothing at all. That, it turns out, is the point.\n\nThe exhibition follows a single imaginary dive from the surface of the Pacific to its floor, eleven kilometres down. Each room is darker and colder than the last. Wall panels explain that sunlight fails at two hundred metres; below that, ninety per cent of animals make their own.\n\nThe third room is the triumph. Hundreds of glass creatures, lit from within, hang at different heights and pulse slowly, like a city seen from an aeroplane at night. Children who had been shouting in the corridor fell silent. So did I.\n\nNot everything works. The final room, on pollution, relies on long captions in small print, and most visitors walked straight through.\n\nStill, I have not stopped thinking about that third room. Go, take someone young, and allow two hours. You will come up for air reluctantly."
+      },
+      "questions": [
+        {
+          "q": "What information does the review give about the exhibition? List four facts.",
+          "marks": 4,
+          "guidance": [
+            "It follows an imaginary dive to the Pacific floor",
+            "The floor is eleven kilometres down",
+            "Each room is darker and colder",
+            "Sunlight fails at two hundred metres; the last room is about pollution"
+          ]
+        },
+        {
+          "q": "How likely is this review to persuade its readers to visit the exhibition? Support your judgement.",
+          "marks": 8,
+          "guidance": [
+            "'We' in the opening takes the reader inside",
+            "Facts show the exhibition is informative",
+            "Strong praise: 'the triumph'; simile of the city at night",
+            "Evidence of effect: children 'fell silent. So did I.'",
+            "Honest criticism of the final room adds trust",
+            "Direct advice: 'Go, take someone young'",
+            "Final metaphor 'come up for air' leaves a positive impression",
+            "A clear judgement on how persuasive it is"
+          ]
+        },
+        {
+          "q": "Write a review of an exhibition, film, book or event for your school website.",
+          "marks": 16,
+          "guidance": [
+            "Background information for the reader",
+            "Description and opinion combined",
+            "Strengths and at least one weakness",
+            "A clear verdict and recommendation"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find one sentence in the first person plural, one in the third person and one in the first person singular.",
+          "marks": 3,
+          "model": "'We enter Deep through a tunnel…' (first person plural); 'The exhibition follows a single imaginary dive…' (third person); 'So did I.' (first person singular)."
+        },
+        {
+          "q": "Improve the word choice: 'There were lots of nice glass animals in a dark room.'",
+          "marks": 2,
+          "model": "Hundreds of glass creatures, lit from within, hung in the darkness."
+        }
+      ]
+    }
+  ]
+}

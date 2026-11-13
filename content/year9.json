@@ -1,0 +1,59 @@
+{
+  "id": "year9",
+  "year": "Year 9",
+  "code": "Foundation",
+  "title": "Year 9 English",
+  "subtitle": "Student Book 9 · Oxford International Curriculum",
+  "description": "Follows your Year 9 Student Book unit by unit and the Year 9 outcomes of the Oxford International Curriculum for English. Every lesson practises reading, listening, speaking and writing.",
+  "exam": [
+    {
+      "paper": "Student Book units",
+      "detail": "Each book lesson shows the page to open and adds a companion text, questions and practice."
+    },
+    {
+      "paper": "Four skills in every lesson",
+      "detail": "Read and check, listen and answer, record yourself speaking, then write."
+    },
+    {
+      "paper": "Curriculum outcomes",
+      "detail": "Each lesson lists the Year 9 learning outcomes it works towards."
+    }
+  ],
+  "units": [],
+  "outcomes": {
+    "9.1a": "Listen thoughtfully, questioning and evaluating what you hear",
+    "9.1b": "Explain information on complex topics clearly, in order of importance",
+    "9.1c": "Make well-judged contributions to discussions and debates",
+    "9.1d": "Read aloud and perform with skill, adapting your voice for effect",
+    "9.1e": "Use Standard English with the formality that suits purpose and audience",
+    "9.1f": "Use linguistic and literary terms precisely and confidently",
+    "9.3a": "Discuss and analyse a wide range of reading with confidence and insight",
+    "9.3b": "Re-read texts to know them better and to compare them",
+    "9.4a": "Develop interpretations using inference and deduction",
+    "9.4b": "Analyse how texts reflect their social, cultural and historical context",
+    "9.4c": "Collate, synthesise and evaluate information and ideas from texts",
+    "9.4d": "Discuss the meaning and impact of vocabulary and work out unfamiliar words",
+    "9.4e": "Expand vocabulary by exploring word origins and changes in meaning",
+    "9.4f": "Evaluate structural, organisational and presentational choices",
+    "9.4g": "Analyse how writers use language and grammar to create effects",
+    "9.4h": "Evaluate setting, plot and characterisation",
+    "9.4i": "Compare and contrast texts on the same topic or theme",
+    "9.4j": "Examine how plays are communicated through performance",
+    "9.4k": "Evaluate poetic forms and conventions and their effects",
+    "9.5a": "Improve spelling by checking work and revising tricky words",
+    "9.5b": "Explain how grammatical features convey ideas and create cohesion",
+    "9.5c": "Write fluently in sustained Standard English",
+    "9.5d": "Write with grammatical accuracy and flexibility",
+    "9.5e": "Use the full range of punctuation for clarity and effect",
+    "9.6a": "Choose the most suitable planning technique for a writing task",
+    "9.6b": "Use the organisation of other texts as a model for your own writing",
+    "9.6c": "Match organisation, style and register to audience and purpose",
+    "9.6d": "Control and organise ideas to position the reader",
+    "9.6e": "Use literary and rhetorical devices to strengthen your writing",
+    "9.6f": "Adapt style confidently for a range of purposes",
+    "9.6g": "Use varied, precise vocabulary to create effects",
+    "9.6h": "Judge how well your writing suits its audience and purpose",
+    "9.6i": "Amend vocabulary, grammar and structure to improve your writing"
+  },
+  "outcomesNote": "This lesson works towards these Year 9 learning outcomes of the Oxford International Curriculum for English."
+}

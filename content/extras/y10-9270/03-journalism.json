@@ -1,0 +1,764 @@
+{
+  "y10-9270-c1": {
+    "check": [
+      {
+        "q": "What does the first paragraph of a news report usually tell you?",
+        "options": [
+          "Who, what, where and when",
+          "The reporter's opinion",
+          "The least important detail"
+        ]
+      },
+      {
+        "q": "How fast did the robot complete the course?",
+        "options": [
+          "58 seconds",
+          "40 seconds",
+          "Five minutes"
+        ]
+      },
+      {
+        "q": "What was used to fix the wheel?",
+        "options": [
+          "A hair band",
+          "A shoelace",
+          "Glue"
+        ]
+      },
+      {
+        "q": "A summary should include plenty of quotations.",
+        "tf": false,
+        "why": "A summary gives the main points in your own words."
+      }
+    ],
+    "listening": {
+      "title": "Radio news bulletin",
+      "text": "Good evening. Here are the headlines at six o'clock. The new bridge over the River Tane opened to traffic this morning, two years later than planned. Drivers reported journey times cut by twenty minutes. A fire at the old cinema on King Street has been put out; nobody was injured, and police are investigating the cause. And in sport, the city's under-sixteen girls have reached the national cup final for the first time. The weather tonight: dry, with frost by dawn.",
+      "questions": [
+        {
+          "q": "How late did the bridge open?",
+          "options": [
+            "Two years",
+            "Twenty minutes",
+            "Six months"
+          ]
+        },
+        {
+          "q": "What happened at the old cinema?",
+          "options": [
+            "There was a fire, with no injuries",
+            "It reopened",
+            "It was sold"
+          ]
+        },
+        {
+          "q": "Which team reached a cup final?",
+          "options": [
+            "The under-sixteen girls",
+            "The men's first team",
+            "The school staff"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Present a one-minute news bulletin about three things that have happened at your school this week.",
+      "points": [
+        "A headline sentence for each story",
+        "Who, what, where and when",
+        "A formal, neutral voice"
+      ],
+      "starters": [
+        "Good morning. Here is the news.",
+        "Staff confirmed that…",
+        "And finally, …"
+      ]
+    }
+  },
+  "y10-9270-c2": {
+    "check": [
+      {
+        "q": "Which sentence is objective?",
+        "options": [
+          "Repairs are expected to take six weeks.",
+          "The closure is a disaster for families.",
+          "The council should be ashamed."
+        ]
+      },
+      {
+        "q": "How many people use the bridge each day?",
+        "options": [
+          "About 900",
+          "About 200",
+          "About 140"
+        ]
+      },
+      {
+        "q": "Who gave the cost of the repairs?",
+        "options": [
+          "A council spokesperson",
+          "The head teacher",
+          "An engineer's wife"
+        ]
+      },
+      {
+        "q": "Words such as 'shocking' are facts.",
+        "tf": false,
+        "why": "They are judgements, so they make writing subjective."
+      }
+    ],
+    "listening": {
+      "title": "Editor and trainee reporter",
+      "text": "Editor: Read me your first line.\nTrainee: 'In a heartbreaking tragedy, a much-loved bakery was cruelly destroyed last night.'\nEditor: How do you know it was much loved?\nTrainee: Well, everybody says so.\nEditor: Then find one person and quote her. And 'cruelly'? Was the fire cruel?\nTrainee: I suppose not.\nEditor: Give me the facts. What, where, when.\nTrainee: 'Fire destroyed Hassan's Bakery on Bridge Road at about eleven last night.'\nEditor: Better. Now the reader can do the feeling.",
+      "questions": [
+        {
+          "q": "What was destroyed?",
+          "options": [
+            "A bakery",
+            "A bridge",
+            "A school"
+          ]
+        },
+        {
+          "q": "What does the editor object to?",
+          "options": [
+            "Opinion words such as 'cruelly'",
+            "The length of the sentence",
+            "The spelling"
+          ]
+        },
+        {
+          "q": "What should the trainee do about 'much loved'?",
+          "options": [
+            "Quote a real person who says so",
+            "Write it in capitals",
+            "Remove the bakery's name"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Report an event from your week twice: first objectively, then with your own opinion.",
+      "points": [
+        "Facts only the first time",
+        "Feelings and judgements the second time",
+        "Say which words made the difference"
+      ],
+      "starters": [
+        "At 8.40 on Monday, …",
+        "Frankly, it was…",
+        "The difference is…"
+      ]
+    }
+  },
+  "y10-9270-c3": {
+    "check": [
+      {
+        "q": "Which word best describes the tone of the article?",
+        "options": [
+          "Wry",
+          "Joyful",
+          "Frightened"
+        ]
+      },
+      {
+        "q": "What does the man's badge say?",
+        "options": [
+          "Here to help",
+          "Enjoy your journey",
+          "Press office"
+        ]
+      },
+      {
+        "q": "How many times has the writer emailed the press office?",
+        "options": [
+          "Four",
+          "Three",
+          "Eleven"
+        ]
+      },
+      {
+        "q": "In indirect speech you keep the inverted commas.",
+        "tf": false,
+        "why": "Indirect speech reports the words without inverted commas."
+      }
+    ],
+    "listening": {
+      "title": "Phone call to a helpline",
+      "text": "Recorded voice: Thank you for calling. Your call is important to us. You are number nineteen in the queue.\nCaller: Nineteen.\nRecorded voice: Did you know that most questions can be answered on our website?\nCaller: The website told me to ring you.\nAdviser: Good afternoon, how can I help?\nCaller: My parcel was delivered to the wrong house.\nAdviser: I am sorry to hear that. I can send a replacement today, or refund you in full.\nCaller: Oh. A replacement, please. That was easier than I expected.",
+      "questions": [
+        {
+          "q": "What number is the caller in the queue?",
+          "options": [
+            "Nineteen",
+            "Nine",
+            "Ninety"
+          ]
+        },
+        {
+          "q": "What is the caller's problem?",
+          "options": [
+            "A parcel went to the wrong house",
+            "A train was cancelled",
+            "A bill was too high"
+          ]
+        },
+        {
+          "q": "What does the caller choose?",
+          "options": [
+            "A replacement",
+            "A refund",
+            "To call again later"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a time you tried to get help from a company or an office. What tone will you use: angry, amused, grateful?",
+      "points": [
+        "What you needed",
+        "What you were told, in direct speech",
+        "How it ended"
+      ],
+      "starters": [
+        "I only wanted to…",
+        "The answer was always the same: …",
+        "In the end, …"
+      ]
+    }
+  },
+  "y10-9270-c4": {
+    "check": [
+      {
+        "q": "How fast were the gusts?",
+        "options": [
+          "150 kilometres an hour",
+          "50 kilometres an hour",
+          "9 kilometres an hour"
+        ]
+      },
+      {
+        "q": "When did Nadia stop 'feeling grown up'?",
+        "options": [
+          "When the garage roof lifted",
+          "When the power went",
+          "When her mother came home"
+        ]
+      },
+      {
+        "q": "What did she do with her brothers?",
+        "options": [
+          "Put them under the stairs",
+          "Sent them next door",
+          "Took them outside"
+        ]
+      },
+      {
+        "q": "Type the word: to gather details from different parts of a text is to ___ them.",
+        "gap": [
+          "collate"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Good news interview",
+      "text": "Reporter: Yusuf, you found a wallet with four hundred pounds in it. What did you do?\nYusuf: I took it to the police station. It had a library card inside, so they could trace the owner.\nReporter: Were you tempted to keep it?\nYusuf: For about ten seconds. Then I thought about how I would feel.\nReporter: Who was the owner?\nYusuf: A lady of eighty-three. It was her rent. She wrote me a letter and sent a cake.\nReporter: What kind?\nYusuf: Lemon. It was excellent.",
+      "questions": [
+        {
+          "q": "How much money was in the wallet?",
+          "options": [
+            "Four hundred pounds",
+            "Eighty-three pounds",
+            "Ten pounds"
+          ]
+        },
+        {
+          "q": "How was the owner traced?",
+          "options": [
+            "Through a library card",
+            "Through a phone number",
+            "Through a photograph"
+          ]
+        },
+        {
+          "q": "What did the owner send?",
+          "options": [
+            "A letter and a cake",
+            "A reward of money",
+            "A library book"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell the story of an event in which your feelings changed several times.",
+      "points": [
+        "How you felt at the start",
+        "The moment things changed",
+        "How you felt afterwards"
+      ],
+      "starters": [
+        "At first it was almost…",
+        "That was when…",
+        "I did not… until…"
+      ]
+    }
+  },
+  "y10-9270-c5": {
+    "check": [
+      {
+        "q": "Why are torches not allowed?",
+        "options": [
+          "Light confuses the turtles",
+          "They are too expensive",
+          "The guide forgot them"
+        ]
+      },
+      {
+        "q": "What is the effect of using 'you'?",
+        "options": [
+          "It places the reader in the scene",
+          "It makes the writing formal",
+          "It hides the writer's feelings"
+        ]
+      },
+      {
+        "q": "What is the turtle's size compared to?",
+        "options": [
+          "A kitchen table",
+          "A rock",
+          "A boat"
+        ]
+      },
+      {
+        "q": "The article is written in the past tense.",
+        "tf": false,
+        "why": "It uses the present tense: 'You leave the hut at midnight.'"
+      }
+    ],
+    "listening": {
+      "title": "Audio guide: the night market",
+      "text": "You are standing at the entrance to the night market. Take a moment. Breathe in. That is charcoal, and cardamom, and frying onions. Now walk forward twenty paces. On your left, a man is pouring tea from a great height into a very small glass. He never spills a drop. Ahead of you, lanterns hang in rows like low stars. You have one hour and too little money. Spend both slowly.",
+      "questions": [
+        {
+          "q": "What can you smell at the entrance?",
+          "options": [
+            "Charcoal, cardamom and frying onions",
+            "Fish and lemons",
+            "Fresh bread"
+          ]
+        },
+        {
+          "q": "What is the man on the left doing?",
+          "options": [
+            "Pouring tea from a height",
+            "Selling lanterns",
+            "Frying onions"
+          ]
+        },
+        {
+          "q": "What are the lanterns compared to?",
+          "options": [
+            "Low stars",
+            "Small glasses",
+            "Rows of teeth"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Guide a listener through a place you love, using 'you' and the present tense.",
+      "points": [
+        "Where 'you' are standing",
+        "What you see, hear and smell",
+        "One moment that makes the visit worth it"
+      ],
+      "starters": [
+        "You are standing…",
+        "On your left, …",
+        "And then you see…"
+      ]
+    }
+  },
+  "y10-9270-c6": {
+    "check": [
+      {
+        "q": "When did the last train leave?",
+        "options": [
+          "1965",
+          "1956",
+          "1995"
+        ]
+      },
+      {
+        "q": "Which of these is a fragment?",
+        "options": [
+          "A signal, arm still raised.",
+          "I walk the old line with Peter Hale.",
+          "A blackbird lands on the signal."
+        ]
+      },
+      {
+        "q": "Where are the wrens nesting?",
+        "options": [
+          "In the letterbox",
+          "Under the bench",
+          "In the signal"
+        ]
+      },
+      {
+        "q": "Peter thinks the station is a sad place.",
+        "tf": false,
+        "why": "'People say it is sad… I never think so.'"
+      }
+    ],
+    "listening": {
+      "title": "Proofreading aloud",
+      "text": "Here is a trick for checking your writing. Read it aloud, slowly, with one finger under each word. Your eyes are lazy; they see what you meant to write. Your ears are stricter. When you run out of breath, you have probably missed a full stop. When you stumble, a word is missing or in the wrong place. Then check three old enemies: their, there and they are; its and it is; your and you are. Most lost marks hide in those nine little words.",
+      "questions": [
+        {
+          "q": "How should you read your work when checking?",
+          "options": [
+            "Aloud, slowly, pointing at each word",
+            "Silently and quickly",
+            "Backwards"
+          ]
+        },
+        {
+          "q": "What does running out of breath suggest?",
+          "options": [
+            "A missing full stop",
+            "A spelling mistake",
+            "A boring sentence"
+          ]
+        },
+        {
+          "q": "Which group of words is an 'old enemy'?",
+          "options": [
+            "their, there and they are",
+            "big, large and huge",
+            "run, ran and running"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe an overgrown or forgotten place, pointing things out one at a time as if showing a visitor round.",
+      "points": [
+        "Three or four things you notice",
+        "What each one suggests",
+        "Your feeling about the place"
+      ],
+      "starters": [
+        "Look: a…",
+        "Over there, …",
+        "People say it is…, but…"
+      ]
+    }
+  },
+  "y10-9270-c7": {
+    "check": [
+      {
+        "q": "Where is the writer sitting?",
+        "options": [
+          "At a corner table in a cafe",
+          "At the bus stop",
+          "In the bank"
+        ]
+      },
+      {
+        "q": "Who is the old woman talking to?",
+        "options": [
+          "The timetable",
+          "Her daughter on the telephone",
+          "The delivery driver"
+        ]
+      },
+      {
+        "q": "Which word introduces a condition?",
+        "options": [
+          "unless",
+          "because",
+          "although"
+        ]
+      },
+      {
+        "q": "The writer takes part in the events she describes.",
+        "tf": false,
+        "why": "She is an onlooker throughout."
+      }
+    ],
+    "listening": {
+      "title": "From a bus window",
+      "text": "I take the number nine every morning and sit upstairs at the front. It is the best seat in the city, and it is free with the ticket. Today I saw a man watering a window box in his pyjamas; a child being pulled along by a very small dog; and a woman at a bus stop who waved at our driver, as she does every day, although she never gets on. If I ever have a car, I shall miss her. I do not know her name, and I would not want to.",
+      "questions": [
+        {
+          "q": "Where does the speaker sit?",
+          "options": [
+            "Upstairs at the front",
+            "Downstairs by the door",
+            "Next to the driver"
+          ]
+        },
+        {
+          "q": "What does the woman at the bus stop do every day?",
+          "options": [
+            "Waves at the driver but never gets on",
+            "Waters her window box",
+            "Walks a small dog"
+          ]
+        },
+        {
+          "q": "How does the speaker feel about not knowing her name?",
+          "options": [
+            "Content: he would not want to",
+            "Sad",
+            "Curious enough to ask"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe what you can see from a window you know well. Stay an onlooker: do not explain, only notice.",
+      "points": [
+        "Three people or things",
+        "One exact detail for each",
+        "One sentence beginning with 'If'"
+      ],
+      "starters": [
+        "From here you can see…",
+        "At first I thought…, but…",
+        "If I were to…"
+      ]
+    }
+  },
+  "y10-9270-c8": {
+    "check": [
+      {
+        "q": "Who is the target audience?",
+        "options": [
+          "Students who have to revise",
+          "Scientists",
+          "Parents of small children"
+        ]
+      },
+      {
+        "q": "What does the writer mean by 'add a tiger'?",
+        "options": [
+          "Create a deadline with a timer",
+          "Buy a pet",
+          "Revise at the zoo"
+        ]
+      },
+      {
+        "q": "What separates the three jobs in the list?",
+        "options": [
+          "Semicolons",
+          "Dashes",
+          "Full stops"
+        ]
+      },
+      {
+        "q": "The article's tone is serious and formal.",
+        "tf": false,
+        "why": "It is light-hearted, though its argument is logical."
+      }
+    ],
+    "listening": {
+      "title": "Podcast: the five-minute rule",
+      "text": "Welcome back. Today's tip is for anyone who cannot start their homework. It is called the five-minute rule. Tell yourself you will work for five minutes only, and then you are allowed to stop. That is it. The trick is that starting is the hard part; once you are five minutes in, most people simply carry on. I tried it with my own tax form last week. I worked for an hour and forty minutes. I am still annoyed about how well it worked.",
+      "questions": [
+        {
+          "q": "Who is the tip for?",
+          "options": [
+            "People who cannot start their homework",
+            "People who work too much",
+            "People who forget their books"
+          ]
+        },
+        {
+          "q": "What do you tell yourself?",
+          "options": [
+            "That you will work for only five minutes",
+            "That you will finish everything tonight",
+            "That homework is fun"
+          ]
+        },
+        {
+          "q": "How long did the speaker actually work?",
+          "options": [
+            "An hour and forty minutes",
+            "Five minutes",
+            "Forty minutes"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Persuade your classmates to try one study tip. Be light-hearted but logical.",
+      "points": [
+        "The problem everyone recognises",
+        "Your tip, explained in steps",
+        "A final line that makes them smile"
+      ],
+      "starters": [
+        "We have all…",
+        "Here is what to do. First, …",
+        "Try it tonight."
+      ]
+    }
+  },
+  "y10-9270-c9": {
+    "check": [
+      {
+        "q": "How many of the cyclists were wearing helmets?",
+        "options": [
+          "Sixty-one",
+          "Three hundred",
+          "Seventy"
+        ]
+      },
+      {
+        "q": "Which discourse marker shows contrast?",
+        "options": [
+          "However",
+          "Moreover",
+          "As a result"
+        ]
+      },
+      {
+        "q": "Why is Sara's story included?",
+        "options": [
+          "It gives a real-life example that reaches the reader's feelings",
+          "It shows that helmets do not work",
+          "It fills space"
+        ]
+      },
+      {
+        "q": "Type the discourse marker used in the text to show cause and effect.",
+        "gap": [
+          "as a result"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Road safety assembly",
+      "text": "Good morning. I am Sergeant Reid, and I have one number for you: two. It takes two seconds to fasten a seatbelt and two minutes to check a bicycle. Last year in this city, forty-three young people were seriously injured on the roads. However, in the schools where students ran their own safety campaigns, injuries fell by a third. Therefore I am not here to give you a lecture. I am here to ask for six volunteers. Above all, I need people your friends will listen to.",
+      "questions": [
+        {
+          "q": "How long does it take to fasten a seatbelt?",
+          "options": [
+            "Two seconds",
+            "Two minutes",
+            "Six seconds"
+          ]
+        },
+        {
+          "q": "What happened in schools with student-run campaigns?",
+          "options": [
+            "Injuries fell by a third",
+            "Injuries doubled",
+            "Nothing changed"
+          ]
+        },
+        {
+          "q": "What does the sergeant ask for?",
+          "options": [
+            "Six volunteers",
+            "Forty-three helmets",
+            "A lecture hall"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Argue for a change to one school rule. Use a fact, an example and three discourse markers.",
+      "points": [
+        "The rule and why it should change",
+        "One fact or number, one real example",
+        "However, moreover, therefore"
+      ],
+      "starters": [
+        "At present, …",
+        "However, …",
+        "Therefore I believe…"
+      ]
+    }
+  },
+  "y10-9270-c10": {
+    "check": [
+      {
+        "q": "What is the reviewer's opinion of the third room?",
+        "options": [
+          "It is the triumph of the exhibition",
+          "It is too dark",
+          "It is boring"
+        ]
+      },
+      {
+        "q": "What weakness does the reviewer mention?",
+        "options": [
+          "Long captions in small print in the final room",
+          "The ticket price",
+          "Noisy children"
+        ]
+      },
+      {
+        "q": "Why does the review begin with 'We'?",
+        "options": [
+          "To take the reader into the exhibition with the writer",
+          "Because two people wrote it",
+          "To sound formal"
+        ]
+      },
+      {
+        "q": "A good review only describes; it gives no opinion.",
+        "tf": false,
+        "why": "A review informs, describes and judges."
+      }
+    ],
+    "listening": {
+      "title": "Two friends after a film",
+      "text": "Dalia: Well? What did you think?\nIdris: The first hour was superb. The desert scenes looked like paintings.\nDalia: And the second hour?\nIdris: Too long. There were three endings, and I only needed one.\nDalia: I agree about the endings. But the music was the best I have heard this year.\nIdris: True. I would give it four stars.\nDalia: Three and a half. I am taking half a star off for the popcorn.\nIdris: The popcorn was not in the film.\nDalia: It was part of my experience.",
+      "questions": [
+        {
+          "q": "What did Idris like about the first hour?",
+          "options": [
+            "The desert scenes",
+            "The endings",
+            "The popcorn"
+          ]
+        },
+        {
+          "q": "What was wrong with the second hour?",
+          "options": [
+            "It was too long, with three endings",
+            "The music was poor",
+            "It was too short"
+          ]
+        },
+        {
+          "q": "How many stars does Dalia give?",
+          "options": [
+            "Three and a half",
+            "Four",
+            "Five"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a spoken review of something you have seen, read or visited recently.",
+      "points": [
+        "What it was and one fact about it",
+        "The best part and one weakness",
+        "Your verdict and who would enjoy it"
+      ],
+      "starters": [
+        "Last week I saw…",
+        "The highlight was…",
+        "I would recommend it to…"
+      ]
+    }
+  }
+}

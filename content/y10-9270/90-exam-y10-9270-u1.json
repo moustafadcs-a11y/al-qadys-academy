@@ -1,0 +1,214 @@
+{
+  "id": "y10-9270-u1",
+  "title": "Exam skills: Paper 1 Section A: Literary non-fiction",
+  "description": "Read memoir, biography, letters and travel writing closely.",
+  "lessons": [
+    {
+      "id": "y10-9270-u1-l1",
+      "title": "Reading memoir: understanding and interpreting",
+      "summary": "Follow a writer's thoughts and feelings and develop your own interpretation.",
+      "minutes": 50,
+      "objectives": [
+        "Understand explicit and implied meaning in a memoir",
+        "Develop and sustain an interpretation of the writer's feelings",
+        "Select and embed precise evidence"
+      ],
+      "notes": [
+        {
+          "heading": "What is literary non-fiction?",
+          "body": "It is true writing that uses the techniques of fiction: memoir, autobiography, biography, letters and travel writing. The events are real, but the writer shapes them carefully to create an effect."
+        },
+        {
+          "heading": "Two voices in a memoir",
+          "body": "A memoir usually has two versions of the writer: the younger self who lived the events, and the older self who is looking back. Notice where the older voice comments on, corrects or forgives the younger one."
+        },
+        {
+          "heading": "Sustain an interpretation",
+          "body": "Do not only list points. Give an overall view of the writer's feelings, then follow how those feelings develop across the extract, using short embedded quotations as you go."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "memoir",
+          "meaning": "a true account of part of the writer's own life"
+        },
+        {
+          "term": "retrospective",
+          "meaning": "looking back on the past"
+        },
+        {
+          "term": "embed",
+          "meaning": "place a short quotation inside your own sentence"
+        },
+        {
+          "term": "interpretation",
+          "meaning": "your explained view of what a text means"
+        }
+      ],
+      "source": {
+        "title": "My Grandmother's Kitchen",
+        "type": "Literary non-fiction: memoir",
+        "attribution": "Original text written for this course",
+        "text": "My grandmother never measured anything. Flour was taken by the handful, salt by the pinch, and time by some private clock that only she could hear. As a child I found this infuriating. I wanted rules. I wanted to know exactly how much and exactly how long, so that I could be certain of getting it right.\n\n'You will know when you know,' she would say, which was no help at all.\n\nHer kitchen was the smallest room in the house and the only one that mattered. The window did not close properly, the table rocked unless you folded a bus ticket under one leg, and the radio played a station that seemed to broadcast nothing but weather reports for places we would never go. I believed, with the total confidence of a ten-year-old, that I would one day have a far better kitchen than this.\n\nI have one now. The drawers close without a sound. There is a set of scales accurate to a single gram, and I use it every time, and nothing I make tastes of anything much.\n\nIt took me twenty years to understand that she had been measuring all along: not the flour, but me. She was waiting to see whether I would learn to trust my own hands. I am still learning. Some evenings I put the scales away, close my eyes and reach into the bag."
+      },
+      "questions": [
+        {
+          "q": "Read the first two paragraphs. Give four things you learn about how the writer's grandmother cooked.",
+          "marks": 4,
+          "guidance": [
+            "One mark for each correct point",
+            "She did not measure ingredients",
+            "She took flour by the handful and salt by the pinch",
+            "She judged time by instinct, not a clock",
+            "She believed you learn by experience: 'You will know when you know'"
+          ]
+        },
+        {
+          "q": "How did the writer feel about the kitchen as a child, and how have those feelings changed? Support your answer with evidence from the text.",
+          "marks": 8,
+          "guidance": [
+            "As a child: frustrated ('infuriating') and wanting certainty ('I wanted rules')",
+            "Looked down on the kitchen: 'a far better kitchen than this'",
+            "The older voice gently mocks this: 'total confidence of a ten-year-old'",
+            "Now: the perfect modern kitchen is disappointing, food 'tastes of anything much'",
+            "Recognises the old kitchen's value: 'the only one that mattered'",
+            "Higher marks for tracking the change and embedding quotations"
+          ]
+        },
+        {
+          "q": "How does the writer present the relationship between herself and her grandmother in the final paragraph?",
+          "marks": 8,
+          "guidance": [
+            "The metaphor of measuring is reversed: 'not the flour, but me'",
+            "The grandmother is shown as patient and wise: 'waiting to see'",
+            "'It took me twenty years' shows how slowly the writer understood",
+            "'I am still learning' suggests the relationship continues after the grandmother's time",
+            "Final image of reaching into the bag shows trust and tribute",
+            "Comment on effect, not just meaning"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "What is the effect of the sentence 'I have one now.' in the fourth paragraph?",
+          "marks": 3,
+          "model": "The very short sentence marks the shift from past to present. After the long, affectionate description of the old kitchen it sounds flat, which prepares the reader for the writer's disappointment with the new one."
+        },
+        {
+          "q": "Explain how the details of the grandmother's kitchen in paragraph three create a sense of affection.",
+          "marks": 4,
+          "model": "The faults are described with fond precision: the table that 'rocked unless you folded a bus ticket under one leg' and the radio with its weather reports. Remembering such small details shows how much the room mattered, and the gentle humour makes the imperfections seem lovable."
+        },
+        {
+          "q": "Write a paragraph about the two voices in this memoir, using the phrase 'the total confidence of a ten-year-old'.",
+          "marks": 5,
+          "model": "The memoir sets the child's voice against the adult's. The child was certain she would have 'a far better kitchen', but the adult describes this as 'the total confidence of a ten-year-old', which is gently mocking. The phrase tells the reader the confidence was misplaced before we find out why, and it shows the writer forgiving her younger self as well as correcting her."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-u1-l2",
+      "title": "Travel writing: analysing the writer's methods",
+      "summary": "Explain how language and structure shape the reader's response to a journey.",
+      "minutes": 55,
+      "objectives": [
+        "Analyse language choices in travel writing",
+        "Comment on structural features such as shifts and contrast",
+        "Evaluate how effectively the writer conveys an experience"
+      ],
+      "notes": [
+        {
+          "heading": "What, how, why",
+          "body": "For every point, say what the writer does, how they do it (the exact words or structural choice) and why (the effect on the reader). The 'why' is where the highest marks are."
+        },
+        {
+          "heading": "Methods to look for",
+          "body": "Sensory detail, figurative language, contrast between expectation and reality, humour, changes of pace, and the moment of reflection where the writer says what the journey meant."
+        },
+        {
+          "heading": "Evaluate",
+          "body": "Evaluating means judging how well something works. Use phrases such as 'this is effective because', 'the most striking detail is' and 'the writer convincingly shows'."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "contrast",
+          "meaning": "placing opposite ideas side by side"
+        },
+        {
+          "term": "tone",
+          "meaning": "the writer's attitude, heard in the writing"
+        },
+        {
+          "term": "evaluate",
+          "meaning": "judge how successful something is"
+        },
+        {
+          "term": "anticlimax",
+          "meaning": "a disappointing or ordinary end after a build-up"
+        }
+      ],
+      "source": {
+        "title": "Crossing the White Desert",
+        "type": "Literary non-fiction: travel writing",
+        "attribution": "Original text written for this course",
+        "text": "The brochure had promised silence. What it had not mentioned was that silence, real silence, is one of the loudest things in the world.\n\nWe left the last road at dawn. Within an hour the desert had erased every sign that human beings existed: no wires, no fences, not even a tyre track that the wind had not already begun to fill. The chalk rocks rose out of the sand like the ruins of a city built by giants and then abandoned. Some were shaped like mushrooms, some like sleeping animals, and one, I swear, like my old geography teacher.\n\nBy noon the heat had become a physical weight. It pressed on my shoulders and the top of my head. My water tasted of warm plastic. I began, privately, to compose the complaint I would send to the travel company.\n\nThen the sun went down, and I forgot every word of it.\n\nThe white rocks turned gold, then pink, then a deep and impossible blue. The sky filled with stars, not the polite scattering I knew from home, but thousands upon thousands, crowded together so thickly that the darkness between them seemed to be the rare thing.\n\nI lay on the cooling sand and heard my own heartbeat. That was the silence the brochure had meant. I have been trying to hear it again ever since."
+      },
+      "questions": [
+        {
+          "q": "How does the writer use language to describe the desert landscape in the second paragraph?",
+          "marks": 8,
+          "guidance": [
+            "'erased' suggests the desert actively wipes out human presence",
+            "List of negatives 'no wires, no fences' stresses emptiness",
+            "Simile 'ruins of a city built by giants' gives scale and mystery",
+            "Humour of the 'geography teacher' makes the voice personal and trustworthy",
+            "Analyse the effect of specific words"
+          ]
+        },
+        {
+          "q": "How does the writer structure the text to show a change in attitude?",
+          "marks": 8,
+          "guidance": [
+            "Opens with a paradox about silence that is only explained at the end",
+            "Chronological order: dawn, noon, sunset, night",
+            "Discomfort and complaint build through the noon paragraph",
+            "One-sentence paragraph 'Then the sun went down...' is the turning point",
+            "Circular ending returns to 'the silence the brochure had meant'",
+            "Final sentence moves to the present and shows a lasting effect"
+          ]
+        },
+        {
+          "q": "'The writer makes the reader feel that the journey was worth the discomfort.' How far do you agree? Refer closely to the text.",
+          "marks": 12,
+          "guidance": [
+            "A clear judgement, sustained through the answer",
+            "The discomfort is real: 'physical weight', 'warm plastic'",
+            "But it is told with humour, so the reader does not take it too seriously",
+            "The night description is far richer and longer than the complaint",
+            "'thousands upon thousands' and 'impossible blue' convey wonder",
+            "The final line proves its value: the writer still longs for it",
+            "Evaluate the methods as well as the content"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Explain the paradox in the opening paragraph and why it is an effective way to begin.",
+          "marks": 4,
+          "model": "The writer claims silence is 'one of the loudest things in the world', which seems impossible. It makes the reader curious, and it sets up a puzzle that is solved only in the last paragraph when the writer hears 'my own heartbeat'."
+        },
+        {
+          "q": "Analyse the phrase 'not the polite scattering I knew from home'.",
+          "marks": 4,
+          "model": "'Polite' personifies the stars at home as restrained and well behaved, while 'scattering' suggests only a few. The contrast makes the desert sky seem wild and overwhelming, and shows how limited the writer's earlier experience had been."
+        },
+        {
+          "q": "Write one evaluative sentence about the single-sentence paragraph 'Then the sun went down, and I forgot every word of it.'",
+          "marks": 3,
+          "model": "This is the most effective moment in the text, because the sudden short paragraph mirrors how quickly the writer's irritation disappears and marks the exact point where the journey changes."
+        }
+      ]
+    }
+  ]
+}

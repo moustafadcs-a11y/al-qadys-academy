@@ -1,0 +1,50 @@
+{
+  "id": "y10-9280",
+  "year": "Year 10",
+  "code": "9280",
+  "title": "English as a Second Language",
+  "subtitle": "OxfordAQA International GCSE",
+  "description": "Follows the International GCSE English as a Second Language Student Book unit by unit across its three themes, with reading, writing, listening and speaking in every lesson. Exam-skills lessons come at the end.",
+  "exam": [
+    {
+      "paper": "Student Book",
+      "detail": "11 lessons, one for each unit of the book, each showing the pages to open."
+    },
+    {
+      "paper": "Paper 1: Reading",
+      "detail": "1 hour 15 minutes, 60 marks, 30% of the GCSE."
+    },
+    {
+      "paper": "Paper 2: Writing",
+      "detail": "1 hour 15 minutes, 60 marks, 30% of the GCSE."
+    },
+    {
+      "paper": "Paper 3: Listening",
+      "detail": "45 minutes, 40 marks, 20% of the GCSE. Recorded monologues and dialogues."
+    },
+    {
+      "paper": "Paper 4: Speaking",
+      "detail": "10 minutes plus preparation time, 40 marks, 20% of the GCSE."
+    }
+  ],
+  "units": [],
+  "outcomesNote": "This lesson works towards these assessment objectives of the course, as listed at the start of each unit in your Student Book.",
+  "outcomes": {
+    "R1": "Reading: identify and select relevant detail, key points and ideas",
+    "R2": "Reading: show understanding of vocabulary, ideas and purpose",
+    "R3": "Reading: collate, organise and present relevant detail",
+    "R4": "Reading: draw inferences and recognise implicit meaning",
+    "W1": "Writing: write short texts to convey meaning and exchange information",
+    "W2": "Writing: produce clear, coherent longer texts presenting key points and ideas",
+    "W3": "Writing: use vocabulary, grammar, spelling and punctuation accurately",
+    "W4": "Writing: handle language fluently and creatively for different purposes",
+    "L1": "Listening: identify key details in short and longer texts",
+    "L2": "Listening: identify the overall message and key points",
+    "L3": "Listening: understand and collate information, including more abstract material",
+    "L4": "Listening: recognise purpose, implied meaning, attitudes and feelings",
+    "S1": "Speaking: communicate clearly in a way that suits situation and audience",
+    "S2": "Speaking: use a variety of vocabulary and grammar accurately",
+    "S3": "Speaking: speak at length, ask and answer questions, and give opinions fluently",
+    "S4": "Speaking: use appropriate pronunciation and intonation"
+  }
+}

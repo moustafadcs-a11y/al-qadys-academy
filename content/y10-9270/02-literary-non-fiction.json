@@ -1,0 +1,966 @@
+{
+  "id": "y10-9270-b",
+  "title": "Student Book Section B: Literary non-fiction",
+  "description": "Ten literary non-fiction texts, pages 66 to 123 of your Student Book: memoir, biography, travel and nature writing.",
+  "lessons": [
+    {
+      "id": "y10-9270-b1",
+      "title": "B1 The Beggar King: a snapshot and a shift in mood",
+      "summary": "Follow how a writer structures one event to show a changing mood, and write from another perspective.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 1: The Beggar King by Aminatta Forna",
+        "pages": "66-70",
+        "task": "Read the text on pages 66 to 70 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Trace changes of mood through a chronological account",
+        "Identify the writer's attitude and perspective",
+        "Retell an event from a different person's perspective"
+      ],
+      "notes": [
+        {
+          "heading": "A snapshot",
+          "body": "Some non-fiction describes a single short event in the order it happened. The interest lies in how the mood of the people changes from the beginning to the end."
+        },
+        {
+          "heading": "Attitude and perspective",
+          "body": "The writer is present in the scene. Her choice of what to describe, and the words she uses for people, reveal what she thinks of them even when she does not say so."
+        },
+        {
+          "heading": "Another perspective",
+          "body": "A different witness would notice different things and have different worries. To write from that perspective, decide what this person wants and fears before you begin."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "chronological",
+          "meaning": "in the order in which things happened"
+        },
+        {
+          "term": "perspective",
+          "meaning": "a particular way of seeing events"
+        },
+        {
+          "term": "mood",
+          "meaning": "the general feeling among a group of people"
+        }
+      ],
+      "source": {
+        "title": "The Six O'Clock Ferry",
+        "type": "Literary non-fiction: memoir",
+        "attribution": "Original companion text written for this course",
+        "text": "The six o'clock ferry did not come at six, or at seven. By eight there were two hundred of us on the quay, sitting on our bags and no longer speaking to the man in the ticket hut, who had run out of answers at half past six.\n\nNobody was angry yet. We were something worse: polite. People apologised for their elbows. A baby cried and its mother looked ashamed.\n\nThen a boy of about fifteen climbed onto a bollard with a plastic bucket and two wooden spoons. I expected him to beg. Instead he began to drum, badly at first, and then not badly at all. A man laughed. A woman in a business suit took off her shoes. Within ten minutes strangers were dancing with strangers, and the ticket man had come out of his hut to watch.\n\nThe ferry arrived at nine. I do not think anyone was pleased to see it."
+      },
+      "questions": [
+        {
+          "q": "Describe the mood of the crowd before the boy begins to drum.",
+          "marks": 4,
+          "guidance": [
+            "Tired and resigned: 'sitting on our bags'",
+            "They have stopped asking the ticket man",
+            "Tense politeness: 'something worse: polite'",
+            "Embarrassed: the mother 'looked ashamed'"
+          ]
+        },
+        {
+          "q": "How does the writer structure the account to show the change in mood?",
+          "marks": 8,
+          "guidance": [
+            "Time markers: six, seven, eight, nine",
+            "The first two paragraphs establish frustration",
+            "'Then' marks the turning point",
+            "Short sentences show the mood spreading: 'A man laughed.'",
+            "The ticket man leaves his hut: even he is drawn in",
+            "The final sentence reverses our expectation"
+          ]
+        },
+        {
+          "q": "Write the ticket man's account of the same evening.",
+          "marks": 16,
+          "guidance": [
+            "A consistent first-person voice",
+            "His own concerns: complaints, lack of information",
+            "The same events in the same order",
+            "A change in his feelings by the end"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "What does 'I expected him to beg' reveal about the writer?",
+          "marks": 2,
+          "model": "She admits that she judged the boy by his appearance, which makes her honest and makes his performance more surprising."
+        },
+        {
+          "q": "Explain the final sentence in your own words.",
+          "marks": 2,
+          "model": "The crowd had been enjoying themselves so much that the ferry, which they had waited hours for, now felt like an interruption."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b2",
+      "title": "B2 Shakespeare: biography and speculation",
+      "summary": "Collect information from a biography, work out new vocabulary and learn the language of speculation.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 2: Shakespeare by Bill Bryson",
+        "pages": "71-75",
+        "task": "Read the text on pages 71 to 75 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Work out the meaning of unfamiliar words from clues",
+        "Select and organise information to answer a 'what do you learn' question",
+        "Use the language of speculation in your own writing"
+      ],
+      "notes": [
+        {
+          "heading": "When facts are few",
+          "body": "A biographer of someone long dead has little evidence. Good biographers say what is known, then speculate carefully, signalling the difference to the reader."
+        },
+        {
+          "heading": "The language of speculation",
+          "body": "Words such as probably, may have, almost certainly, it is likely that and we can assume show how sure the writer is. They let you suggest without claiming."
+        },
+        {
+          "heading": "What do you learn about…?",
+          "body": "Make notes under headings first, then write them up in your own words, with a short quotation for each main point. Do not copy long passages."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to speculate",
+          "meaning": "to form ideas without firm evidence"
+        },
+        {
+          "term": "apprentice",
+          "meaning": "a young person learning a trade from a master"
+        },
+        {
+          "term": "meticulous",
+          "meaning": "extremely careful about detail"
+        }
+      ],
+      "source": {
+        "title": "The Scribe at the Desk",
+        "type": "Literary non-fiction: history",
+        "attribution": "Original companion text written for this course",
+        "text": "We know almost nothing about the men who copied books before printing, and yet we can come surprisingly close to one of them.\n\nHe was probably a boy of twelve when he began, since that was the usual age for an apprentice. He would have spent a year simply ruling lines and mixing ink from oak galls before he was trusted with a pen. A good scribe copied perhaps four pages a day; a meticulous one, fewer.\n\nThe work must have been punishing. Scribes wrote in unheated rooms, and it is likely that most had ruined eyes by forty. We can hear them complain, because some scribbled in the margins. 'Thank God, it will soon be dark,' wrote one. 'The ink is thin,' wrote another, and a third, memorably: 'Oh, my hand.'\n\nIt is tempting to imagine them as saints. They were almost certainly just tired."
+      },
+      "questions": [
+        {
+          "q": "What do you learn about the working life of a scribe? Give four points.",
+          "marks": 4,
+          "guidance": [
+            "Began as an apprentice at about twelve",
+            "Spent a year ruling lines and mixing ink",
+            "Copied about four pages a day",
+            "Worked in cold rooms; eyesight damaged by forty"
+          ]
+        },
+        {
+          "q": "How does the writer show the difference between what is known and what is guessed?",
+          "marks": 8,
+          "guidance": [
+            "Opening admits 'we know almost nothing'",
+            "Speculative words: 'probably', 'would have', 'must have', 'it is likely'",
+            "Facts are presented plainly: the margin notes",
+            "Quotations from scribes give real evidence",
+            "Final contrast: 'tempting to imagine' against 'almost certainly'"
+          ]
+        },
+        {
+          "q": "In what ways do you think schools and school life will have changed in fifty years' time?",
+          "marks": 16,
+          "guidance": [
+            "Begins from what schools are like now",
+            "Speculation signalled with suitable words and phrases",
+            "Ideas organised into paragraphs by topic",
+            "A thoughtful conclusion"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite as speculation: 'The scribes were bored.'",
+          "marks": 2,
+          "model": "The scribes were probably bored. / The scribes may well have been bored."
+        },
+        {
+          "q": "Use the context to explain 'punishing'.",
+          "marks": 2,
+          "model": "Extremely hard and exhausting. The next sentence explains it: unheated rooms and ruined eyes."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b3",
+      "title": "B3 Samuel Pepys: honest writing about yourself",
+      "summary": "Evaluate the opening of a biography, use apostrophes for possession and write an honest diary entry.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 3: Samuel Pepys: The Unequalled Self by Claire Tomalin",
+        "pages": "76-81",
+        "task": "Read the text on pages 76 to 81 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Evaluate how well an opening introduces its subject",
+        "Use apostrophes for possession",
+        "Write a diary entry that observes your own behaviour honestly"
+      ],
+      "notes": [
+        {
+          "heading": "Evaluating an opening",
+          "body": "An opening succeeds if it makes us interested in the person and want to read on. Judge what it reveals, what it holds back, and how it is written; then give your verdict with evidence."
+        },
+        {
+          "heading": "Apostrophes for possession",
+          "body": "One owner: add 's (the diarist's pen). Plural owners ending in s: add only an apostrophe (the servants' rooms). Plurals not ending in s: add 's (the children's books)."
+        },
+        {
+          "heading": "Seeing yourself",
+          "body": "The best diaries describe the writer's own actions as clearly as other people's, including the unflattering ones. Report what you did and said before you explain or excuse it."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "diarist",
+          "meaning": "a person who keeps a diary"
+        },
+        {
+          "term": "to evaluate",
+          "meaning": "to judge how good or successful something is"
+        },
+        {
+          "term": "candid",
+          "meaning": "honest and direct, even about unpleasant things"
+        }
+      ],
+      "source": {
+        "title": "Tuesday, after the argument",
+        "type": "Literary non-fiction: diary",
+        "attribution": "Original companion text written for this course",
+        "text": "Tuesday 14th. Argued with my sister before school, and since I intend this diary to be truthful I will set down what happened and not what I told Mum.\n\nShe had borrowed my charger. That is the whole of her crime. Mine is longer. I said that she took everybody's things and nobody's advice. I said her friends' opinions of her were not what she imagined. I watched her face while I said it, and I noticed, quite coolly, that it was working.\n\nShe did not shout. She put the charger on my desk and closed the door so gently that I heard the latch.\n\nI won. I have been examining the victory all day, as you examine a coin you suspect is foreign. At lunch I bought the biscuits she likes. I have not yet given them to her, because that would mean saying something, and I find I can be cruel much faster than I can be sorry."
+      },
+      "questions": [
+        {
+          "q": "What did the writer say to his or her sister? Give two things, and say what the sister did in reply.",
+          "marks": 4,
+          "guidance": [
+            "She takes everybody's things and nobody's advice",
+            "Her friends do not think well of her",
+            "She did not shout",
+            "She returned the charger and closed the door gently"
+          ]
+        },
+        {
+          "q": "How does the writer show honesty about his or her own behaviour?",
+          "marks": 8,
+          "guidance": [
+            "States the intention: 'truthful… not what I told Mum'",
+            "Compares the two 'crimes': 'Mine is longer'",
+            "Admits watching her face 'quite coolly'",
+            "Simile of the suspect coin: the victory feels false",
+            "Biscuits bought but not given: wants to apologise, cannot",
+            "Final balanced sentence judges the self plainly"
+          ]
+        },
+        {
+          "q": "Write a diary entry about a recent disagreement, describing your own part in it as honestly as you can.",
+          "marks": 16,
+          "guidance": [
+            "First person, past tense, written the same day",
+            "What was said and done, reported before it is explained",
+            "Reflection on your own behaviour",
+            "Apostrophes for possession and omission used correctly"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add the apostrophes: my sisters charger; her friends opinions; the childrens rooms.",
+          "marks": 3,
+          "model": "my sister's charger; her friends' opinions; the children's rooms"
+        },
+        {
+          "q": "Explain the simile 'as you examine a coin you suspect is foreign'.",
+          "marks": 3,
+          "model": "A foreign coin looks like money but cannot be spent. The 'victory' looks like winning but is worth nothing, and the writer keeps turning it over uneasily."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b4",
+      "title": "B4 The Fall of Antwerp: a spoken account",
+      "summary": "Use context to understand a spoken memory and work out the speaker's character from how he tells it.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 4: The Fall of Antwerp, October 1914",
+        "pages": "82-87",
+        "task": "Read the text on pages 82 to 87 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Use context to understand a text",
+        "Recognise the features of a spoken account",
+        "Infer a speaker's character from what he chooses to tell"
+      ],
+      "notes": [
+        {
+          "heading": "Context",
+          "body": "Knowing when and where something happened, and who is speaking, changes how we read it. Find the date, the place and the speaker's role before you start."
+        },
+        {
+          "heading": "Spoken, then written down",
+          "body": "A transcript keeps the features of talk: plain words, 'and' and 'then', sudden changes of subject, direct address. The speaker tells it as he remembers it, not in polished order."
+        },
+        {
+          "heading": "Character in an account",
+          "body": "Structure an answer in layers: the literal facts about the speaker, then what his actions show, then what his way of telling it reveals about his values."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "transcript",
+          "meaning": "a written copy of spoken words"
+        },
+        {
+          "term": "context",
+          "meaning": "the background against which something happens"
+        },
+        {
+          "term": "recount",
+          "meaning": "to tell what happened"
+        }
+      ],
+      "source": {
+        "title": "The Night the River Came",
+        "type": "Literary non-fiction: transcript of a recorded memory",
+        "attribution": "Original companion text written for this course",
+        "text": "This was 1968. I was nineteen, a junior nurse, second week on the wards.\n\nThe river came over at about two in the morning. We did not know. We knew when the lights went, and then you could hear it, like a lorry that never passes.\n\nSister said, right, everybody up a floor. Forty patients. No lift, of course. So we carried them. Me and a porter called Arthur did eleven between us, I counted, I do not know why you count. Mattresses and all for the ones who could not sit.\n\nThere was one old gentleman, Mr Price, who would not go without his teeth. They were in a glass by the bed. And I went back for them. Water over my shoes by then. Silly, really. But he thanked me as if I had saved his life, and do you know, it is the teeth I remember. Not the river.\n\nWe lost nobody. I never told my mother how deep it was."
+      },
+      "questions": [
+        {
+          "q": "Give four facts about the speaker and the event.",
+          "marks": 4,
+          "guidance": [
+            "It happened in 1968",
+            "She was nineteen, a junior nurse",
+            "The river flooded at about two in the morning",
+            "Forty patients were carried upstairs; nobody died"
+          ]
+        },
+        {
+          "q": "What do you learn about the character of the speaker from the way she tells her story?",
+          "marks": 8,
+          "guidance": [
+            "Modest: 'Silly, really'; gives credit to Arthur",
+            "Brave: goes back with 'water over my shoes'",
+            "Kind: understands why the teeth mattered to Mr Price",
+            "Honest about odd details: 'I do not know why you count'",
+            "Protective: never told her mother",
+            "Plain spoken style suggests no wish to boast"
+          ]
+        },
+        {
+          "q": "Look at a photograph of people during a flood, a storm or a power cut (or imagine one). Write a description suggested by it.",
+          "marks": 16,
+          "guidance": [
+            "The photograph used as a starting point, not listed detail by detail",
+            "Sense details: sound, light, cold",
+            "A clear focus on one or two people",
+            "Controlled paragraphs and accurate sentences"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find three features that show this was spoken, not written.",
+          "marks": 3,
+          "model": "Sentence fragments ('Forty patients.'); direct address ('do you know'); conversational linking ('So we carried them', 'right, everybody up a floor')."
+        },
+        {
+          "q": "Why does she remember the teeth and not the river?",
+          "marks": 2,
+          "model": "The small human moment, an old man's dignity and his thanks, mattered more to her than the danger."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b5",
+      "title": "B5 Speak to the Earth: describing an animal",
+      "summary": "Analyse how verbs, repetition, imagery and contrast bring an animal to life, then describe one yourself.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 5: Speak to the Earth by Vivienne de Watteville",
+        "pages": "88-93",
+        "task": "Read the text on pages 88 to 93 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Analyse how a writer describes an animal's appearance and movement",
+        "Comment on repetition, verbs, imagery and contrast",
+        "Use the semicolon between linked sentences"
+      ],
+      "notes": [
+        {
+          "heading": "Appearance and action",
+          "body": "A good description of an animal shows what it looks like and what it does. Movement verbs do most of the work: an animal that 'wheels' is different from one that 'turns'."
+        },
+        {
+          "heading": "Four tools",
+          "body": "Repetition gives rhythm or urgency. Precise verbs give movement. Simile and metaphor give a picture. Contrast (stillness then speed, huge then delicate) gives surprise."
+        },
+        {
+          "heading": "Semicolons again",
+          "body": "Use a semicolon where a full stop is possible but the two statements belong together: 'I did not move; the owl did not need to.'"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to wheel",
+          "meaning": "to turn quickly in a wide curve"
+        },
+        {
+          "term": "contrast",
+          "meaning": "a clear difference between two things"
+        },
+        {
+          "term": "quarry",
+          "meaning": "an animal that is being hunted"
+        }
+      ],
+      "source": {
+        "title": "The Owl in the Barn",
+        "type": "Literary non-fiction: nature writing",
+        "attribution": "Original companion text written for this course",
+        "text": "I had gone into the barn for a ladder and found, instead, that I was being watched.\n\nShe sat on the highest beam, white and upright, like a vase that somebody had placed there and forgotten. Nothing moved except her head, which turned, and turned further, and went on turning long after a neck should have stopped.\n\nI did not breathe; she did not need to. For perhaps a minute we examined each other, and I had the clear impression that I was the less interesting of the two.\n\nThen she simply let go of the beam. She did not flap. She fell forward into the air and the air held her, and she came down the length of the barn without a sound, so low over my head that I felt the cold of her passing on my scalp. At the door she tilted, once, and the evening took her.\n\nThe ladder was where it had always been. I had some trouble remembering what it was for."
+      },
+      "questions": [
+        {
+          "q": "What do you learn about the owl's appearance and movement? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "White and upright",
+            "Her head turns extremely far",
+            "She glides without flapping",
+            "She flies silently and very low"
+          ]
+        },
+        {
+          "q": "How does the writer use language to create a vivid picture of the owl?",
+          "marks": 8,
+          "guidance": [
+            "Simile: 'like a vase… placed there and forgotten': still, pale, out of place",
+            "Repetition: 'turned, and turned further, and went on turning'",
+            "Contrast between long stillness and sudden flight",
+            "Verbs: 'let go', 'fell', 'tilted'",
+            "Personification: 'the air held her', 'the evening took her'",
+            "Semicolon balances writer and owl: 'I did not breathe; she did not need to'"
+          ]
+        },
+        {
+          "q": "Describe an animal in its usual setting so that your reader can picture it clearly.",
+          "marks": 16,
+          "guidance": [
+            "Appearance and movement both described",
+            "Precise verbs; at least one simile or metaphor",
+            "Contrast or repetition used for effect",
+            "Up to three well-shaped paragraphs"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Explain the effect of 'the evening took her'.",
+          "marks": 2,
+          "model": "The owl vanishes so smoothly into the dusk that it seems to be gathered up by it, which suggests she belongs to the evening."
+        },
+        {
+          "q": "Join with a semicolon: 'The barn was silent. Even the mice had stopped.'",
+          "marks": 1,
+          "model": "The barn was silent; even the mice had stopped."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b6",
+      "title": "B6 My Father's Fortune: memoir and the image",
+      "summary": "Explore the effect of an image in a family memoir and practise hyphens and dashes.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 6: My Father's Fortune by Michael Frayn",
+        "pages": "94-98",
+        "task": "Read the text on pages 94 to 98 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explore the effect of an image, not just identify it",
+        "Use hyphens in compound words and dashes for asides",
+        "Write from a photograph as a stimulus"
+      ],
+      "notes": [
+        {
+          "heading": "Exploring an image",
+          "body": "Naming a simile earns little. Explore it: what is being compared with what, which qualities are shared, and what attitude the writer shows by choosing it."
+        },
+        {
+          "heading": "Hyphens",
+          "body": "A hyphen links words that work together: a well-known writer, a ten-year-old girl, a passer-by. It is shorter than a dash and has no spaces round it."
+        },
+        {
+          "heading": "Dashes",
+          "body": "A single dash adds a comment or afterthought. A pair of dashes marks off extra information in the middle of a sentence, like brackets but with more emphasis."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "memoir",
+          "meaning": "a writer's account of his or her own life and family"
+        },
+        {
+          "term": "stimulus",
+          "meaning": "something that starts ideas"
+        },
+        {
+          "term": "compound adjective",
+          "meaning": "an adjective made of two or more linked words"
+        }
+      ],
+      "source": {
+        "title": "The 43 Bus",
+        "type": "Literary non-fiction: memoir",
+        "attribution": "Original companion text written for this course",
+        "text": "My grandparents met because of a bus that did not stop.\n\nThis was the 43, on a rain-soaked evening in March. My grandmother - nineteen, newly qualified, and wearing what she always called her interview coat - put out her hand. The bus sailed past like a lit-up ship that had no intention of calling at so small a port.\n\nThe only other person at the stop was a long-legged young man holding a trombone case. He looked at the departing bus, and then at her.\n\n'They never stop for me either,' he said. 'I assumed it was the trombone.'\n\nShe laughed - she said later that it was mostly from cold - and they walked the two miles into town together. He carried the case in the hand furthest from her. By the bridge she knew his name, his mother's name and his opinion of bandleaders.\n\nThey were married for fifty-one years. Neither of them ever had a good word to say about the 43."
+      },
+      "questions": [
+        {
+          "q": "What do you learn about the grandmother on the evening she met her husband? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "She was nineteen",
+            "She was newly qualified",
+            "She was wearing her 'interview coat'",
+            "She tried to stop the 43 bus in the rain"
+          ]
+        },
+        {
+          "q": "Explore the effect of the image of the bus as 'a lit-up ship that had no intention of calling at so small a port'.",
+          "marks": 6,
+          "guidance": [
+            "The bus is bright, large and grand: a ship",
+            "The stop is 'so small a port': the people feel unimportant",
+            "'no intention' gives the bus a haughty character",
+            "Gently comic tone: affection for the memory",
+            "The missed 'ship' makes the meeting possible"
+          ]
+        },
+        {
+          "q": "Choose a family photograph. Write about the people in it and the story behind it.",
+          "marks": 16,
+          "guidance": [
+            "The photograph as a starting point for a story",
+            "Details that bring people to life",
+            "At least one explored image",
+            "Hyphens and dashes used correctly"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add hyphens where needed: a rain soaked evening; a long legged man; a fifty one year marriage.",
+          "marks": 3,
+          "model": "a rain-soaked evening; a long-legged man; a fifty-one-year marriage"
+        },
+        {
+          "q": "Why does the writer mention that he carried the case 'in the hand furthest from her'?",
+          "marks": 2,
+          "model": "It suggests he wanted to walk close to her without the case between them, a small sign that he already liked her."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b7",
+      "title": "B7 The Road to Wigan Pier: a bleak place",
+      "summary": "Analyse how a writer describes an ugly landscape and build developed noun phrases of your own.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 7: The Road to Wigan Pier by George Orwell",
+        "pages": "99-103",
+        "task": "Read the text on pages 99 to 103 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Analyse how description conveys the writer's feelings about a place",
+        "Use commas in lists and between clauses",
+        "Write developed noun phrases"
+      ],
+      "notes": [
+        {
+          "heading": "Description with a purpose",
+          "body": "When a writer describes a place he dislikes, each detail is chosen to make the reader share that judgement. Look for colour, smell and words of disgust, and for anything unexpectedly beautiful."
+        },
+        {
+          "heading": "Commas",
+          "body": "Commas separate items in a list and mark off clauses within a sentence. They help the reader take in a long sentence in sections. Do not use a comma alone to join two sentences."
+        },
+        {
+          "heading": "Noun phrases",
+          "body": "A noun phrase is a group of words built round a noun (its head): 'a rusting crane with a broken arm'. Words before and after the head add detail without a new sentence."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "bleak",
+          "meaning": "bare, cold and without hope"
+        },
+        {
+          "term": "squalor",
+          "meaning": "a very dirty and unpleasant condition"
+        },
+        {
+          "term": "derelict",
+          "meaning": "abandoned and in bad repair"
+        }
+      ],
+      "source": {
+        "title": "Number Four Dock",
+        "type": "Literary non-fiction: travel writing",
+        "attribution": "Original companion text written for this course",
+        "text": "Nobody goes to Number Four Dock now, which is the best reason I know for going.\n\nThe gates have rusted open. Beyond them lies a mile of cracked concrete, oil-stained, weed-split, scattered with the things a port leaves behind: chains, tyres, a single boot, the yellow skeleton of a crane. The water in the basin is the colour of tea that has been forgotten for a week. It does not move. Even the gulls, who will eat anything, prefer to shout from the wall.\n\nThe smell is rust, diesel and something sweeter that I chose not to identify.\n\nAnd yet, at the far end, where a warehouse roof has fallen in, a buddleia the height of a bus has pushed up through the floor, covered in purple flowers and, on the afternoon I was there, several hundred butterflies. It looked like a celebration to which the town had not been invited."
+      },
+      "questions": [
+        {
+          "q": "List four things that the writer sees at the dock.",
+          "marks": 4,
+          "guidance": [
+            "Rusted gates",
+            "Cracked, oil-stained concrete",
+            "Chains, tyres, a boot, a crane",
+            "Still, brown water; a buddleia with butterflies"
+          ]
+        },
+        {
+          "q": "How does the writer use language to convey his feelings about the dock?",
+          "marks": 8,
+          "guidance": [
+            "Paradox in the opening: nobody goes, so he does",
+            "Compound adjectives: 'oil-stained, weed-split'",
+            "List of abandoned objects; 'yellow skeleton' suggests death",
+            "Simile of forgotten tea: stale, neglected",
+            "Humour: gulls 'who will eat anything'",
+            "'And yet' turns to unexpected beauty; final simile of the celebration"
+          ]
+        },
+        {
+          "q": "Describe a place you dislike, or one that other people find ugly.",
+          "marks": 16,
+          "guidance": [
+            "A clear attitude to the place",
+            "Detail from several senses",
+            "Developed noun phrases",
+            "Commas used accurately in lists and clauses"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Develop this noun into a noun phrase: 'a crane'.",
+          "marks": 2,
+          "model": "the yellow skeleton of a crane with one arm still raised over the water"
+        },
+        {
+          "q": "Add the commas: 'The smell was rust diesel and seaweed and although it was summer the wind was cold.'",
+          "marks": 2,
+          "model": "The smell was rust, diesel and seaweed, and although it was summer, the wind was cold."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b8",
+      "title": "B8 A Russian Journal: from the whole scene to one person",
+      "summary": "Study a structure that moves from overview to a single figure to reflection, and use it yourself.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 8: A Russian Journal by John Steinbeck",
+        "pages": "104-109",
+        "task": "Read the text on pages 104 to 109 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain how a text is structured and how its paragraphs link",
+        "Analyse how a writer builds a picture of one person",
+        "Use an overview-then-focus structure in your own description"
+      ],
+      "notes": [
+        {
+          "heading": "Structure is organisation",
+          "body": "Structure means how ideas are ordered within a sentence, a paragraph and a whole text. Ask what each paragraph does: sets the scene, narrows the focus, or reflects."
+        },
+        {
+          "heading": "Overview, focus, reflection",
+          "body": "A writer may begin with a wide view of a place, then pick out one person who does not fit, then step back to think about what he has seen."
+        },
+        {
+          "heading": "Reporting without comment",
+          "body": "Some writers set down what they see and let the reader judge. A plain statement before a disturbing detail prepares us without telling us what to feel."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "overview",
+          "meaning": "a general view of a whole scene"
+        },
+        {
+          "term": "to reflect",
+          "meaning": "to think carefully about something"
+        },
+        {
+          "term": "exception",
+          "meaning": "something that does not follow the general pattern"
+        }
+      ],
+      "source": {
+        "title": "From the Second Floor",
+        "type": "Literary non-fiction: observation",
+        "attribution": "Original companion text written for this course",
+        "text": "From the second-floor window of the hospital you can see the whole of Market Street, and on a Friday at noon it behaves like a river. Shoppers flow down the left pavement and up the right. Buses nose through. A man selling umbrellas stands in the current like a stone, and the crowd divides round him and joins again.\n\nThere was one exception. A woman in a green coat was standing at the crossing, and she did not cross. The lights changed; people went round her; the lights changed again. She was holding an envelope in both hands, the way you hold something hot. Twice she turned towards the post box on the corner. Twice she turned back.\n\nI watched for eleven minutes. I never learned what was in the envelope, or whether she posted it. But I have thought since that every crowd must contain one person like her, standing quite still at the edge of a decision, while the rest of us flow past and notice nothing."
+      },
+      "questions": [
+        {
+          "q": "What does the writer see in the street as a whole? Give four details.",
+          "marks": 4,
+          "guidance": [
+            "Shoppers moving down one pavement and up the other",
+            "Buses pushing slowly through",
+            "A man selling umbrellas",
+            "The crowd dividing round him"
+          ]
+        },
+        {
+          "q": "How does the writer structure the text to interest the reader?",
+          "marks": 8,
+          "guidance": [
+            "Paragraph 1: overview, with the extended river metaphor",
+            "'There was one exception' narrows the focus",
+            "Paragraph 2: one person described through actions only",
+            "Repetition: 'Twice she turned… Twice she turned back'",
+            "Paragraph 3: reflection; widens again to 'every crowd'",
+            "Information withheld: we never learn what the envelope contains"
+          ]
+        },
+        {
+          "q": "Imagine you are looking out of a window at a busy street. One person catches your eye. Describe what you see.",
+          "marks": 16,
+          "guidance": [
+            "An overview first, then a focus on one person",
+            "The person shown through actions and details",
+            "A closing reflection",
+            "Clear links between paragraphs"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "How are the first and second paragraphs linked?",
+          "marks": 2,
+          "model": "The first describes the general flow; the second begins 'There was one exception', picking out the one person who does not move with it."
+        },
+        {
+          "q": "Why does the writer not tell us what is in the envelope?",
+          "marks": 2,
+          "model": "He does not know, and reporting only what he saw keeps it truthful. The gap also lets the reader imagine her decision."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b9",
+      "title": "B9 Mawson's Will: danger, paragraph by paragraph",
+      "summary": "See how linked paragraphs and punctuation carry a reader through a dangerous moment.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 9: Mawson's Will by Lennard Bickel",
+        "pages": "110-116",
+        "task": "Read the text on pages 110 to 116 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Identify how paragraphs are linked to give a text coherence",
+        "Explain how punctuation creates particular effects",
+        "Plan a piece of writing as a sequence of linked paragraphs"
+      ],
+      "notes": [
+        {
+          "heading": "Paragraph links",
+          "body": "Writers connect paragraphs so that the text holds together. A link may repeat a word, answer a question raised earlier, or develop an idea left unexplained at the end of the paragraph before."
+        },
+        {
+          "heading": "Punctuation for effect",
+          "body": "A colon can introduce a thought; a dash, a moment's hesitation; an exclamation mark, alarm. In an account of danger, punctuation controls the speed at which we read."
+        },
+        {
+          "heading": "Planning in paragraphs",
+          "body": "Before writing an argument, list the point of each paragraph in order, then decide how each will link to the next. Five planned steps are better than one long rush."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "coherence",
+          "meaning": "the quality of holding together clearly"
+        },
+        {
+          "term": "crevasse",
+          "meaning": "a deep crack in ice"
+        },
+        {
+          "term": "ordeal",
+          "meaning": "a long and painful experience"
+        }
+      ],
+      "source": {
+        "title": "The Scree",
+        "type": "Literary non-fiction: retold expedition",
+        "attribution": "Original companion text written for this course",
+        "text": "By three in the afternoon the cloud had come down, and Elena Ruiz could no longer see the ridge she was climbing towards. She could only feel it, in the steepening ache of her legs.\n\nThat steepness was the warning, and she missed it. The path had ended some minutes before. What lay under her boots now was scree: loose stone, lying at the angle of a roof.\n\nIt went all at once. There was a sound like a sack being emptied, the slope moved, and she was travelling with it - on her back, feet first, fast.\n\nOne thought arrived, quite calmly: the drop. She had seen it from below that morning, a clean edge with nothing under it.\n\nShe rolled, drove the handle of her pole between two rocks and held on. The pole bent. The stones went on past her and over, and she listened to them fall for a long time before she heard them land.\n\nThen she began, on hands and knees, to go back up."
+      },
+      "questions": [
+        {
+          "q": "What happens to Elena Ruiz? Give four points in order.",
+          "marks": 4,
+          "guidance": [
+            "Cloud hides the ridge",
+            "She walks onto loose scree without realising",
+            "The slope slides and carries her down",
+            "She stops herself with her pole and climbs back"
+          ]
+        },
+        {
+          "q": "How does the writer help the reader to understand her experience?",
+          "marks": 8,
+          "guidance": [
+            "Paragraph links: 'steepening ache' picked up by 'That steepness'",
+            "Short paragraph: 'It went all at once.'",
+            "Simile: 'like a sack being emptied'",
+            "Dash and list: 'on her back, feet first, fast'",
+            "Colon introduces her single thought: 'the drop'",
+            "The long wait to hear the stones land shows the height",
+            "Final paragraph: plain, determined"
+          ]
+        },
+        {
+          "q": "Write an article for a sports magazine arguing that dangerous sports should, or should not, be encouraged for young people.",
+          "marks": 16,
+          "guidance": [
+            "A clear plan of linked paragraphs",
+            "Each paragraph makes one point",
+            "Links between paragraphs are signalled",
+            "Punctuation used for clarity and effect"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Explain the effect of the colon in 'One thought arrived, quite calmly: the drop.'",
+          "marks": 2,
+          "model": "The colon makes the reader pause and then delivers the thought in two words, which mirrors how suddenly and starkly it comes to her."
+        },
+        {
+          "q": "Write a first sentence for a new paragraph that links to this ending: '…and that is why the sport is growing.'",
+          "marks": 2,
+          "model": "That growth, however, has brought a new problem: beginners who climb before they have learned to fall."
+        }
+      ]
+    },
+    {
+      "id": "y10-9270-b10",
+      "title": "B10 All Points North: two places at once",
+      "summary": "Explore juxtaposition, imagery and interior monologue, then write a day in two places.",
+      "minutes": 50,
+      "book": {
+        "section": "Section B Literary non-fiction, Unit 10: All Points North by Simon Armitage",
+        "pages": "117-123",
+        "task": "Read the text on pages 117 to 123 of your Student Book and complete 'Before you read' and the Comprehension questions in your notebook. Then practise the same skills on the companion text here."
+      },
+      "objectives": [
+        "Explain how a writer sets two places side by side",
+        "Analyse unusual imagery",
+        "Write an interior monologue that moves between two settings"
+      ],
+      "notes": [
+        {
+          "heading": "Juxtaposition",
+          "body": "To juxtapose is to place two things side by side so that each sharpens the other. A writer may alternate between a far-off place and home, moving through one day in both."
+        },
+        {
+          "heading": "Interior monologue",
+          "body": "An interior monologue gives the thoughts running through the writer's head, in the present tense, with contractions and unfinished ideas, as if we were listening in."
+        },
+        {
+          "heading": "Fresh imagery",
+          "body": "An unusual image works when it is exact. Comparing something strange with something from ordinary life makes the reader see both freshly."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to juxtapose",
+          "meaning": "to place side by side for contrast"
+        },
+        {
+          "term": "monologue",
+          "meaning": "a long speech or stream of thought by one person"
+        },
+        {
+          "term": "mundane",
+          "meaning": "ordinary and unexciting"
+        }
+      ],
+      "source": {
+        "title": "Period Three, High Tide",
+        "type": "Literary non-fiction: interior monologue",
+        "attribution": "Original companion text written for this course",
+        "text": "8.50. Registration. The radiator's ticking like a bored finger and somebody's left a banana in the desk since, I'd guess, Easter.\n\n8.50. The tide's right out. The beach is a sheet of wet silver and I'm the first person ever to walk on it, apart from one dog.\n\n11.15. Period three. Quadratic equations. The x is hiding and nobody in this room cares where. The clock's hands are doing it on purpose.\n\n11.15. Rock pools. A crab the size of my thumbnail is defending its puddle against my finger, sideways, furious, a tiny boxer in a shell.\n\n3.30. The bell. Thirty chairs scrape back like a train braking.\n\n3.30. The sea's come all the way in without my noticing. It does that. It's taken my footprints, every one, and left the sand as blank as a new exercise book.\n\nMonday tomorrow. I'll check the desk for the banana."
+      },
+      "questions": [
+        {
+          "q": "What happens at school and at the beach at 11.15?",
+          "marks": 4,
+          "guidance": [
+            "School: period three, quadratic equations",
+            "Nobody is interested; time drags",
+            "Beach: the writer explores rock pools",
+            "A tiny crab defends its pool"
+          ]
+        },
+        {
+          "q": "How does the writer use imagery to help the reader picture the two places?",
+          "marks": 8,
+          "guidance": [
+            "Radiator 'ticking like a bored finger': restless boredom",
+            "Beach as 'a sheet of wet silver': bright, untouched",
+            "The crab as 'a tiny boxer in a shell': comic, vivid",
+            "Chairs 'like a train braking': noise and release",
+            "Sand 'as blank as a new exercise book': the two worlds meet in one image",
+            "Each image is drawn from ordinary life"
+          ]
+        },
+        {
+          "q": "Write an interior monologue that moves between a normal school day and a day in a place you love.",
+          "marks": 16,
+          "guidance": [
+            "The day divided into matching stages",
+            "Present tense and a thinking voice, with contractions",
+            "Clear contrast between the two places",
+            "Original images"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "What is the effect of repeating each time twice?",
+          "marks": 2,
+          "model": "It sets the two places exactly side by side, so that the dullness of one and the freedom of the other are measured against each other minute by minute."
+        },
+        {
+          "q": "Write the contracted forms used in the text for: the tide is; I would; it has.",
+          "marks": 3,
+          "model": "the tide's; I'd; it's"
+        }
+      ]
+    }
+  ]
+}

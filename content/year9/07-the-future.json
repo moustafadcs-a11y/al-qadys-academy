@@ -1,0 +1,152 @@
+{
+  "id": "y9-b7",
+  "title": "Student Book Unit 7: The future",
+  "description": "Ambitions, predictions and imagined worlds. Unit 7 starts on page 105 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b7-r",
+      "title": "Reading an imagined future",
+      "summary": "Analyse how a writer makes a future world believable through word choice and sentence structure.",
+      "minutes": 45,
+      "book": { "section": "Unit 7: The future", "pages": "105", "task": "Unit 7 starts on page 105. Read the texts about the future your teacher sets, then practise on the companion text below." },
+      "objectives": [
+        "Identify how a writer presents an imagined future",
+        "Examine descriptive word choices and sentence structures",
+        "Recognise passive forms and the use of ellipsis"
+      ],
+      "notes": [
+        { "heading": "Making the future ordinary", "body": "Good writing about the future treats strange things as normal. The narrator does not explain every invention; they simply use it. The reader works out the world from small, casual details." },
+        { "heading": "The passive", "body": "In a passive sentence the action matters more than who does it: 'The streets are cleaned at night.' Form: be + past participle. Writers use it for systems and rules, which can make a future world feel controlled and impersonal." },
+        { "heading": "Ellipsis", "body": "Three dots (...) show that something is left unsaid, that a voice trails off, or that the writer wants the reader to imagine what comes next. It is a useful way to end on a question or a threat." }
+      ],
+      "vocab": [
+        { "term": "passive", "meaning": "a verb form where the subject receives the action" },
+        { "term": "ellipsis", "meaning": "three dots showing that words are left out or a thought is unfinished" },
+        { "term": "to predict", "meaning": "to say what you think will happen" }
+      ],
+      "source": {
+        "title": "Tuesday, 2075",
+        "type": "Fiction: imagined future",
+        "attribution": "Original companion text written for this course",
+        "text": "The window woke me at six by turning itself from black to pale gold. Breakfast had already been chosen. It is always chosen, based on what my blood said in the night, and this morning my blood had said porridge.\n\nI was walked to school by the pavement. That is how my little sister describes it, and she is right: you step on, you stand still, and you are carried past the vertical farms, where lettuces are grown in towers forty floors high and have never touched soil.\n\nNobody in my class has seen a traffic jam. We were shown one last year in History. People sat alone in metal boxes, in rows, not moving, and nobody could explain to us why they had agreed to it.\n\nMy grandfather says the old days were better. He says you could get lost. I asked him what it felt like, and he looked out at the gold window for a long time.\n\n'It felt,' he said, 'like nobody was looking after you. It felt...'\n\nHe did not finish. But he was smiling."
+      },
+      "questions": [
+        {
+          "q": "Give four details that show how life in 2075 is different from life today.",
+          "marks": 4,
+          "guidance": [
+            "Windows change colour to wake you",
+            "Breakfast is chosen for you from your blood readings",
+            "Moving pavements carry people to school",
+            "Food is grown in forty-floor vertical farms without soil",
+            "There are no traffic jams; cars are taught in History"
+          ]
+        },
+        {
+          "q": "Find three passive verbs in the text. What impression of this future do they create?",
+          "marks": 6,
+          "guidance": [
+            "'had already been chosen' / 'is always chosen'",
+            "'I was walked to school'",
+            "'lettuces are grown' / 'We were shown'",
+            "The narrator is rarely the one acting: things are done for or to people",
+            "Suggests a comfortable but controlled life with little choice"
+          ]
+        },
+        {
+          "q": "What do you think the grandfather feels about the past? Explain how the ending, including the ellipsis, suggests this.",
+          "marks": 6,
+          "guidance": [
+            "He misses it: 'the old days were better'",
+            "Being lost meant freedom and independence as well as risk",
+            "'nobody was looking after you' sounds negative but he smiles",
+            "The ellipsis leaves the feeling unnamed, so the reader supplies it",
+            "The narrator cannot understand, which shows what has been lost"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite in the passive: (a) Robots clean the streets every night. (b) A computer chose my timetable.",
+          "marks": 4,
+          "model": "(a) The streets are cleaned every night (by robots). (b) My timetable was chosen by a computer."
+        },
+        {
+          "q": "How does the writer use the traffic jam to make the reader think about the present?",
+          "marks": 3,
+          "model": "Something normal to us is described as a strange historical fact. Phrases like 'metal boxes' and 'nobody could explain... why they had agreed to it' make the reader see their own world as odd."
+        }
+      ]
+    },
+    {
+      "id": "y9-b7-w",
+      "title": "Writing about the future",
+      "summary": "Write an essay of developed predictions using future forms, adverbs and subordinate clauses.",
+      "minutes": 55,
+      "book": { "section": "Unit 7: The future", "pages": "105", "task": "Use this lesson with the essay and 'ten years from now' writing tasks in Unit 7 (from page 105)." },
+      "objectives": [
+        "Use 'will' and 'going to' accurately",
+        "Develop predictions with reasons using subordinate clauses",
+        "Use adverbs and nouns ending in -ness to vary expression"
+      ],
+      "notes": [
+        { "heading": "'Will' and 'going to'", "body": "Use 'will' for predictions and things you believe: 'Cars will drive themselves.' Use 'going to' for plans already made and for predictions based on evidence you can see now: 'I am going to study medicine.' 'Look at those clouds: it is going to rain.'" },
+        { "heading": "Adverbs of time, place, manner and frequency", "body": "Adverbs tell us when (soon, eventually), where (everywhere, abroad), how (quickly, safely) and how often (rarely, always). They make predictions more exact: 'People will rarely visit shops.'" },
+        { "heading": "Building with clauses and -ness", "body": "Support each prediction with a subordinate clause: because, although, unless, when. Turn adjectives into nouns with -ness to sound more formal: happy, happiness; lonely, loneliness; aware, awareness." }
+      ],
+      "vocab": [
+        { "term": "prediction", "meaning": "a statement about what will happen" },
+        { "term": "subordinate clause", "meaning": "a clause that adds to a main clause and cannot stand alone" },
+        { "term": "eventually", "meaning": "in the end, after some time" }
+      ],
+      "source": {
+        "title": "My life ten years from now",
+        "type": "Model answer: essay",
+        "attribution": "Original companion text written for this course",
+        "text": "In ten years I will be twenty-four, and I am going to be an architect. I say 'going to' because the plan is already made: I have chosen my subjects, and I draw buildings on everything I own.\n\nThe world I work in will be different from today's. Because cities are growing so quickly, most new homes will be built upwards, not outwards. Architects will rarely draw by hand. Instead we will walk through our designs wearing headsets before a single brick is laid.\n\nAlthough technology will make my work faster, I do not think it will make it easier. People will always need buildings that give them happiness as well as shelter, and no machine understands loneliness or the calmness of a quiet room. That part of the job will still be mine.\n\nMy daily life will probably change too. I will live abroad for a while, unless my mother finds a way to stop me. Eventually, though, I am going to come home and design a school for my own town, one with enough windows."
+      },
+      "questions": [
+        {
+          "q": "Write an essay describing how you expect your daily life to be different ten years from now. Give reasons for your predictions.",
+          "marks": 20,
+          "guidance": [
+            "Clear paragraphs: yourself, your work or study, the wider world, a conclusion",
+            "'Will' for predictions and 'going to' for plans, used correctly",
+            "Each prediction supported with a reason",
+            "A range of adverbs and at least two subordinate clauses",
+            "Accurate spelling and punctuation"
+          ]
+        },
+        {
+          "q": "Find one example of 'will' and one of 'going to' in the model essay and explain why each form is used.",
+          "marks": 4,
+          "guidance": [
+            "'I am going to be an architect': a plan already made, as the writer explains",
+            "'most new homes will be built upwards': a prediction about the future",
+            "Explanation matches the rule for each form"
+          ]
+        },
+        {
+          "q": "Find three nouns ending in -ness and give the adjective each comes from. Then find three subordinating words.",
+          "marks": 6,
+          "guidance": [
+            "happiness (happy), loneliness (lonely), calmness (calm)",
+            "Subordinating words: because, although, unless, before"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Choose 'will' or 'going to': (a) I have bought the tickets: we ___ visit Rome in June. (b) I think robots ___ do most housework by 2050.",
+          "marks": 2,
+          "model": "(a) are going to (a plan already made) (b) will (a prediction)"
+        },
+        {
+          "q": "Add a subordinate clause to develop each prediction: (a) Fewer people will drive cars... (b) Schools will still need teachers...",
+          "marks": 4,
+          "model": "(a) Fewer people will drive cars because public transport will be faster and cheaper. (b) Schools will still need teachers, although many lessons will take place online."
+        }
+      ]
+    }
+  ]
+}

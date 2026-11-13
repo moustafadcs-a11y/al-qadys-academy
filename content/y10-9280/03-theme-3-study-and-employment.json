@@ -1,0 +1,400 @@
+{
+  "id": "y10-9280-t3",
+  "title": "Student Book Theme 3: Current and future study and employment",
+  "description": "Units 8 to 11, pages 124 to 193 of your Student Book: studies, school life, education after 16, and jobs and ambitions.",
+  "lessons": [
+    {
+      "id": "y10-9280-b8",
+      "title": "Unit 8 My studies: subjects, connectives and word building",
+      "summary": "Present information about school subjects clearly, build words with prefixes and suffixes, and link ideas.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 8: My studies",
+        "pages": "124-141",
+        "task": "Work through Unit 8 on pages 124 to 141 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Identify and present relevant information in different ways",
+        "Build vocabulary with prefixes and suffixes",
+        "Use connectives to link sentences and paragraphs",
+        "Talk about your studies"
+      ],
+      "notes": [
+        {
+          "heading": "Presenting information",
+          "body": "The same information can be shown as a list, a table, notes under headings or a short paragraph. Choose the form that makes it easiest for your reader."
+        },
+        {
+          "heading": "Prefixes and suffixes",
+          "body": "A prefix goes before a root and changes its meaning: un-, dis-, re-, mis- (unhelpful, disagree, rewrite). A suffix goes after and often changes the word class: -ful, -less, -ment, -tion (careful, careless, improvement)."
+        },
+        {
+          "heading": "Connectives",
+          "body": "Connectives link ideas. To add: also, in addition. To contrast: however, on the other hand. To give a reason or result: because, therefore. To order: firstly, finally."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "compulsory",
+          "meaning": "required; you must do it"
+        },
+        {
+          "term": "optional",
+          "meaning": "something you can choose to do"
+        },
+        {
+          "term": "timetable",
+          "meaning": "a plan showing when lessons happen"
+        },
+        {
+          "term": "to revise",
+          "meaning": "to study again before a test"
+        }
+      ],
+      "source": {
+        "title": "Why PE should stay on the timetable",
+        "type": "Non-fiction: newspaper article",
+        "attribution": "Original companion text written for this course",
+        "text": "Some schools are reducing physical education to make more time for exam subjects. This is a mistake.\n\nFirstly, exercise helps the brain. Students who are active for an hour a day concentrate better in lessons. In one school, maths results improved after PE was moved to the morning.\n\nIn addition, sport teaches skills that are difficult to learn at a desk: teamwork, patience and how to lose without giving up. Employers value these skills.\n\nHowever, some students dislike PE because they feel unfit or embarrassed. Schools should therefore offer a wider choice, such as dance, yoga or walking, so that nobody is left out.\n\nFinally, health matters for life. A student may forget the dates of a war, but an enjoyment of exercise can last for sixty years."
+      },
+      "questions": [
+        {
+          "q": "Find the four connectives that begin paragraphs or sentences and say what each one does.",
+          "marks": 4,
+          "guidance": [
+            "Firstly: introduces the first reason",
+            "In addition: adds another reason",
+            "However: introduces a contrast",
+            "Finally: introduces the last point (also 'therefore': result)"
+          ]
+        },
+        {
+          "q": "Present the writer's reasons for keeping PE as three short notes.",
+          "marks": 3,
+          "guidance": [
+            "Exercise improves concentration and results",
+            "Sport teaches teamwork, patience and resilience",
+            "Enjoying exercise keeps you healthy for life"
+          ]
+        },
+        {
+          "q": "Write about 110 words for your school newsletter: which subject should every student study, and why?",
+          "marks": 12,
+          "guidance": [
+            "A clear choice of subject",
+            "Two or three reasons in separate paragraphs",
+            "Connectives to link ideas",
+            "Accurate spelling of words with prefixes and suffixes"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add a prefix to make the opposite: helpful, agree, possible, understand.",
+          "marks": 4,
+          "model": "unhelpful, disagree, impossible, misunderstand"
+        },
+        {
+          "q": "Join with a suitable connective: 'I enjoy science. I find the equations difficult.'",
+          "marks": 1,
+          "model": "I enjoy science; however, I find the equations difficult."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b9",
+      "title": "Unit 9 Life at school: reviews, reports and accurate punctuation",
+      "summary": "Collect information from texts about school life, write a formal review or report and punctuate precisely.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 9: Life at school",
+        "pages": "142-159",
+        "task": "Work through Unit 9 on pages 142 to 159 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Identify, organise and present relevant information",
+        "Use brackets, dashes and commas for extra information",
+        "Spell common homophones and use apostrophes for missing letters",
+        "Plan and write a formal report"
+      ],
+      "notes": [
+        {
+          "heading": "Extra information",
+          "body": "Brackets, a pair of dashes or a pair of commas can mark off extra information in a sentence. The sentence must still make sense without it: 'Our school (which opened in 1990) has 800 students.'"
+        },
+        {
+          "heading": "Homophones and apostrophes",
+          "body": "Homophones sound the same but are spelt differently: there, their, they're; your, you're; to, too, two. An apostrophe shows a missing letter: do not becomes don't."
+        },
+        {
+          "heading": "A formal report",
+          "body": "A report is planned, not told in time order. Give it a title, an introduction saying what it is about, sections with subheadings, and a conclusion with recommendations. Use formal language."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "uniform",
+          "meaning": "the special clothes worn by all students at a school"
+        },
+        {
+          "term": "assembly",
+          "meaning": "a meeting of the whole school"
+        },
+        {
+          "term": "recommendation",
+          "meaning": "a suggestion about what should be done"
+        },
+        {
+          "term": "homophone",
+          "meaning": "a word that sounds the same as another but has a different spelling and meaning"
+        }
+      ],
+      "source": {
+        "title": "Report: the first week for new students",
+        "type": "Non-fiction: formal report",
+        "attribution": "Original companion text written for this course",
+        "text": "Introduction\nThis report describes how new students experienced their first week at Hillside School. It is based on a survey of 120 students in Year 7.\n\nWhat went well\nMost students (86 per cent) said that they felt welcome. The 'buddy' system, in which each new student is guided by an older one, was praised by almost everyone. Students also enjoyed the treasure hunt on the first afternoon.\n\nProblems\nMany students found the building confusing - particularly the science block - and a third arrived late to at least one lesson. Several said that the canteen queue was too long and that they did not have time to eat.\n\nRecommendations\nMaps should be given out before the first day. New students should be allowed to leave lessons five minutes early for lunch during their first week. The buddy system should continue."
+      },
+      "questions": [
+        {
+          "q": "How many students took part in the survey, and what percentage felt welcome?",
+          "marks": 2,
+          "guidance": [
+            "120",
+            "86 per cent"
+          ]
+        },
+        {
+          "q": "Organise the information: two things that went well, two problems, two recommendations.",
+          "marks": 6,
+          "guidance": [
+            "The buddy system",
+            "The treasure hunt",
+            "The building was confusing",
+            "The canteen queue was too long",
+            "Give out maps before the first day",
+            "Let new students go to lunch five minutes early"
+          ]
+        },
+        {
+          "q": "Write a formal report (about 120 words) for your head teacher on how break times could be improved.",
+          "marks": 12,
+          "guidance": [
+            "Title, introduction and subheadings",
+            "Findings organised by topic, not time",
+            "Formal language",
+            "Clear recommendations"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Choose the correct homophone: '(There / Their / They're) going to meet (there / their / they're) buddies over (there / their / they're).'",
+          "marks": 3,
+          "model": "They're going to meet their buddies over there."
+        },
+        {
+          "q": "Add brackets or dashes: 'The library which opens at eight is on the second floor.'",
+          "marks": 2,
+          "model": "The library (which opens at eight) is on the second floor."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b10",
+      "title": "Unit 10 Education post-16: inference and reported speech",
+      "summary": "Read between the lines of a blog, add detail with noun phrases and report what people say.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 10: Education post-16",
+        "pages": "160-177",
+        "task": "Work through Unit 10 on pages 160 to 177 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Draw inferences and recognise implicit meaning",
+        "Use noun phrases, synonyms and antonyms",
+        "Change direct speech into reported speech",
+        "Discuss plans after age 16"
+      ],
+      "notes": [
+        {
+          "heading": "Inference",
+          "body": "To infer is to work out something the writer suggests but does not state. Look for clues in what people do and how they describe things, then explain your idea with evidence."
+        },
+        {
+          "heading": "Noun phrases, synonyms and antonyms",
+          "body": "A noun phrase adds detail neatly: 'a small, noisy classroom at the end of the corridor'. Synonyms have similar meanings (difficult, challenging); antonyms have opposite meanings (familiar, strange)."
+        },
+        {
+          "heading": "Reported speech",
+          "body": "In reported speech the tense usually moves back and pronouns change: 'I miss my family' becomes She said that she missed her family. Questions lose their question order: He asked where I lived."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "culture shock",
+          "meaning": "the confusion you feel in a very different country or way of life"
+        },
+        {
+          "term": "apprenticeship",
+          "meaning": "paid work in which you learn a trade"
+        },
+        {
+          "term": "to infer",
+          "meaning": "to work out something that is not directly stated"
+        },
+        {
+          "term": "vocational",
+          "meaning": "connected with skills for a particular job"
+        }
+      ],
+      "source": {
+        "title": "Three weeks in",
+        "type": "Non-fiction: blog",
+        "attribution": "Original companion text written for this course",
+        "text": "I have been at college in Manchester for three weeks now, and my mother keeps asking if I am eating properly. I tell her yes. I do not mention that I have had toast for dinner four times.\n\nEverything here is slightly different. People queue for the bus in silence. They say 'sorry' when you step on their foot. The sky is the colour of a pencil.\n\nIn my first engineering class the tutor asked a question, and nobody answered. At home, ten hands would have gone up. I answered, and afterwards a girl called Priya said, 'You are brave.' I am still not sure whether it was a compliment.\n\nYesterday I found a shop that sells the bread my grandmother makes. I bought three loaves. I am not homesick, obviously. I simply like bread.\n\nPriya has invited me to her family's house on Sunday. I have said yes. I will bring bread."
+      },
+      "questions": [
+        {
+          "q": "What can you infer about how the writer is really feeling? Give two inferences with evidence.",
+          "marks": 4,
+          "guidance": [
+            "He is homesick, although he denies it: buys three loaves of his grandmother's bread",
+            "He is not looking after himself well: toast for dinner four times",
+            "He hides worries from his mother",
+            "He is beginning to settle: accepts Priya's invitation"
+          ]
+        },
+        {
+          "q": "What differences does the writer notice between home and Manchester? Give three.",
+          "marks": 3,
+          "guidance": [
+            "People queue in silence",
+            "People apologise when you step on them",
+            "Students do not answer questions in class"
+          ]
+        },
+        {
+          "q": "Write about 120 words: what would you like to do after the age of 16, and what might be difficult about it?",
+          "marks": 12,
+          "guidance": [
+            "Your plan explained clearly",
+            "Reasons for your choice",
+            "Possible difficulties and how you might manage",
+            "Varied vocabulary, including noun phrases"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Change to reported speech: (a) 'I am eating properly,' he said. (b) 'Where do you live?' she asked.",
+          "marks": 4,
+          "model": "(a) He said that he was eating properly. (b) She asked where I lived."
+        },
+        {
+          "q": "Give a synonym and an antonym for 'difficult'.",
+          "marks": 2,
+          "model": "Synonym: challenging (or hard). Antonym: easy (or simple)."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b11",
+      "title": "Unit 11 Jobs and ambitions: implied meaning and modal verbs",
+      "summary": "Recognise implied meaning in a biography and a careers talk, and use modal verbs and semicolons.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 11: Jobs, career choices and ambitions",
+        "pages": "178-193",
+        "task": "Work through Unit 11 on pages 178 to 193 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Recognise implicit meaning and a speaker's attitude",
+        "Use modal verbs for possibility, ability and advice",
+        "Use a semicolon between linked sentences",
+        "Talk about your ambitions"
+      ],
+      "notes": [
+        {
+          "heading": "Implied meaning and attitude",
+          "body": "Writers and speakers do not always say what they think. Notice word choice, what is repeated and what is left out. Ask: how does this person feel about the subject?"
+        },
+        {
+          "heading": "Modal verbs",
+          "body": "May and might show that something is possible. Can and could show ability. Should and ought to give advice. Must shows that something is necessary. 'You should apply early; places may be limited.'"
+        },
+        {
+          "heading": "Semicolons",
+          "body": "A semicolon joins two complete sentences that are closely linked in meaning: 'He had no money; he had plenty of ideas.' Do not use it before and or but."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "ambition",
+          "meaning": "something you want very much to achieve"
+        },
+        {
+          "term": "entrepreneur",
+          "meaning": "a person who starts a business"
+        },
+        {
+          "term": "qualification",
+          "meaning": "an exam pass or certificate that shows you can do something"
+        },
+        {
+          "term": "craftsperson",
+          "meaning": "someone skilled at making things by hand"
+        }
+      ],
+      "source": {
+        "title": "The woman who repaired radios",
+        "type": "Non-fiction: short biography",
+        "attribution": "Original companion text written for this course",
+        "text": "Salwa Naser left school at fourteen. Her teachers said that she asked too many questions, which she later described as 'the nicest thing anyone said about me'.\n\nShe found work sweeping the floor of a radio repair shop. In the evenings, when the owner had gone home, she opened the broken radios and studied them. After a year she could mend most of them faster than he could. He did not thank her; he doubled her wages.\n\nAt twenty-two she opened her own shop with borrowed money and one screwdriver. Banks refused to lend to her. 'They said a woman might find the work difficult,' she remembered. 'I had been doing it for eight years.'\n\nBy the time she retired, her company employed two hundred people and trained thirty apprentices a year. She never went back to school. She was, however, invited to open a new one, which bears her name."
+      },
+      "questions": [
+        {
+          "q": "What does Salwa's comment about 'the nicest thing anyone said about me' suggest about her character?",
+          "marks": 3,
+          "guidance": [
+            "She is proud of her curiosity",
+            "She does not mind criticism from authority",
+            "She has a sense of humour"
+          ]
+        },
+        {
+          "q": "What is implied about the banks' attitude, and how does Salwa show that they were wrong?",
+          "marks": 4,
+          "guidance": [
+            "They assumed a woman could not do technical work",
+            "Their excuse is quoted politely but ironically",
+            "'I had been doing it for eight years' proves her skill",
+            "Her later success: two hundred employees"
+          ]
+        },
+        {
+          "q": "Write about 130 words about the job you would like to do in the future and the skills you might need.",
+          "marks": 12,
+          "guidance": [
+            "The job and why it attracts you",
+            "Skills and qualifications needed",
+            "Modal verbs: may, might, should, must",
+            "At least one semicolon used correctly"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Complete with a suitable modal verb: 'You ___ have a degree to be a doctor. You ___ find the training long, but you ___ not give up.'",
+          "marks": 3,
+          "model": "You must have a degree to be a doctor. You may (might) find the training long, but you should not give up."
+        },
+        {
+          "q": "Join with a semicolon: 'She had one screwdriver. She had eight years of experience.'",
+          "marks": 1,
+          "model": "She had one screwdriver; she had eight years of experience."
+        }
+      ]
+    }
+  ]
+}

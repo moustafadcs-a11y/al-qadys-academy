@@ -1,0 +1,151 @@
+{
+  "id": "y9-b4",
+  "title": "Student Book Unit 4: Work",
+  "description": "Careers, first jobs and the working lives of others. Unit 4 starts on page 57 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b4-r",
+      "title": "Reading a job profile",
+      "summary": "Retrieve information about a career and write a concise summary.",
+      "minutes": 45,
+      "book": { "section": "Unit 4: Work", "pages": "57", "task": "Unit 4 starts on page 57. Read the career and work texts your teacher sets, then practise retrieving and summarising with the companion profile below." },
+      "objectives": [
+        "Retrieve key information about a career",
+        "Interpret colloquial expressions in context",
+        "Summarise a text concisely in your own words"
+      ],
+      "notes": [
+        { "heading": "What a job profile contains", "body": "A profile mixes facts (hours, training, tasks) with the worker's own words. Quotations bring the person to life, while the writer's sentences give the facts in the third person: 'she', 'he', 'they'." },
+        { "heading": "Colloquial expressions", "body": "Workers often use informal phrases: 'learn the ropes' (learn how to do a job), 'on your toes' (alert), 'not my cup of tea' (not something I like). Use the sentences around the phrase to work out the meaning." },
+        { "heading": "Writing a summary", "body": "Find the main points, cross out examples and repeated ideas, then write the points in your own words in a sensible order. Do not add opinions. A summary is always much shorter than the original." }
+      ],
+      "vocab": [
+        { "term": "shift", "meaning": "a fixed period of work, such as a night shift" },
+        { "term": "qualification", "meaning": "an exam result or certificate needed for a job" },
+        { "term": "concise", "meaning": "giving information in few words" }
+      ],
+      "source": {
+        "title": "On call: a day with a paramedic",
+        "type": "Non-fiction: job profile",
+        "attribution": "Original companion text written for this course",
+        "text": "Layla Nasser has been a paramedic for nine years. She works twelve-hour shifts, four days on and four days off, and half of those shifts are at night.\n\nA shift begins with checking the ambulance. Every piece of equipment must be in its place, because in an emergency there is no time to search. 'You have to be on your toes from the first minute,' she says. 'The radio can go at any moment.'\n\nOn an average day her crew answers eight calls. Some are serious road accidents. Many are elderly people who have fallen at home and are frightened. 'Half the job is medicine,' Layla says. 'The other half is holding someone's hand and talking about their grandchildren.'\n\nTo qualify, she studied for three years at university and then spent a year learning the ropes beside an experienced partner. She still trains for two weeks every year.\n\nThe hours are hard and she has missed more family dinners than she can count. Would she change jobs? 'Not a chance,' she says. 'Not many people go home knowing exactly why their day mattered.'"
+      },
+      "questions": [
+        {
+          "q": "Give five facts about Layla's job from the text.",
+          "marks": 5,
+          "guidance": [
+            "One mark each, for example: paramedic for nine years",
+            "Twelve-hour shifts, four days on and four off",
+            "Half her shifts are at night",
+            "About eight calls a day",
+            "Three years at university plus a year with a partner; trains two weeks a year"
+          ]
+        },
+        {
+          "q": "Explain what Layla means by 'on your toes', 'learning the ropes' and 'Not a chance'.",
+          "marks": 3,
+          "guidance": [
+            "'on your toes': alert and ready to act",
+            "'learning the ropes': learning how the job is done in practice",
+            "'Not a chance': definitely not"
+          ]
+        },
+        {
+          "q": "Summarise what the job of a paramedic involves and what it demands of a person. Use your own words and write no more than 60 words.",
+          "marks": 8,
+          "guidance": [
+            "Checking equipment and responding quickly to emergencies",
+            "Treating injuries and comforting frightened people",
+            "Long shifts, including nights",
+            "Years of training that continues",
+            "Sacrifices in family life, but rewarding",
+            "Own words, no quotations or opinions, within the word limit"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "According to Layla, what are the two halves of her job?",
+          "marks": 2,
+          "model": "Medical treatment, and comforting people by staying with them and talking to them."
+        },
+        {
+          "q": "Write three interview questions you would ask someone about their job. Make them open questions.",
+          "marks": 3,
+          "model": "What does a typical day involve? What is the most difficult part of your work? What advice would you give to someone who wants to do your job?"
+        }
+      ]
+    },
+    {
+      "id": "y9-b4-w",
+      "title": "A first day at work: diary and the third conditional",
+      "summary": "Write a diary entry and use the third conditional to imagine a different past.",
+      "minutes": 50,
+      "book": { "section": "Unit 4: Work", "pages": "57", "task": "Use this lesson with the diary, job profile and summary tasks in Unit 4 (from page 57)." },
+      "objectives": [
+        "Write a diary entry in a personal voice",
+        "Use transitional words to order events",
+        "Use the third conditional to imagine alternatives to past events"
+      ],
+      "notes": [
+        { "heading": "Diary features", "body": "A diary is written in the first person and the past tense, on the same day as the events. It includes feelings as well as facts, and the tone is informal because the writer is the only reader." },
+        { "heading": "Transitional words", "body": "Transitions guide the reader through time: first, then, after that, meanwhile, eventually, finally. Others show cause or contrast: as a result, however, even so." },
+        { "heading": "The third conditional", "body": "Use it to imagine a past that did not happen. Form: if + had + past participle, would have + past participle. 'If I had set an alarm, I would have arrived on time.' (I did not set one, and I was late.)" }
+      ],
+      "vocab": [
+        { "term": "transition", "meaning": "a word or phrase that links one idea to the next" },
+        { "term": "past participle", "meaning": "the verb form used after 'have': gone, seen, written" },
+        { "term": "apprentice", "meaning": "a person learning a job from a skilled worker" }
+      ],
+      "source": {
+        "title": "Monday: first day at the bakery",
+        "type": "Model answer: diary entry",
+        "attribution": "Original companion text written for this course",
+        "text": "Monday 3 July\n\nI survived. Only just.\n\nFirst, I arrived twenty minutes early and stood outside in the dark, because nobody had told me that the door is round the back. If I had asked yesterday, I would not have looked so foolish.\n\nThen Mr Karam gave me an apron that reached my ankles and showed me how to shape rolls. His took four seconds each. Mine took a minute and looked like small, sad hats. After that I carried trays to the oven. I dropped only one, but it was the big one.\n\nMeanwhile the shop had opened and the queue was out of the door. Eventually Mr Karam put me on the till, where I gave a man change for a note he had not given me. If he had not been honest, I would have lost the bakery ten pounds before breakfast.\n\nEven so, at the end Mr Karam handed me a warm loaf and said, 'Same time tomorrow.' I think that means I still have a job.\n\nMy feet hurt. My hands smell of bread. I am strangely happy."
+      },
+      "questions": [
+        {
+          "q": "Write a diary entry about your first day in a job or on work experience. It can be real or imagined.",
+          "marks": 20,
+          "guidance": [
+            "First person, past tense, dated",
+            "Events in order, linked with transitional words",
+            "Feelings as well as facts",
+            "At least one third conditional sentence",
+            "A personal, informal voice and accurate writing"
+          ]
+        },
+        {
+          "q": "Find the two third conditional sentences in the diary. For each, say what really happened.",
+          "marks": 4,
+          "guidance": [
+            "'If I had asked yesterday, I would not have looked so foolish': the writer did not ask and did look foolish",
+            "'If he had not been honest, I would have lost the bakery ten pounds': the man was honest, so no money was lost"
+          ]
+        },
+        {
+          "q": "List five transitional words or phrases from the diary and explain how they help the reader.",
+          "marks": 5,
+          "guidance": [
+            "First, Then, After that, Meanwhile, Eventually, Even so",
+            "They show the order of events",
+            "'Meanwhile' shows two things happening together; 'Even so' shows contrast"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Complete the third conditional sentences: (a) If I had revised more, ... (b) If she had missed the bus, ...",
+          "marks": 4,
+          "model": "(a) If I had revised more, I would have passed the test. (b) If she had missed the bus, she would have been late for the interview."
+        },
+        {
+          "q": "How does the writer use humour in the diary? Give two examples.",
+          "marks": 4,
+          "model": "The rolls 'looked like small, sad hats', a comic image of failure. 'I dropped only one, but it was the big one' pretends things went well before admitting the disaster."
+        }
+      ]
+    }
+  ]
+}

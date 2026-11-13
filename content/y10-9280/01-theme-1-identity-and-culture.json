@@ -1,0 +1,297 @@
+{
+  "id": "y10-9280-t1",
+  "title": "Student Book Theme 1: Identity and culture",
+  "description": "Units 1 to 3, pages 2 to 55 of your Student Book: family and friends, keeping in touch and free time.",
+  "lessons": [
+    {
+      "id": "y10-9280-b1",
+      "title": "Unit 1 All about me: family and friends",
+      "summary": "Talk and write about family and friends, skim and scan a text, and use the simple present and simple past.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 1: All about me",
+        "pages": "2-19",
+        "task": "Work through Unit 1 on pages 2 to 19 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Skim for the main idea and scan for a detail",
+        "Use family vocabulary accurately",
+        "Use verbs in the simple present and simple past",
+        "Give a short talk about a friend"
+      ],
+      "notes": [
+        {
+          "heading": "Skimming and scanning",
+          "body": "Skim a text quickly to get the general idea: read the title, the first lines and the last lines. Scan when you need one fact: move your eyes over the text looking only for a name, number or key word."
+        },
+        {
+          "heading": "Verbs and subjects",
+          "body": "Every sentence needs a verb, and the verb has a subject: the person or thing doing it. 'My sister plays chess.' The verb must agree with the subject: I play, she plays."
+        },
+        {
+          "heading": "Simple present and simple past",
+          "body": "Use the simple present for facts and habits: 'We live in Cairo.' Use the simple past for finished actions: 'We lived in Alexandria until 2020.' Many common verbs are irregular: go, went; have, had."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "generation",
+          "meaning": "all the people in a family of about the same age"
+        },
+        {
+          "term": "companion",
+          "meaning": "a person or animal that spends time with you"
+        },
+        {
+          "term": "sibling",
+          "meaning": "a brother or sister"
+        },
+        {
+          "term": "in-law",
+          "meaning": "a relative by marriage"
+        }
+      ],
+      "source": {
+        "title": "Three generations, one kitchen",
+        "type": "Non-fiction: magazine article",
+        "attribution": "Original companion text written for this course",
+        "text": "In many countries, grandparents, parents and children live in the same home. Fifteen-year-old Huda Mansour shares a flat in Amman with five other people: her parents, her two brothers and her grandmother.\n\n'People think it must be noisy,' she says. 'It is. But there is always somebody to talk to.'\n\nHer grandmother, Samira, is 74. She cooks lunch every day and helps Huda with Arabic poetry. In return, Huda taught her to send voice messages. 'Now she sends eleven a day,' Huda laughs.\n\nThere are difficulties. Huda shares a bedroom, and there is one bathroom for six people. Last year she wanted a room of her own. This year she changed her mind when her grandmother was ill for a month.\n\n'The flat was too quiet,' she says. 'I did not like it.'"
+      },
+      "questions": [
+        {
+          "q": "Scan the text. How old is Huda's grandmother, and how many people live in the flat?",
+          "marks": 2,
+          "guidance": [
+            "74",
+            "Six"
+          ]
+        },
+        {
+          "q": "Give two advantages and two disadvantages of Huda's home, according to the text.",
+          "marks": 4,
+          "guidance": [
+            "There is always somebody to talk to",
+            "Her grandmother cooks and helps with poetry",
+            "She shares a bedroom",
+            "One bathroom for six people"
+          ]
+        },
+        {
+          "q": "Write a short message (about 40 words) to a new pen friend, introducing your family.",
+          "marks": 8,
+          "guidance": [
+            "Who is in your family",
+            "One detail about each person mentioned",
+            "Simple present used correctly",
+            "A friendly opening and ending"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Put the verbs into the simple past: 'My uncle (come) to visit and we (have) lunch together.'",
+          "marks": 2,
+          "model": "My uncle came to visit and we had lunch together."
+        },
+        {
+          "q": "Write about 80 words describing a friend: how you met, what they are like and why you like them.",
+          "marks": 10,
+          "model": "I met my friend Layla four years ago at a swimming club. She is tall and has short, dark hair. She is very patient, and she always listens before she gives her opinion. Last year I failed an important test and felt terrible. Layla did not say much. She came to my house with a notebook, and we studied together every Saturday for a month. I like her because she is kind in a practical way."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b2",
+      "title": "Unit 2 Keeping in touch: social media, fact and opinion",
+      "summary": "Read about staying in contact, tell fact from opinion, and revise word classes and sentence forms.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 2: Keeping in touch",
+        "pages": "20-37",
+        "task": "Work through Unit 2 on pages 20 to 37 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Tell the difference between fact and opinion",
+        "Recognise the main word classes",
+        "Use statements, questions and commands",
+        "Discuss how you keep in touch"
+      ],
+      "notes": [
+        {
+          "heading": "Fact and opinion",
+          "body": "A fact can be checked: 'The app has two billion users.' An opinion is what someone thinks: 'It is the best app.' Opinion words include best, worst, should, boring and wonderful."
+        },
+        {
+          "heading": "Word classes",
+          "body": "Nouns name things (phone); verbs show actions or states (send, is); adjectives describe nouns (new); adverbs describe verbs (quickly); pronouns replace nouns (she, it)."
+        },
+        {
+          "heading": "Three sentence forms",
+          "body": "A statement gives information and ends with a full stop. A question asks and ends with a question mark. A command tells someone to do something and often starts with the verb: 'Call me tonight.'"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "social media",
+          "meaning": "websites and apps for sharing messages and pictures"
+        },
+        {
+          "term": "to keep in touch",
+          "meaning": "to stay in contact with someone"
+        },
+        {
+          "term": "device",
+          "meaning": "a piece of electronic equipment"
+        },
+        {
+          "term": "privacy",
+          "meaning": "the right to keep your life and information to yourself"
+        }
+      ],
+      "source": {
+        "title": "A letter a month",
+        "type": "Non-fiction: blog post",
+        "attribution": "Original companion text written for this course",
+        "text": "My cousin Salma moved to Canada two years ago. At first we sent messages every day. It was easy, and it was free. But after a few months our messages became very short: 'Hi', 'OK', a smiling face.\n\nThen Salma had an idea. She posted me a real letter. It took nine days to arrive. It had four pages, a photograph and a dry leaf from her garden.\n\nNow we write one letter a month. A stamp costs more than a message, and my handwriting is terrible. However, I think letters are better than messages. I read each one three or four times. Nobody reads a text message four times.\n\nWe still use our phones for quick news. But for important things, we use paper."
+      },
+      "questions": [
+        {
+          "q": "Find two facts and two opinions in the text.",
+          "marks": 4,
+          "guidance": [
+            "Fact: Salma moved to Canada two years ago",
+            "Fact: the letter took nine days to arrive",
+            "Opinion: letters are better than messages",
+            "Opinion: 'my handwriting is terrible'"
+          ]
+        },
+        {
+          "q": "Why did the cousins start writing letters? Answer in one or two sentences.",
+          "marks": 2,
+          "guidance": [
+            "Their messages had become very short",
+            "Salma sent a real letter and they enjoyed it"
+          ]
+        },
+        {
+          "q": "Write an email (about 60 words) to a friend who has moved away. Ask two questions and give one piece of news.",
+          "marks": 8,
+          "guidance": [
+            "A suitable greeting and ending",
+            "Two correctly formed questions",
+            "One piece of news",
+            "Friendly, informal tone"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Name the word class of each underlined word: 'She QUICKLY posted a LONG letter.'",
+          "marks": 2,
+          "model": "quickly: adverb; long: adjective"
+        },
+        {
+          "q": "Change this statement into a question and a command: 'You write to your cousin.'",
+          "marks": 2,
+          "model": "Question: Do you write to your cousin? Command: Write to your cousin."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-b3",
+      "title": "Unit 3 Free-time activities: sport, hobbies and pronouns",
+      "summary": "Select relevant detail from a text and a talk, and use personal, possessive and relative pronouns.",
+      "minutes": 50,
+      "book": {
+        "section": "Unit 3: Free-time activities",
+        "pages": "38-55",
+        "task": "Work through Unit 3 on pages 38 to 55 of your Student Book: the 'Time to think' and 'Time to talk' tasks, the reading texts and the grammar sections. Then practise all four skills here."
+      },
+      "objectives": [
+        "Select only the detail that a question asks for",
+        "Use I and me, and possessive pronouns, correctly",
+        "Join ideas with who, which and that",
+        "Describe a free-time activity"
+      ],
+      "notes": [
+        {
+          "heading": "Relevant detail",
+          "body": "Read the question first and underline its key words. Give only the information asked for. Extra detail, however true, does not earn marks and wastes time."
+        },
+        {
+          "heading": "I or me? My or mine?",
+          "body": "Use I as the subject (Sami and I played) and me as the object (He passed to Sami and me). My, your, her go before a noun (my racket); mine, yours, hers stand alone (it is mine)."
+        },
+        {
+          "heading": "Relative pronouns",
+          "body": "Who refers to people, which to things, and that to either: 'the coach who trains us', 'the match which we won'. They join two short sentences into one."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "spectator",
+          "meaning": "a person who watches a sport or event"
+        },
+        {
+          "term": "opponent",
+          "meaning": "the person or team you play against"
+        },
+        {
+          "term": "to take up",
+          "meaning": "to start a new hobby"
+        },
+        {
+          "term": "stamina",
+          "meaning": "the strength to keep going for a long time"
+        }
+      ],
+      "source": {
+        "title": "Table tennis saved my Saturdays",
+        "type": "Non-fiction: school magazine article",
+        "attribution": "Original companion text written for this course",
+        "text": "A year ago, my Saturdays were all the same. I woke up late, looked at my phone and felt bored by lunchtime.\n\nThen my neighbour, who is seventy-one, invited me to his table tennis club. I did not want to go. I thought it was a game for holidays, not a real sport.\n\nI was wrong. In my first match I lost 11-0 to a girl who was nine years old. She was very polite about it.\n\nNow I train twice a week. The club, which meets in a church hall, has members from eight to eighty. My stamina is better, and so is my concentration. My maths teacher noticed before I did.\n\nThe best thing is the people. On Saturdays my opponents are a dentist, two brothers and my neighbour, whose serve I still cannot return."
+      },
+      "questions": [
+        {
+          "q": "How often does the writer train, and where does the club meet?",
+          "marks": 2,
+          "guidance": [
+            "Twice a week",
+            "In a church hall"
+          ]
+        },
+        {
+          "q": "Which details show that the writer's first idea about table tennis was wrong? Give three.",
+          "marks": 3,
+          "guidance": [
+            "He thought it was not a real sport",
+            "He lost 11-0 to a nine-year-old",
+            "His stamina and concentration have improved"
+          ]
+        },
+        {
+          "q": "Write a paragraph (about 70 words) for your school magazine about an activity you enjoy in your free time.",
+          "marks": 10,
+          "guidance": [
+            "What the activity is and when you do it",
+            "How you started",
+            "Why you enjoy it",
+            "At least one relative pronoun"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Choose the correct word: (a) My friend and (I / me) play chess. (b) The coach chose Omar and (I / me). (c) This bat is (my / mine).",
+          "marks": 3,
+          "model": "(a) I (b) me (c) mine"
+        },
+        {
+          "q": "Join with who or which: 'I have a neighbour. He plays table tennis.'",
+          "marks": 1,
+          "model": "I have a neighbour who plays table tennis."
+        }
+      ]
+    }
+  ]
+}

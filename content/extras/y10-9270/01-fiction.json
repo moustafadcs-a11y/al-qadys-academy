@@ -1,0 +1,762 @@
+{
+  "y10-9270-a1": {
+    "check": [
+      {
+        "q": "Which detail is a clue that something will go wrong?",
+        "options": [
+          "Dan has not checked the brakes",
+          "The midges come out",
+          "The bike has twenty-one gears"
+        ]
+      },
+      {
+        "q": "Which word is a filler that makes the narrator sound spoken?",
+        "options": [
+          "like",
+          "steep",
+          "cousin",
+          "gate"
+        ]
+      },
+      {
+        "q": "Type the contracted form of 'he had'.",
+        "gap": [
+          "he'd"
+        ]
+      },
+      {
+        "q": "'Its' with no apostrophe means 'it is'.",
+        "tf": false,
+        "why": "'It's' means 'it is'; 'its' shows possession."
+      }
+    ],
+    "listening": {
+      "title": "Telling a friend what happened",
+      "text": "Zara: You will not believe what happened at the weekend. So I was looking after my aunt's dog, right? And she had said, do not let him off the lead near the canal.\nMina: And you let him off the lead.\nZara: Only for a minute! He looked so sad. Anyway, there were ducks.\nMina: Oh no.\nZara: He went straight in. And I couldn't just leave him, so I went in after him. In my new trainers.\nMina: What did your aunt say?\nZara: She hasn't seen the photos yet.",
+      "questions": [
+        {
+          "q": "Whose dog was Zara looking after?",
+          "options": [
+            "Her aunt's",
+            "Her neighbour's",
+            "Mina's"
+          ]
+        },
+        {
+          "q": "What warning had Zara been given?",
+          "options": [
+            "Not to let the dog off the lead near the canal",
+            "Not to feed the ducks",
+            "Not to wear new trainers"
+          ]
+        },
+        {
+          "q": "What did Zara do when the dog jumped in?",
+          "options": [
+            "She went in after him",
+            "She called her aunt",
+            "She took photos"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell a partner about a journey when something went wrong. Speak as you would to a friend.",
+      "points": [
+        "Who was with you and where you were going",
+        "One early sign that something would go wrong",
+        "What happened in the end"
+      ],
+      "starters": [
+        "So we were just…",
+        "I didn't really think about it, but…",
+        "And that's why…"
+      ]
+    }
+  },
+  "y10-9270-a2": {
+    "check": [
+      {
+        "q": "What kind of story is this?",
+        "options": [
+          "A ghost story",
+          "A crime story",
+          "A comedy"
+        ]
+      },
+      {
+        "q": "What used to be sold where the bread is now?",
+        "options": [
+          "Newspapers",
+          "Shoes",
+          "Flowers"
+        ]
+      },
+      {
+        "q": "Which clue comes last?",
+        "options": [
+          "He has no reflection",
+          "The door is painted white",
+          "The woman ignores him"
+        ]
+      },
+      {
+        "q": "A first-person narrator can tell us what every character is thinking.",
+        "tf": false,
+        "why": "A first-person narrator knows only his or her own thoughts."
+      }
+    ],
+    "listening": {
+      "title": "Radio book club: ghost stories",
+      "text": "Presenter: Why do we still enjoy ghost stories?\nGuest: Because the best ones are really about loss. The ghost is somebody who cannot let go of a place or a person.\nPresenter: What makes a good one?\nGuest: Patience. The writer gives you three or four small clues, a cold room, a dog that will not enter, and lets you do the frightening yourself.\nPresenter: And a bad one?\nGuest: A bad one explains everything on the last page. The reader should leave with one question still open.",
+      "questions": [
+        {
+          "q": "According to the guest, what are the best ghost stories really about?",
+          "options": [
+            "Loss",
+            "Revenge",
+            "Old houses"
+          ]
+        },
+        {
+          "q": "What does a good writer rely on?",
+          "options": [
+            "A few small clues and the reader's imagination",
+            "A long explanation",
+            "Plenty of violence"
+          ]
+        },
+        {
+          "q": "What is wrong with a bad ghost story?",
+          "options": [
+            "It explains everything at the end",
+            "It is too short",
+            "It has no ghost"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a place you knew well when you were younger and say how it has changed.",
+      "points": [
+        "What the place was like then",
+        "Two things that are different now",
+        "How the change makes you feel"
+      ],
+      "starters": [
+        "I used to…",
+        "The first thing I noticed was…",
+        "It felt as if…"
+      ]
+    }
+  },
+  "y10-9270-a3": {
+    "check": [
+      {
+        "q": "Which verb shows Mr Castell's temper?",
+        "options": [
+          "snapped",
+          "replied",
+          "said"
+        ]
+      },
+      {
+        "q": "Why does Joseph mention that the garage asked his name?",
+        "options": [
+          "Mr Castell has never shown interest in him as a person",
+          "He has forgotten his own name",
+          "The garage needs it for his wages"
+        ]
+      },
+      {
+        "q": "Which line is punctuated correctly?",
+        "options": [
+          "'Well?' said Mr Castell.",
+          "'Well'? said Mr Castell.",
+          "'Well? said Mr Castell.'"
+        ]
+      },
+      {
+        "q": "A new speaker needs a new line.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Asking for a day off",
+      "text": "Manager: You wanted to see me, Leila.\nLeila: Yes. I would like Saturday off, please. It is my brother's graduation.\nManager: Saturday is our busiest day.\nLeila: I know. I have asked Hassan, and he has agreed to cover my shift.\nManager: You have organised it already?\nLeila: I thought it would be easier for you.\nManager: Hm. Fine. But I want you here early on Sunday.\nLeila: Of course. Thank you.",
+      "questions": [
+        {
+          "q": "Why does Leila want Saturday off?",
+          "options": [
+            "Her brother's graduation",
+            "A doctor's appointment",
+            "A holiday"
+          ]
+        },
+        {
+          "q": "Who will cover her shift?",
+          "options": [
+            "Hassan",
+            "The manager",
+            "Nobody"
+          ]
+        },
+        {
+          "q": "What does the manager ask in return?",
+          "options": [
+            "That she comes early on Sunday",
+            "That she works two Saturdays",
+            "That she finds another job"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "With a partner, act out a conversation in which one person gives the other some difficult news.",
+      "points": [
+        "Decide who the two people are",
+        "Show feelings through the words chosen, not by naming them",
+        "End with a line that changes the mood"
+      ],
+      "starters": [
+        "I have come to tell you…",
+        "After everything I have…",
+        "Perhaps, but…"
+      ]
+    }
+  },
+  "y10-9270-a4": {
+    "check": [
+      {
+        "q": "What is the first sign that something is wrong?",
+        "options": [
+          "The ticking stops",
+          "A book falls",
+          "The lamp goes out"
+        ]
+      },
+      {
+        "q": "'Not all the lamps. Just that one.' What is the effect of these fragments?",
+        "options": [
+          "They slow the reader down on a disturbing detail",
+          "They show Hana is bored",
+          "They describe the room fully"
+        ]
+      },
+      {
+        "q": "Which word makes the falling book more sinister?",
+        "options": [
+          "softly",
+          "single",
+          "carpet"
+        ]
+      },
+      {
+        "q": "Type the name of the punctuation mark made of three dots.",
+        "gap": [
+          "ellipsis"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "How to tell a frightening story",
+      "text": "The secret of telling a frightening story aloud is silence. Begin in an ordinary voice, with ordinary details: a kitchen, a kettle, a wet Tuesday. Your listeners must feel safe first. Then slow down. Lower your voice so that they have to lean towards you. Stop in the middle of a sentence and look at the door. Never describe the monster; describe the sound it makes on the stairs. And finish early. The story should end one moment before your audience wants it to.",
+      "questions": [
+        {
+          "q": "How should a storyteller begin?",
+          "options": [
+            "In an ordinary voice with ordinary details",
+            "With a scream",
+            "By describing the monster"
+          ]
+        },
+        {
+          "q": "Why lower your voice?",
+          "options": [
+            "So that listeners lean in",
+            "So that nobody else hears",
+            "To save energy"
+          ]
+        },
+        {
+          "q": "What should you describe instead of the monster?",
+          "options": [
+            "The sound it makes",
+            "Its face",
+            "Its name"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell a short suspense story aloud. Use pauses and a quiet voice to build tension.",
+      "points": [
+        "Start with a calm, familiar setting",
+        "Change one small thing",
+        "Stop before you explain everything"
+      ],
+      "starters": [
+        "It was an ordinary…",
+        "Then the… stopped.",
+        "She was almost certain that…"
+      ]
+    }
+  },
+  "y10-9270-a5": {
+    "check": [
+      {
+        "q": "Whose thoughts does the reader share?",
+        "options": [
+          "Only the man's",
+          "Only the woman's",
+          "Both characters'"
+        ]
+      },
+      {
+        "q": "What does the woman do with the photograph?",
+        "options": [
+          "Puts it in her pocket",
+          "Puts it on the table",
+          "Throws it away"
+        ]
+      },
+      {
+        "q": "Why does he begin with the glass?",
+        "options": [
+          "It is a task he can manage",
+          "She tells him to",
+          "It is the most valuable thing"
+        ]
+      },
+      {
+        "q": "The story is written in the first person.",
+        "tf": false,
+        "why": "It is third person ('he'), limited to the man's viewpoint."
+      }
+    ],
+    "listening": {
+      "title": "Two accounts of one evening",
+      "text": "Father: We had a lovely dinner on Friday. I cooked. Everybody talked, and Sami even helped to wash up.\nSami: Friday dinner was awful. Dad burned the rice, and then he asked about my exam results in front of Grandma. I washed up so that I could leave the table.\nFather: I think he is finally growing up.\nSami: I think he has no idea.",
+      "questions": [
+        {
+          "q": "Who cooked the dinner?",
+          "options": [
+            "The father",
+            "Sami",
+            "Grandma"
+          ]
+        },
+        {
+          "q": "Why did Sami wash up?",
+          "options": [
+            "To get away from the table",
+            "Because he enjoys it",
+            "Because Grandma asked"
+          ]
+        },
+        {
+          "q": "What does the pair of accounts show?",
+          "options": [
+            "The same event can be experienced very differently",
+            "Sami is lying",
+            "The dinner never happened"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a family event twice: first as you saw it, then as another person there might have seen it.",
+      "points": [
+        "Keep the events the same",
+        "Change what each speaker notices",
+        "Change the tone of voice"
+      ],
+      "starters": [
+        "From where I sat…",
+        "What she probably saw was…",
+        "Neither of us said…"
+      ]
+    }
+  },
+  "y10-9270-a6": {
+    "check": [
+      {
+        "q": "What costume is the narrator wearing?",
+        "options": [
+          "A lion",
+          "A bear",
+          "A clown"
+        ]
+      },
+      {
+        "q": "'A wild notion seized me.' What does 'notion' mean?",
+        "options": [
+          "idea",
+          "animal",
+          "noise"
+        ]
+      },
+      {
+        "q": "Why can nobody hear him?",
+        "options": [
+          "The costume muffles his voice",
+          "He has lost his voice",
+          "The crowd is silent"
+        ]
+      },
+      {
+        "q": "Type the joining word: 'I danced, badly, ___ the Year 7s cheered.'",
+        "gap": [
+          "and"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Words that have changed",
+      "text": "Language changes slowly, like a coastline. Four hundred years ago, 'nice' meant foolish and 'silly' meant blessed. A 'wireless' was a radio to your great-grandparents; to you it describes headphones. When you meet a strange old word in a novel, do not stop reading. Look at the words around it. If a character 'hastens' to the door before the bell stops ringing, you can guess that he hurries. The sentence will usually tell you what the dictionary would.",
+      "questions": [
+        {
+          "q": "What did 'nice' mean four hundred years ago?",
+          "options": [
+            "Foolish",
+            "Blessed",
+            "Pleasant"
+          ]
+        },
+        {
+          "q": "What did 'wireless' mean to an older generation?",
+          "options": [
+            "A radio",
+            "Headphones",
+            "A telephone"
+          ]
+        },
+        {
+          "q": "What should you do when you meet a strange old word?",
+          "options": [
+            "Use the words around it to guess the meaning",
+            "Stop reading",
+            "Skip the chapter"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "If you could be invisible for one day, what would you do? Would it be as good as it sounds?",
+      "points": [
+        "Two things you would do",
+        "One problem you had not expected",
+        "Your conclusion"
+      ],
+      "starters": [
+        "The first thing I would do is…",
+        "I had not thought about…",
+        "On reflection, …"
+      ]
+    }
+  },
+  "y10-9270-a7": {
+    "check": [
+      {
+        "q": "'The pond… had been a white lid' is…",
+        "options": [
+          "a metaphor",
+          "a simile",
+          "a fact"
+        ]
+      },
+      {
+        "q": "What happened when the brother threw a stone?",
+        "options": [
+          "It went through the ice",
+          "It skipped across",
+          "It bounced back"
+        ]
+      },
+      {
+        "q": "Which verb gives the roof a voice?",
+        "options": [
+          "sighing",
+          "sliding",
+          "passing"
+        ]
+      },
+      {
+        "q": "A simile uses 'like' or 'as'.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Sounds of a morning",
+      "text": "Listen to my street at six in the morning. First, a single blackbird, loud as a car alarm. Then the milk van, humming to itself, and the bottles chattering in their crates. A gate squeaks. A kettle begins to grumble behind an open window. At half past six the first bus arrives and sighs at the stop, and after that the sounds are too many to count. The street is no longer waking up. It is awake.",
+      "questions": [
+        {
+          "q": "What is the first sound?",
+          "options": [
+            "A blackbird",
+            "A bus",
+            "A kettle"
+          ]
+        },
+        {
+          "q": "'The bottles chattering' is an example of…",
+          "options": [
+            "personification",
+            "a fact",
+            "rhyme"
+          ]
+        },
+        {
+          "q": "What happens at half past six?",
+          "options": [
+            "The first bus arrives",
+            "The milk van leaves",
+            "The blackbird stops"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe the sounds of your home or street at a particular time of day.",
+      "points": [
+        "Three or four different sounds",
+        "A precise verb for each sound",
+        "One simile or metaphor"
+      ],
+      "starters": [
+        "The first thing you hear is…",
+        "It sounds like…",
+        "After that…"
+      ]
+    }
+  },
+  "y10-9270-a8": {
+    "check": [
+      {
+        "q": "How long has Mr Okoro stayed in his room?",
+        "options": [
+          "Six years",
+          "Ninety-one days",
+          "Forty years"
+        ]
+      },
+      {
+        "q": "What does the simile 'as smooth as the inside of an egg' suggest?",
+        "options": [
+          "He is protected but shut off from the world",
+          "The room is small and dirty",
+          "He keeps chickens"
+        ]
+      },
+      {
+        "q": "Why does his daughter say the screen is not the same?",
+        "options": [
+          "He cannot smell the garden",
+          "The picture is too dark",
+          "The children are not in it"
+        ]
+      },
+      {
+        "q": "A dash can add an afterthought at the end of a sentence.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Predictions from 1900",
+      "text": "In 1900 an American magazine asked experts to describe the year 2000. Some guesses were remarkably good. They predicted that photographs would be sent across the world in an instant, and that people would buy ready-cooked meals. Others were less successful. The experts expected the letters C, X and Q to vanish from the alphabet, and they believed that mosquitoes and flies would be extinct. The lesson is simple: it is easier to predict machines than to predict people.",
+      "questions": [
+        {
+          "q": "What did the magazine ask experts to describe?",
+          "options": [
+            "The year 2000",
+            "The year 1900",
+            "The alphabet"
+          ]
+        },
+        {
+          "q": "Which prediction was correct?",
+          "options": [
+            "Photographs sent instantly across the world",
+            "Flies becoming extinct",
+            "Three letters disappearing"
+          ]
+        },
+        {
+          "q": "What is the speaker's lesson?",
+          "options": [
+            "Machines are easier to predict than people",
+            "Experts are always wrong",
+            "Magazines should avoid the future"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Which of today's technologies will people still be using in a hundred years? Explain your view.",
+      "points": [
+        "One technology that will survive",
+        "One that will disappear",
+        "A reason for each"
+      ],
+      "starters": [
+        "I am fairly certain that…",
+        "It is unlikely that…",
+        "The reason is…"
+      ]
+    }
+  },
+  "y10-9270-a9": {
+    "check": [
+      {
+        "q": "Who takes the window table before ten?",
+        "options": [
+          "The retired fishermen",
+          "The tourists",
+          "The council"
+        ]
+      },
+      {
+        "q": "Which sentence uses a semicolon correctly?",
+        "options": [
+          "The tide was out; the boats lay on the mud.",
+          "The tide; was out.",
+          "Because the tide was out; we walked."
+        ]
+      },
+      {
+        "q": "How are tourists treated?",
+        "options": [
+          "With kindness but no respect",
+          "With anger",
+          "They are ignored"
+        ]
+      },
+      {
+        "q": "'Esprit de corps' comes from which language?",
+        "options": [
+          "French",
+          "Latin",
+          "German"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Rules nobody wrote down",
+      "text": "Every school has rules that appear in no handbook. At mine, the back seat of the bus belonged to Year 11; everybody knew it, and nobody had ever been told. You did not walk across the grass in front of the office. You did not sit in Mr Ali's chair in the library, even though Mr Ali had retired before any of us arrived. Break these rules and nothing happened. Nothing needed to. Forty faces turned towards you, and that was enough.",
+      "questions": [
+        {
+          "q": "Who sat on the back seat of the bus?",
+          "options": [
+            "Year 11",
+            "The teachers",
+            "Year 7"
+          ]
+        },
+        {
+          "q": "Why was Mr Ali's chair unusual?",
+          "options": [
+            "He had retired long ago, but nobody sat in it",
+            "It was broken",
+            "It was in the office"
+          ]
+        },
+        {
+          "q": "What happened if you broke an unwritten rule?",
+          "options": [
+            "Everyone looked at you",
+            "You were given a detention",
+            "You were sent home"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe the unwritten rules of a group you belong to.",
+      "points": [
+        "Who the group is",
+        "Two or three rules nobody has written down",
+        "What happens if someone breaks one"
+      ],
+      "starters": [
+        "In our…, nobody ever…",
+        "It is understood that…",
+        "If you forget, …"
+      ]
+    }
+  },
+  "y10-9270-a10": {
+    "check": [
+      {
+        "q": "What else was in the lorry?",
+        "options": [
+          "Forty hens",
+          "School desks",
+          "His mother"
+        ]
+      },
+      {
+        "q": "What does the narrator mistake for rain?",
+        "options": [
+          "The river on its stones",
+          "The roof cooling",
+          "The hens"
+        ]
+      },
+      {
+        "q": "What does 'I thanked him rather shortly' suggest?",
+        "options": [
+          "He is disappointed and a little rude",
+          "He is very tired",
+          "He is grateful"
+        ]
+      },
+      {
+        "q": "A sentence should still make sense if the words in brackets are removed.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Voicemail from a new job",
+      "text": "Hello, Mum, it is me. I have arrived. The flat is (how can I put this?) smaller than the photographs. There is a bed, a kettle and a window that looks at a wall. The landlord says the heating works on Tuesdays. My first shift is tomorrow at seven, and I have already found the bus stop, which is the good news. Do not worry. I have eaten. It was a sandwich. I will ring on Sunday. Tell Dad the suitcase handle broke at the station, exactly as he said it would.",
+      "questions": [
+        {
+          "q": "What does the window look at?",
+          "options": [
+            "A wall",
+            "The sea",
+            "The bus stop"
+          ]
+        },
+        {
+          "q": "When does the heating work?",
+          "options": [
+            "On Tuesdays",
+            "Every evening",
+            "Never"
+          ]
+        },
+        {
+          "q": "What happened to the suitcase?",
+          "options": [
+            "The handle broke",
+            "It was lost",
+            "It was stolen"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe your first evening in a new place, real or imagined.",
+      "points": [
+        "How you arrived",
+        "What surprised or disappointed you",
+        "What you told other people about it"
+      ],
+      "starters": [
+        "I arrived at…",
+        "I had been promised…",
+        "I told them it was…"
+      ]
+    }
+  }
+}

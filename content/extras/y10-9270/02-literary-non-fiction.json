@@ -1,0 +1,764 @@
+{
+  "y10-9270-b1": {
+    "check": [
+      {
+        "q": "When did the ferry finally arrive?",
+        "options": [
+          "At nine",
+          "At six",
+          "At eight"
+        ]
+      },
+      {
+        "q": "Which word marks the turning point?",
+        "options": [
+          "Then",
+          "Nobody",
+          "Within"
+        ]
+      },
+      {
+        "q": "What did the boy use as a drum?",
+        "options": [
+          "A plastic bucket",
+          "A suitcase",
+          "The bollard"
+        ]
+      },
+      {
+        "q": "The writer says the crowd was angry from the start.",
+        "tf": false,
+        "why": "'Nobody was angry yet. We were something worse: polite.'"
+      }
+    ],
+    "listening": {
+      "title": "Delayed at the airport",
+      "text": "Announcer: Passengers for flight 208 to Amman, we regret that your flight is delayed by three hours.\nPassenger: Three hours! Is there any reason?\nAssistant: A technical check, sir. We are handing out meal vouchers at gate twelve.\nPassenger: And my connection?\nAssistant: We have already rebooked you on the evening flight. Your bags will follow automatically.\nPassenger: Oh. Well. That is rather efficient. Thank you.\nAssistant: Gate twelve for the vouchers, sir. The soup is good.",
+      "questions": [
+        {
+          "q": "How long is the delay?",
+          "options": [
+            "Three hours",
+            "Two hours",
+            "Twelve hours"
+          ]
+        },
+        {
+          "q": "Where are meal vouchers handed out?",
+          "options": [
+            "At gate twelve",
+            "At the check-in desk",
+            "On the plane"
+          ]
+        },
+        {
+          "q": "How does the passenger's mood change?",
+          "options": [
+            "From annoyed to grateful",
+            "From calm to angry",
+            "It does not change"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a time when the mood of a group of people suddenly changed.",
+      "points": [
+        "Where you were and what the mood was",
+        "What caused the change",
+        "How people behaved afterwards"
+      ],
+      "starters": [
+        "At first, everybody was…",
+        "Then, without warning, …",
+        "By the end, …"
+      ]
+    }
+  },
+  "y10-9270-b2": {
+    "check": [
+      {
+        "q": "At about what age did a scribe begin?",
+        "options": [
+          "Twelve",
+          "Twenty",
+          "Forty"
+        ]
+      },
+      {
+        "q": "Which phrase shows the writer is speculating?",
+        "options": [
+          "it is likely that",
+          "wrote one",
+          "four pages a day"
+        ]
+      },
+      {
+        "q": "How do we know that scribes complained?",
+        "options": [
+          "They wrote notes in the margins",
+          "Their diaries survive",
+          "Their masters recorded it"
+        ]
+      },
+      {
+        "q": "Type the word: a careful writer is described as ___.",
+        "gap": [
+          "meticulous"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Museum talk: an unknown potter",
+      "text": "This bowl was made about nine hundred years ago, and we do not know who made it. We can, however, make some good guesses. The potter was probably left-handed, because the brush strokes run the wrong way. He, or she, almost certainly worked in a large workshop, since the clay matches forty other pieces in this room. And look closely at the base. There is a thumbprint. It is small, so it may have belonged to a child. Somebody's apprentice picked up this bowl before it was dry.",
+      "questions": [
+        {
+          "q": "How old is the bowl?",
+          "options": [
+            "About nine hundred years",
+            "About ninety years",
+            "About nine thousand years"
+          ]
+        },
+        {
+          "q": "Why does the speaker think the potter was left-handed?",
+          "options": [
+            "The brush strokes run the wrong way",
+            "The bowl leans to the left",
+            "It is written on the base"
+          ]
+        },
+        {
+          "q": "What is on the base?",
+          "options": [
+            "A small thumbprint",
+            "A signature",
+            "A date"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Choose a person from history about whom little is known. Speculate about what an ordinary day was like for them.",
+      "points": [
+        "Who the person is and what is known",
+        "Three careful guesses",
+        "Words such as probably, may have, must have"
+      ],
+      "starters": [
+        "We know that…",
+        "He would probably have…",
+        "It is likely that…"
+      ]
+    }
+  },
+  "y10-9270-b3": {
+    "check": [
+      {
+        "q": "What had the sister borrowed?",
+        "options": [
+          "A charger",
+          "A coat",
+          "A diary"
+        ]
+      },
+      {
+        "q": "Which phrase shows possession by more than one person?",
+        "options": [
+          "her friends' opinions",
+          "my sister's charger",
+          "it's working"
+        ]
+      },
+      {
+        "q": "Why has the writer not given her the biscuits?",
+        "options": [
+          "It would mean having to say sorry",
+          "They have been eaten",
+          "She does not like them"
+        ]
+      },
+      {
+        "q": "The writer is proud of winning the argument.",
+        "tf": false,
+        "why": "The victory is examined like a suspect coin: it feels worthless."
+      }
+    ],
+    "listening": {
+      "title": "Why keep a diary?",
+      "text": "People think a diary is for remembering events. It is really for catching yourself out. Last year I wrote, in February, that I would never speak to my friend Karim again. In March I wrote that Karim was the only person who understood me. The diary did not comment. It simply kept both pages. That is its use. Your memory is a kind lawyer, always arguing your side. Your diary is a witness, and it does not care who wins.",
+      "questions": [
+        {
+          "q": "According to the speaker, what is a diary really for?",
+          "options": [
+            "Catching yourself out",
+            "Remembering dates",
+            "Practising handwriting"
+          ]
+        },
+        {
+          "q": "What did the speaker write about Karim in March?",
+          "options": [
+            "That he was the only person who understood",
+            "That they would never speak again",
+            "Nothing at all"
+          ]
+        },
+        {
+          "q": "What is a diary compared to?",
+          "options": [
+            "A witness",
+            "A lawyer",
+            "A judge"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Talk about an argument you later saw differently. What had you got wrong?",
+      "points": [
+        "What the argument was about",
+        "What you said or did",
+        "How you see it now"
+      ],
+      "starters": [
+        "At the time I was sure that…",
+        "What I actually said was…",
+        "Looking back, …"
+      ]
+    }
+  },
+  "y10-9270-b4": {
+    "check": [
+      {
+        "q": "How old was the speaker?",
+        "options": [
+          "Nineteen",
+          "Forty",
+          "Eleven"
+        ]
+      },
+      {
+        "q": "What did she go back for?",
+        "options": [
+          "Mr Price's false teeth",
+          "A mattress",
+          "Her shoes"
+        ]
+      },
+      {
+        "q": "Which is a feature of a spoken account?",
+        "options": [
+          "Short fragments such as 'Forty patients.'",
+          "Long formal sentences",
+          "Subheadings"
+        ]
+      },
+      {
+        "q": "Any patients died in the flood.",
+        "tf": false,
+        "why": "'We lost nobody.'"
+      }
+    ],
+    "listening": {
+      "title": "Recording memories",
+      "text": "If you want to record an older relative's memories, begin with an object. Do not ask, 'What was your childhood like?' Nobody can answer that. Ask, 'Whose watch is this?' Keep your phone out of sight once it is recording. Let silences last; the best stories arrive after a pause. Do not correct dates. And when they say, 'Oh, you do not want to hear about that,' they are about to tell you the most important thing they know.",
+      "questions": [
+        {
+          "q": "How should you begin?",
+          "options": [
+            "With an object",
+            "With a list of dates",
+            "With a general question"
+          ]
+        },
+        {
+          "q": "What should you do during a silence?",
+          "options": [
+            "Let it last",
+            "Ask another question quickly",
+            "Stop the recording"
+          ]
+        },
+        {
+          "q": "What does 'you do not want to hear about that' usually mean?",
+          "options": [
+            "An important story is coming",
+            "The person is tired",
+            "The interview is over"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Retell a story an older relative has told you, in the way they tell it.",
+      "points": [
+        "When and where it happened",
+        "The detail they always include",
+        "What the story shows about them"
+      ],
+      "starters": [
+        "This was in…",
+        "And do you know, …",
+        "What I notice about the story is…"
+      ]
+    }
+  },
+  "y10-9270-b5": {
+    "check": [
+      {
+        "q": "What is the owl compared to as she sits on the beam?",
+        "options": [
+          "A vase",
+          "A ghost",
+          "A ladder"
+        ]
+      },
+      {
+        "q": "Which technique is used in 'turned, and turned further, and went on turning'?",
+        "options": [
+          "Repetition",
+          "Simile",
+          "Contrast"
+        ]
+      },
+      {
+        "q": "How does the owl leave the beam?",
+        "options": [
+          "She lets go and glides",
+          "She flaps loudly",
+          "She climbs down"
+        ]
+      },
+      {
+        "q": "The writer hears the owl's wings as she passes.",
+        "tf": false,
+        "why": "She flies 'without a sound'."
+      }
+    ],
+    "listening": {
+      "title": "Wildlife guide: watching a heron",
+      "text": "If you want to watch a heron, you must become boring. Sit down. Stop looking at your phone. The heron stands in the shallows like an old man waiting for a bus, grey coat, hunched shoulders, and you will think it is asleep. It is not. It is counting. When a fish comes within reach, the neck unfolds faster than you can blink. One stab; one swallow. Then the old man is back at his bus stop, as though nothing had happened at all.",
+      "questions": [
+        {
+          "q": "What must you do to watch a heron?",
+          "options": [
+            "Sit still and be patient",
+            "Walk towards it",
+            "Make a noise"
+          ]
+        },
+        {
+          "q": "What is the standing heron compared to?",
+          "options": [
+            "An old man waiting for a bus",
+            "A sleeping child",
+            "A fisherman's rod"
+          ]
+        },
+        {
+          "q": "What contrast does the speaker describe?",
+          "options": [
+            "Long stillness, then a very fast strike",
+            "Loud calls, then silence",
+            "Flying high, then low"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe an animal you have watched closely. Help your listener to see how it moves.",
+      "points": [
+        "What it looks like when still",
+        "How it moves, with exact verbs",
+        "One comparison"
+      ],
+      "starters": [
+        "At first it seems…",
+        "Then, quite suddenly, …",
+        "It moved like…"
+      ]
+    }
+  },
+  "y10-9270-b6": {
+    "check": [
+      {
+        "q": "Why did the grandparents meet?",
+        "options": [
+          "A bus did not stop",
+          "They worked together",
+          "They were at a concert"
+        ]
+      },
+      {
+        "q": "What was the young man carrying?",
+        "options": [
+          "A trombone case",
+          "An umbrella",
+          "A suitcase"
+        ]
+      },
+      {
+        "q": "Which is hyphenated correctly?",
+        "options": [
+          "a ten-year-old girl",
+          "a ten year-old girl",
+          "a ten-year old-girl"
+        ]
+      },
+      {
+        "q": "A pair of dashes can mark off extra information in the middle of a sentence.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "How my parents met",
+      "text": "Interviewer: How did your parents meet?\nSpeaker: At a wedding - not theirs, obviously. My father was a last-minute guest. He had been given a seat at the children's table.\nInterviewer: And your mother?\nSpeaker: She was in charge of the children's table. She was sixteen and extremely cross about it.\nInterviewer: Was it love at first sight?\nSpeaker: No. She says he ate three slices of cake and told a seven-year-old he was a spy. But he made her laugh, and she noticed that the children adored him.",
+      "questions": [
+        {
+          "q": "Where did the parents meet?",
+          "options": [
+            "At a wedding",
+            "At a school",
+            "At a bakery"
+          ]
+        },
+        {
+          "q": "Where was the father seated?",
+          "options": [
+            "At the children's table",
+            "Next to the bride",
+            "By the door"
+          ]
+        },
+        {
+          "q": "What did the mother notice about him?",
+          "options": [
+            "The children adored him",
+            "He was a spy",
+            "He did not like cake"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell the story of how two people in your family, or two friends, first met.",
+      "points": [
+        "Where and when",
+        "One detail that makes the story theirs",
+        "What happened next"
+      ],
+      "starters": [
+        "They met because…",
+        "The only other person there was…",
+        "Years later, …"
+      ]
+    }
+  },
+  "y10-9270-b7": {
+    "check": [
+      {
+        "q": "What is the water compared to?",
+        "options": [
+          "Forgotten tea",
+          "A mirror",
+          "Black oil"
+        ]
+      },
+      {
+        "q": "Which two words signal the turn to something beautiful?",
+        "options": [
+          "And yet",
+          "Nobody goes",
+          "It does not"
+        ]
+      },
+      {
+        "q": "What is the head noun in 'the yellow skeleton of a crane'?",
+        "options": [
+          "skeleton",
+          "yellow",
+          "crane"
+        ]
+      },
+      {
+        "q": "A comma alone can join two complete sentences.",
+        "tf": false,
+        "why": "That is a comma splice. Use a full stop, a semicolon or a joining word."
+      }
+    ],
+    "listening": {
+      "title": "Radio feature: the last mill",
+      "text": "Presenter: I am standing in what was once the largest cotton mill in the valley. It closed in 1982. The windows have gone, and pigeons have taken the top floor. With me is Mrs Shah, who worked here for twenty years.\nMrs Shah: You could not hear yourself think. Four hundred looms. We talked with our hands.\nPresenter: Do you miss it?\nMrs Shah: I miss the people. I do not miss the dust. My mother's cough came from that dust.\nPresenter: Next year the building becomes flats.",
+      "questions": [
+        {
+          "q": "When did the mill close?",
+          "options": [
+            "In 1982",
+            "In 1928",
+            "In 2002"
+          ]
+        },
+        {
+          "q": "How did the workers talk to each other?",
+          "options": [
+            "With their hands",
+            "By shouting",
+            "By letter"
+          ]
+        },
+        {
+          "q": "What will happen to the building?",
+          "options": [
+            "It will become flats",
+            "It will be demolished",
+            "It will reopen as a mill"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a place you do not like. Make your listener see why.",
+      "points": [
+        "What you see first",
+        "One smell or sound",
+        "Anything that surprises you there"
+      ],
+      "starters": [
+        "The first thing you notice is…",
+        "The air smells of…",
+        "And yet…"
+      ]
+    }
+  },
+  "y10-9270-b8": {
+    "check": [
+      {
+        "q": "What is the street compared to?",
+        "options": [
+          "A river",
+          "A market",
+          "A hospital"
+        ]
+      },
+      {
+        "q": "What is the woman holding?",
+        "options": [
+          "An envelope",
+          "An umbrella",
+          "A green coat"
+        ]
+      },
+      {
+        "q": "What does the final paragraph do?",
+        "options": [
+          "Reflects on what was seen",
+          "Describes the buses",
+          "Introduces a new person"
+        ]
+      },
+      {
+        "q": "The writer finds out whether she posted the letter.",
+        "tf": false,
+        "why": "'I never learned… whether she posted it.'"
+      }
+    ],
+    "listening": {
+      "title": "People-watching at the station",
+      "text": "I am at platform three, and I have ten minutes. A school group in yellow caps is being counted for the fourth time. A man is running for a train that left a minute ago. Two porters are arguing about football. In the middle of all this sits a girl of about ten on a very large suitcase, reading. She does not look up when the announcements come. She turns a page. Whoever is meant to be meeting her is late, and she has decided not to mind.",
+      "questions": [
+        {
+          "q": "How many minutes does the speaker have?",
+          "options": [
+            "Ten",
+            "Three",
+            "Four"
+          ]
+        },
+        {
+          "q": "What is the girl sitting on?",
+          "options": [
+            "A large suitcase",
+            "A bench",
+            "The platform floor"
+          ]
+        },
+        {
+          "q": "What does the speaker suggest about the girl?",
+          "options": [
+            "She is calmly waiting for someone who is late",
+            "She is lost and frightened",
+            "She is part of the school group"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a busy place you know, then focus on one person you noticed there.",
+      "points": [
+        "The whole scene in two or three details",
+        "One person who stood out",
+        "What you wondered about them"
+      ],
+      "starters": [
+        "From where I stood, I could see…",
+        "There was one exception…",
+        "I never found out…"
+      ]
+    }
+  },
+  "y10-9270-b9": {
+    "check": [
+      {
+        "q": "What is scree?",
+        "options": [
+          "Loose stone on a slope",
+          "Thick cloud",
+          "A walking pole"
+        ]
+      },
+      {
+        "q": "How does the second paragraph link to the first?",
+        "options": [
+          "It picks up the idea of steepness",
+          "It introduces a new climber",
+          "It describes the weather"
+        ]
+      },
+      {
+        "q": "How does she stop herself?",
+        "options": [
+          "She jams her pole between two rocks",
+          "She grabs a tree",
+          "A friend catches her"
+        ]
+      },
+      {
+        "q": "Type the punctuation mark that introduces her thought in 'calmly: the drop'.",
+        "gap": [
+          "colon",
+          "a colon",
+          ":"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Mountain rescue briefing",
+      "text": "Listen carefully, please. The weather will close in by two o'clock, so your turn-round time is one. Not half past one. One. If you have not reached the summit by then, you turn back; the mountain will be here next week. Stay on the marked path above the tree line, because the scree to the east is unstable after rain. Each group carries a whistle. Six blasts means you need help. And remember: reaching the top is optional. Getting down is not.",
+      "questions": [
+        {
+          "q": "What is the turn-round time?",
+          "options": [
+            "One o'clock",
+            "Two o'clock",
+            "Half past one"
+          ]
+        },
+        {
+          "q": "Why should walkers avoid the scree to the east?",
+          "options": [
+            "It is unstable after rain",
+            "It is private land",
+            "It is too far"
+          ]
+        },
+        {
+          "q": "What do six whistle blasts mean?",
+          "options": [
+            "You need help",
+            "You have reached the top",
+            "It is time for lunch"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Should young people be encouraged to take part in risky sports? Give a short, organised talk.",
+      "points": [
+        "Your view in one sentence",
+        "Two linked reasons",
+        "One sentence answering the other side"
+      ],
+      "starters": [
+        "My view is that…",
+        "This leads to my second point: …",
+        "Some would say…, but…"
+      ]
+    }
+  },
+  "y10-9270-b10": {
+    "check": [
+      {
+        "q": "Which two places are set side by side?",
+        "options": [
+          "A school and a beach",
+          "A beach and a train",
+          "A school and a shop"
+        ]
+      },
+      {
+        "q": "'A tiny boxer in a shell' describes…",
+        "options": [
+          "the crab",
+          "the writer",
+          "a pupil"
+        ]
+      },
+      {
+        "q": "What has the sea done by 3.30?",
+        "options": [
+          "Washed away the footprints",
+          "Gone right out",
+          "Flooded the school"
+        ]
+      },
+      {
+        "q": "An interior monologue is usually written in the present tense.",
+        "tf": true
+      }
+    ],
+    "listening": {
+      "title": "Two mornings",
+      "text": "Monday, seven o'clock. The alarm goes off like a small emergency. Toast, tie, bus. The driver has the radio on, and the news is the same as Friday's. Saturday, seven o'clock. No alarm. The light comes through the tent like water through a green bottle. Somebody has already lit the stove, and the kettle is talking to itself. On Monday I count the hours. On Saturday I forget that hours exist.",
+      "questions": [
+        {
+          "q": "What is the Monday alarm compared to?",
+          "options": [
+            "A small emergency",
+            "A green bottle",
+            "A kettle"
+          ]
+        },
+        {
+          "q": "Where does the speaker wake up on Saturday?",
+          "options": [
+            "In a tent",
+            "On a bus",
+            "At school"
+          ]
+        },
+        {
+          "q": "What is the main contrast?",
+          "options": [
+            "Counting time on Monday, forgetting it on Saturday",
+            "Rain on Monday, sun on Saturday",
+            "Noise on Saturday, silence on Monday"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Speak your thoughts aloud as you move between a normal school day and a day somewhere you love.",
+      "points": [
+        "Three matching times of day",
+        "Present tense",
+        "One unusual comparison for each place"
+      ],
+      "starters": [
+        "It's nine o'clock and…",
+        "Meanwhile, in my head, …",
+        "It's like…"
+      ]
+    }
+  }
+}

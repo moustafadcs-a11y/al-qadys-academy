@@ -1,0 +1,152 @@
+{
+  "id": "y9-b11",
+  "title": "Student Book Unit 11: Finding your place",
+  "description": "Identity, belonging and adapting to unfamiliar surroundings. Unit 11 starts on page 162 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b11-r",
+      "title": "Reading about belonging",
+      "summary": "Infer how a character feels from what they do and say in a new place.",
+      "minutes": 45,
+      "book": { "section": "Unit 11: Finding your place", "pages": "162", "task": "Unit 11 starts on page 162. Read the texts about identity and belonging your teacher sets, then practise inference on the companion story below." },
+      "objectives": [
+        "Infer feelings from actions and dialogue",
+        "Trace how a character adapts to unfamiliar surroundings",
+        "Compare two experiences using comparative adjectives"
+      ],
+      "notes": [
+        { "heading": "Feelings shown, not told", "body": "Writers show a newcomer's feelings through small actions: where they sit, what they pretend, what they notice. A character who rehearses a sentence before speaking is nervous, even if the writer never says so." },
+        { "heading": "Dialogue reveals", "body": "Look at how much a character says, not only what they say. Very short answers can show shyness or fear. A change to longer, easier speech shows that the character has begun to feel at home." },
+        { "heading": "Comparative adjectives", "body": "Use comparatives to compare two things. Short adjectives add -er (colder, bigger, easier). Longer ones use 'more' (more difficult). Irregular: good, better; bad, worse; far, further. Follow with 'than': 'The new school was louder than the old one.'" }
+      ],
+      "vocab": [
+        { "term": "to belong", "meaning": "to feel accepted and at home in a place or group" },
+        { "term": "to adapt", "meaning": "to change in order to fit a new situation" },
+        { "term": "comparative", "meaning": "the form of an adjective used to compare two things" }
+      ],
+      "source": {
+        "title": "Seat by the Window",
+        "type": "Fiction: short story extract",
+        "attribution": "Original companion text written for this course",
+        "text": "On his first day Tomas chose the seat by the window, because from there he could look as if he was interested in the car park.\n\nEverything here was bigger than at home: the school, the bags, the voices. The words came at him faster than he could catch them. He had practised one sentence on the bus, twenty times, and when the teacher asked his name he used it.\n\n'I am Tomas. I am happy to be here.'\n\nSomebody laughed, though not unkindly. He looked at the car park.\n\nAt lunch he unwrapped the food his mother had made and saw two girls glance at it. He ate quickly, with the lid half closed.\n\n'What is that?' The boy beside him was pointing with his fork. 'It smells better than mine.'\n\n'It is... from my country. Rice. With lemon.'\n\n'Swap you half?'\n\nTomas pushed the box across the table. He opened the lid all the way.\n\nBy Friday he still sat by the window. But he had stopped looking out of it, and when the teacher called his name, three people turned round and grinned before he had said a word."
+      },
+      "questions": [
+        {
+          "q": "What do Tomas's actions on the first morning suggest about how he feels? Use evidence.",
+          "marks": 6,
+          "guidance": [
+            "Chooses the window seat to hide: 'look as if he was interested in the car park'",
+            "Practised one sentence 'twenty times': anxious about speaking",
+            "'He looked at the car park' after the laugh: embarrassed",
+            "Eats 'quickly, with the lid half closed': ashamed of being different",
+            "Each inference linked to a detail"
+          ]
+        },
+        {
+          "q": "How does the conversation at lunch change things for Tomas?",
+          "marks": 5,
+          "guidance": [
+            "The boy shows friendly curiosity: 'It smells better than mine'",
+            "Tomas's halting reply ('It is... from my country') shows he is still nervous",
+            "'Swap you half?' treats his food as something to want, not to hide",
+            "'He opened the lid all the way' shows he stops hiding who he is"
+          ]
+        },
+        {
+          "q": "How does the final paragraph show that Tomas has begun to belong?",
+          "marks": 5,
+          "guidance": [
+            "Same seat, but 'he had stopped looking out': no longer needs to hide",
+            "'three people turned round and grinned': he has friends",
+            "'before he had said a word': he is accepted without having to prove himself",
+            "Contrast with the first day shows the change in one week"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find three comparative adjectives in the story and say what is being compared in each.",
+          "marks": 3,
+          "model": "'bigger than at home' compares the new school with his old one; 'faster than he could catch them' compares the speed of speech with his understanding; 'better than mine' compares Tomas's lunch with the boy's."
+        },
+        {
+          "q": "Write the comparative of each adjective in a sentence: friendly, far, bad.",
+          "marks": 3,
+          "model": "My new class is friendlier than I expected. The new school is further from home than my old one. The first day was worse than the second."
+        }
+      ]
+    },
+    {
+      "id": "y9-b11-w",
+      "title": "Writing a reflective account",
+      "summary": "Write about a time you had to fit in somewhere new, and reflect on what you learned.",
+      "minutes": 50,
+      "book": { "section": "Unit 11: Finding your place", "pages": "162", "task": "Use this lesson with the reflective and narrative writing tasks in Unit 11 (from page 162)." },
+      "objectives": [
+        "Write a reflective account of a personal experience",
+        "Compare 'then' and 'now' using comparative adjectives",
+        "Balance description of events with reflection on them"
+      ],
+      "notes": [
+        { "heading": "Narrating and reflecting", "body": "A reflective account does two jobs: it tells what happened, and it thinks about what it meant. Reflection uses phrases such as 'Looking back', 'I realise now', 'At the time I thought'. Aim for about half of each." },
+        { "heading": "Then and now", "body": "Reflection often compares your past self with your present self. Comparatives help: 'I am more confident than I was', 'It was harder than I had expected, but less frightening than I had feared'." },
+        { "heading": "Be honest and specific", "body": "Readers trust small, true details more than big statements. 'I ate lunch in the library for a week' is stronger than 'I was very lonely'. Let the detail carry the feeling." }
+      ],
+      "vocab": [
+        { "term": "reflective", "meaning": "thinking carefully about an experience" },
+        { "term": "to realise", "meaning": "to understand something for the first time" },
+        { "term": "outsider", "meaning": "a person who does not belong to a group" }
+      ],
+      "source": {
+        "title": "The Swimming Club",
+        "type": "Model answer: reflective account",
+        "attribution": "Original companion text written for this course",
+        "text": "When I was twelve, my family moved to a town by the sea, and my mother signed me up for the swimming club before I had even unpacked.\n\nI was slower than everyone there. The others had swum since they could walk; I had learned in a hotel pool the summer before. For the first month I trained in the end lane with the eight-year-olds and changed in a corner so that nobody would speak to me.\n\nAt the time I thought the others were unfriendly. Looking back, I realise that I was the one who never said hello. I was so busy being embarrassed that I gave nobody the chance to be kind.\n\nWhat changed things was small. A girl called Selin lent me her spare goggles when mine snapped, and I had to give them back, which meant I had to talk to her.\n\nI am still not the fastest in the club. But I am faster than I was, and more importantly I am braver than I was. I understand now that you do not find your place by waiting to be invited. You find it by turning up, again and again, until the place gets used to you."
+      },
+      "questions": [
+        {
+          "q": "Write a reflective account of a time when you were new somewhere or had to adapt to an unfamiliar situation.",
+          "marks": 20,
+          "guidance": [
+            "Clear account of what happened, with specific details",
+            "Reflection on what it meant: 'Looking back', 'I realise now'",
+            "A comparison between then and now using comparatives",
+            "A final thought that goes beyond the event itself",
+            "First person, controlled tenses, accurate writing"
+          ]
+        },
+        {
+          "q": "Find three phrases in the model that show the writer is reflecting, not just narrating.",
+          "marks": 3,
+          "guidance": [
+            "'At the time I thought'",
+            "'Looking back, I realise'",
+            "'I understand now that'"
+          ]
+        },
+        {
+          "q": "How has the writer changed? Use the comparative adjectives in the final paragraph in your answer.",
+          "marks": 5,
+          "guidance": [
+            "'faster than I was': improved as a swimmer",
+            "'braver than I was': the more important change is in confidence",
+            "Realises her loneliness was partly her own doing",
+            "Has learned that belonging comes from persistence: 'turning up, again and again'"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Turn this telling sentence into a specific detail that shows the feeling: 'I felt very left out.'",
+          "marks": 3,
+          "model": "When the teams were chosen, I studied my shoelaces until only my name was left."
+        },
+        {
+          "q": "Write two 'then and now' sentences about yourself using comparatives.",
+          "marks": 4,
+          "model": "I am more patient than I was in primary school. Speaking in front of the class is easier than it used to be, although it is still harder than I would like."
+        }
+      ]
+    }
+  ]
+}

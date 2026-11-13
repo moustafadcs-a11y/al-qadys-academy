@@ -1,0 +1,27 @@
+{
+  "id": "y10-9270",
+  "year": "Year 10",
+  "code": "9270",
+  "title": "English Language",
+  "subtitle": "OxfordAQA International GCSE",
+  "description": "Follows the International GCSE English Language Student Book text by text: fiction, literary non-fiction and journalism. Exam-skills lessons for Paper 1 and Paper 2 come at the end.",
+  "exam": [
+    {
+      "paper": "Student Book",
+      "detail": "30 lessons, one for each text in the book. Each shows the pages to open and adds a companion text with all four skills."
+    },
+    {
+      "paper": "Paper 1: Literary non-fiction and composition",
+      "detail": "2 hours, 80 marks, 60% of the GCSE. Section A reading, Section B one composition from a choice of three."
+    },
+    {
+      "paper": "Paper 2: Source-based reading and directed writing",
+      "detail": "2 hours, 80 marks, 40% of the GCSE. Section A reading, Section B one writing task for audience and purpose."
+    },
+    {
+      "paper": "Alternative to Paper 2: Non-exam assessment",
+      "detail": "A written task and commentary, 60 marks, 40% of the GCSE. Your school chooses this route or Paper 2."
+    }
+  ],
+  "units": []
+}

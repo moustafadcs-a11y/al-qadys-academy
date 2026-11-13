@@ -1,0 +1,151 @@
+{
+  "id": "y9-b3",
+  "title": "Student Book Unit 3: Education",
+  "description": "What school is for, memorable teachers and writing about your own learning. Unit 3 starts on page 40 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b3-r",
+      "title": "Reading an interview",
+      "summary": "Judge how good an interviewer's questions are and what the answers reveal.",
+      "minutes": 45,
+      "book": { "section": "Unit 3: Education", "pages": "40", "task": "Unit 3 starts on page 40. Read the interview and school texts your teacher sets, then practise evaluating questions on the companion interview below." },
+      "objectives": [
+        "Evaluate how effective interview questions are",
+        "Identify what an interview reveals about the speaker",
+        "Recognise colloquial language and contractions"
+      ],
+      "notes": [
+        { "heading": "Open and closed questions", "body": "A closed question can be answered in one word: 'Do you like teaching?' An open question invites a full answer: 'What do you enjoy most about teaching?' Open questions beginning with what, why or how usually give better answers." },
+        { "heading": "What answers reveal", "body": "An interview tells you facts, but also shows character. Look at what the speaker chooses to talk about, what they are proud of and what they joke about. Then infer what kind of person they are." },
+        { "heading": "Colloquial language", "body": "Speech is less formal than writing. Speakers use contractions (I'm, didn't, you'd) and everyday phrases ('to be honest', 'a bit of a nightmare'). In an interview this makes the speaker sound natural and friendly." }
+      ],
+      "vocab": [
+        { "term": "colloquial", "meaning": "informal, as used in everyday conversation" },
+        { "term": "contraction", "meaning": "two words shortened into one with an apostrophe" },
+        { "term": "to retire", "meaning": "to stop working, usually because of age" }
+      ],
+      "source": {
+        "title": "Thirty-four years in Room 12",
+        "type": "Non-fiction: interview",
+        "attribution": "Original companion text written for this course",
+        "text": "Mrs Farah is retiring after thirty-four years of teaching maths. Year 9 student Yusuf interviewed her for the school magazine.\n\nYusuf: Do you like teaching?\n\nMrs Farah: Yes.\n\nYusuf: Oh. What made you want to become a teacher?\n\nMrs Farah: To be honest, I didn't want to. I wanted to be an engineer. But I had a maths teacher who made everything look easy, and I thought, I'd like to do that for somebody.\n\nYusuf: What was your worst day in the classroom?\n\nMrs Farah: My very first one. I was so nervous that I taught the whole lesson to the wrong class. Nobody told me! They just sat there, being polite.\n\nYusuf: How has school changed since you started?\n\nMrs Farah: The technology's changed completely. The students haven't. You're still clever, funny and convinced that you can't do fractions. You can, by the way.\n\nYusuf: What will you miss most?\n\nMrs Farah: The moment when someone's face changes because they've finally understood. I've seen it thousands of times and it's never got boring."
+      },
+      "questions": [
+        {
+          "q": "Which of Yusuf's questions is the least effective, and why? Which is the most effective? Explain your choices.",
+          "marks": 5,
+          "guidance": [
+            "Least effective: 'Do you like teaching?' is closed and gets a one-word answer",
+            "Yusuf's 'Oh' shows he realises this",
+            "Most effective: any open question, for example 'What will you miss most?'",
+            "Open questions lead to stories and feelings",
+            "A reason is given for each choice"
+          ]
+        },
+        {
+          "q": "What does the interview reveal about Mrs Farah's character? Use evidence.",
+          "marks": 6,
+          "guidance": [
+            "Honest: 'To be honest, I didn't want to'",
+            "Able to laugh at herself: taught 'the wrong class'",
+            "Believes in her students: 'You can, by the way'",
+            "Loves her work: 'it's never got boring'",
+            "Each point linked to a quotation"
+          ]
+        },
+        {
+          "q": "Find four contractions in Mrs Farah's answers and write each one in full. Why are they suitable here?",
+          "marks": 5,
+          "guidance": [
+            "didn't: did not; I'd: I would; technology's: technology has; haven't: have not; can't: cannot; they've: they have; it's: it has",
+            "One mark each for four correct pairs",
+            "They suit spoken, friendly language in an interview"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Rewrite these closed questions as open questions: (a) Was school hard for you? (b) Did you have a favourite teacher?",
+          "marks": 4,
+          "model": "(a) What did you find most difficult at school? (b) Which teacher influenced you most, and why?"
+        },
+        {
+          "q": "Write three open questions you would ask a new headteacher.",
+          "marks": 3,
+          "model": "What made you want to lead this school? What is the first thing you would like to change? How do you want students to remember their time here?"
+        }
+      ]
+    },
+    {
+      "id": "y9-b3-w",
+      "title": "Writing about your school days",
+      "summary": "Plan and write an autobiographical account, then edit it carefully.",
+      "minutes": 55,
+      "book": { "section": "Unit 3: Education", "pages": "40", "task": "Use this lesson with the autobiography and character description tasks in Unit 3 (from page 40)." },
+      "objectives": [
+        "Organise an autobiographical account in four paragraphs",
+        "Use compound and complex sentences and adverbs ending in -ly",
+        "Edit spelling, grammar and punctuation"
+      ],
+      "notes": [
+        { "heading": "A four-paragraph plan", "body": "1: set the scene (where, when, how old you were). 2: one clear memory told in detail. 3: a person who mattered. 4: reflection, looking back now: what did it teach you? The reflection is what turns a list of events into autobiography." },
+        { "heading": "Compound and complex sentences", "body": "A compound sentence joins two main clauses with and, but, or, so: 'I was five, and I was terrified.' A complex sentence adds a subordinate clause with because, when, although, while: 'Although I was terrified, I let go of her hand.'" },
+        { "heading": "Adverbs ending in -ly", "body": "Most adverbs add -ly to an adjective: quiet, quietly. If the adjective ends in -y, change y to i: happy, happily. If it ends in -le, drop the e: gentle, gently. Use adverbs sparingly; a strong verb is often better." }
+      ],
+      "vocab": [
+        { "term": "autobiography", "meaning": "the story of your own life, written by you" },
+        { "term": "reflection", "meaning": "careful thought about what an experience meant" },
+        { "term": "to proofread", "meaning": "to check writing for mistakes" }
+      ],
+      "source": {
+        "title": "The Red Gate",
+        "type": "Model answer: autobiographical account",
+        "attribution": "Original companion text written for this course",
+        "text": "I started school on a Tuesday in September, three weeks after my fifth birthday. The school had a red gate, and I remember thinking that it was the tallest thing I had ever seen.\n\nMy mother walked me to the gate and stopped. Although I held her hand tightly, she gently opened my fingers one at a time. I did not cry, but I stood completely still for so long that a teacher came out to collect me like a parcel.\n\nThat teacher was Miss Dalia. She spoke quietly, so the whole class had to be quiet to hear her, and she never once shouted. When I could not write my name, she drew the letters in dots and let me join them. I joined those dots proudly for a week until, one morning, I did not need them.\n\nI walked past the red gate last month. It reaches my shoulder now. I had always believed that I was brave that first day, but I understand now that the brave one was my mother, who let go."
+      },
+      "questions": [
+        {
+          "q": "Write a four-paragraph autobiographical account of your early school experiences.",
+          "marks": 20,
+          "guidance": [
+            "Four clear paragraphs following the plan",
+            "One memory told with specific detail",
+            "A reflective final paragraph looking back from now",
+            "A mix of compound and complex sentences",
+            "Past tense used accurately; carefully edited"
+          ]
+        },
+        {
+          "q": "Find one compound sentence and one complex sentence in 'The Red Gate' and name the joining word in each.",
+          "marks": 4,
+          "guidance": [
+            "Compound, for example 'The school had a red gate, and I remember thinking...' (and) or 'I did not cry, but I stood...' (but)",
+            "Complex, for example 'Although I held her hand tightly, she gently opened my fingers' (although) or 'When I could not write my name, she drew...' (when)"
+          ]
+        },
+        {
+          "q": "How does the final paragraph show reflection?",
+          "marks": 4,
+          "guidance": [
+            "Moves to the present: 'last month', 'now'",
+            "The gate 'reaches my shoulder': shows how the writer has grown",
+            "The writer changes their view: 'I had always believed... but I understand now'",
+            "Recognises the mother's courage"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Make adverbs from these adjectives: nervous, easy, simple, careful.",
+          "marks": 4,
+          "model": "nervously, easily, simply, carefully"
+        },
+        {
+          "q": "Edit this sentence. There are five mistakes: 'On my first day i was so scared that i didnt speak, my teacher were very kind.'",
+          "marks": 5,
+          "model": "On my first day I was so scared that I didn't speak. My teacher was very kind."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "y9-b5",
+  "title": "Student Book Unit 5: The weather",
+  "description": "How writers use weather to build setting, atmosphere and mood. Unit 5 starts on page 73 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b5-r",
+      "title": "Weather and atmosphere",
+      "summary": "Explain how a writer uses weather to create mood and shape the reader's expectations.",
+      "minutes": 45,
+      "book": { "section": "Unit 5: The weather", "pages": "73", "task": "Unit 5 starts on page 73. Read the weather texts your teacher sets, then practise analysing atmosphere on the companion text below." },
+      "objectives": [
+        "Examine how weather establishes setting, atmosphere and mood",
+        "Explain how a change in weather affects the reader's expectations",
+        "Use dashes and brackets to add information"
+      ],
+      "notes": [
+        { "heading": "Weather as mood", "body": "Writers rarely describe weather just to report it. Heat can suggest tension, fog suggests confusion or secrets, and a sudden storm often signals conflict. Ask what the weather makes you expect will happen." },
+        { "heading": "A single dash and paired dashes", "body": "A single dash adds a dramatic pause before a final point: 'The wind dropped - and then we heard it.' Paired dashes mark off extra information in the middle of a sentence: 'The sky - clear an hour ago - had turned black.'" },
+        { "heading": "Brackets", "body": "Brackets (also called parentheses) also add extra information, but more quietly than dashes: 'My uncle (who never listens to forecasts) had left the washing out.' The sentence must still make sense if you remove the brackets." }
+      ],
+      "vocab": [
+        { "term": "atmosphere", "meaning": "the mood or feeling of a place in a text" },
+        { "term": "parenthesis", "meaning": "extra information added with brackets, dashes or commas" },
+        { "term": "ominous", "meaning": "suggesting that something bad will happen" }
+      ],
+      "source": {
+        "title": "Before the Rain",
+        "type": "Fiction: short story extract",
+        "attribution": "Original companion text written for this course",
+        "text": "For eleven days there had been no wind at all. The flag outside the school hung like a wet towel, and the dogs of the village - usually the loudest citizens - lay in doorways and said nothing.\n\nNadia's grandfather (who trusted his knees more than any forecast) sat on the step, rubbing his left leg. 'Today,' he said. 'Bring the goats in.'\n\nShe looked up. The sky was the same hard, empty blue it had been all week. But far to the west, low on the hills, there was a line the colour of slate, thin as a pencil mark.\n\nBy the time she reached the top field the line had become a wall. The light turned yellow, then green. The goats, who never agreed about anything, had gathered at the gate without being called.\n\nThe first drop hit the dust beside her foot and left a mark the size of a coin. Then another. Then the air itself seemed to breathe in - and the sky opened."
+      },
+      "questions": [
+        {
+          "q": "How does the writer create a tense atmosphere in the first paragraph?",
+          "marks": 6,
+          "guidance": [
+            "'no wind at all' for eleven days suggests unnatural stillness",
+            "Simile 'like a wet towel' makes the air feel heavy and lifeless",
+            "The silent dogs show even animals are affected",
+            "Stillness makes the reader expect that something is about to break"
+          ]
+        },
+        {
+          "q": "Find one example of paired dashes, one of brackets and one single dash. Explain what each adds.",
+          "marks": 6,
+          "guidance": [
+            "Paired dashes: '- usually the loudest citizens -' adds humour and shows how unusual the silence is",
+            "Brackets: '(who trusted his knees more than any forecast)' adds a quiet detail about the grandfather's character",
+            "Single dash: 'seemed to breathe in - and the sky opened' creates a pause before the climax"
+          ]
+        },
+        {
+          "q": "How does the writer show the storm approaching step by step?",
+          "marks": 6,
+          "guidance": [
+            "Starts tiny: 'thin as a pencil mark'",
+            "Grows: 'the line had become a wall'",
+            "Changing light: 'yellow, then green'",
+            "Animals sense it: the goats gather uncalled",
+            "Short sentences 'Then another.' slow the moment before the final release"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add extra information to each sentence using the punctuation shown: (a) paired dashes: 'The bridge was closed.' (b) brackets: 'My sister forgot her umbrella.'",
+          "marks": 4,
+          "model": "(a) The bridge - our only way home - was closed. (b) My sister (who never checks the forecast) forgot her umbrella."
+        },
+        {
+          "q": "What do the goats add to the atmosphere?",
+          "marks": 3,
+          "model": "The goats 'never agreed about anything' but gather at the gate together. Their unusual behaviour shows they sense danger, which makes the coming storm feel more threatening."
+        }
+      ]
+    },
+    {
+      "id": "y9-b5-w",
+      "title": "Describing weather and reporting speech",
+      "summary": "Describe one place in two kinds of weather and turn direct speech into reported speech.",
+      "minutes": 50,
+      "book": { "section": "Unit 5: The weather", "pages": "73", "task": "Use this lesson with the descriptive and narrative writing tasks in Unit 5 (from page 73)." },
+      "objectives": [
+        "Describe the same place in contrasting weather",
+        "Choose precise sensory vocabulary",
+        "Change direct speech into reported speech"
+      ],
+      "notes": [
+        { "heading": "Contrast by keeping one thing fixed", "body": "Choose three or four details of the place (a bench, a tree, a shop door) and describe each one twice. Because the objects stay the same, the reader notices how completely the weather changes them." },
+        { "heading": "Precise weather words", "body": "Avoid 'it was rainy'. Rain can drizzle, spit, pour or hammer. Wind can sigh, tug, whip or howl. Heat can press, shimmer or bake. One exact verb does the work of three adjectives." },
+        { "heading": "Reported speech", "body": "Reported speech tells us what someone said without speech marks. Move the tense back and change pronouns and time words: 'It will rain tomorrow,' she said becomes: She said that it would rain the next day." }
+      ],
+      "vocab": [
+        { "term": "drizzle", "meaning": "light, fine rain" },
+        { "term": "to shimmer", "meaning": "to shine with a soft, moving light" },
+        { "term": "reported speech", "meaning": "saying what someone said without quoting their exact words" }
+      ],
+      "source": {
+        "title": "The Square, Twice",
+        "type": "Model answer: description and news report",
+        "attribution": "Original companion text written for this course",
+        "text": "AT NOON\n\nThe square bakes. Heat shimmers above the paving stones and the fountain has shrunk to a tired dribble. On the bench an old man sleeps under a newspaper. The cafe awning throws one small square of shade, and every chair inside it is taken.\n\nAT FOUR\n\nThe square drowns. Rain hammers the paving stones and the fountain overflows, drunk on its own good luck. The bench is empty; the newspaper is paste in the gutter. Under the cafe awning strangers stand shoulder to shoulder, watching the water and suddenly talking to each other.\n\nTHE EVENING NEWS\n\nThe mayor said that the storm had been the heaviest in twenty years. She told reporters that the drains had not been able to cope and promised that the council would repair them before winter. A cafe owner said that he had never served so many customers who had not wanted coffee."
+      },
+      "questions": [
+        {
+          "q": "Describe a place you know well in two contrasting kinds of weather. Keep the same details in both parts.",
+          "marks": 20,
+          "guidance": [
+            "Two clear sections with the same three or four objects",
+            "Precise weather verbs and sensory detail",
+            "At least one image (simile, metaphor or personification)",
+            "Varied sentence lengths",
+            "Accurate spelling and punctuation, including a dash or brackets"
+          ]
+        },
+        {
+          "q": "Which details appear in both descriptions of the square, and how does each change?",
+          "marks": 4,
+          "guidance": [
+            "Paving stones: heat 'shimmers' then rain 'hammers'",
+            "Fountain: 'tired dribble' then 'overflows'",
+            "Bench and newspaper: man asleep, then empty and 'paste in the gutter'",
+            "Awning: shade for customers, then shelter for strangers"
+          ]
+        },
+        {
+          "q": "Rewrite the mayor's two statements as direct speech, with correct punctuation.",
+          "marks": 4,
+          "guidance": [
+            "'The storm was the heaviest in twenty years,' said the mayor.",
+            "'The drains were not able to cope,' she told reporters. 'The council will repair them before winter.'",
+            "Tense moves forward: had been to was; would to will",
+            "Speech marks and commas placed correctly"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Change into reported speech: (a) 'I am cold,' said Omar. (b) 'We will leave tomorrow,' they said.",
+          "marks": 4,
+          "model": "(a) Omar said that he was cold. (b) They said that they would leave the next day."
+        },
+        {
+          "q": "Replace the weak phrase with one precise verb: (a) The wind was blowing very hard. (b) The sun was very hot on the roofs.",
+          "marks": 2,
+          "model": "(a) The wind howled. (b) The sun baked the roofs."
+        }
+      ]
+    }
+  ]
+}

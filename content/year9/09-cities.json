@@ -1,0 +1,152 @@
+{
+  "id": "y9-b9",
+  "title": "Student Book Unit 9: Cities",
+  "description": "How writers represent urban places and city life. Unit 9 starts on page 135 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b9-r",
+      "title": "Two views of a city",
+      "summary": "Compare two descriptions of the same city and explain how viewpoint shapes atmosphere.",
+      "minutes": 50,
+      "book": { "section": "Unit 9: Cities", "pages": "135", "task": "Unit 9 starts on page 135. Read the city texts your teacher sets, then practise comparing viewpoints on the two companion descriptions below." },
+      "objectives": [
+        "Compare two descriptions of the same place",
+        "Examine how viewpoint creates atmosphere",
+        "Identify and explain personification"
+      ],
+      "notes": [
+        { "heading": "Same place, different eyes", "body": "Two writers can describe the same street and produce opposite pictures. Each chooses different details and different words. Ask: what does this writer notice, what do they leave out, and how do they feel about it?" },
+        { "heading": "Personification", "body": "Personification gives human actions or feelings to something that is not human. Cities are often personified: they wake, breathe, roar or sleep. Decide whether the city is made to seem friendly or threatening." },
+        { "heading": "Writing a comparison", "body": "Compare point by point, not text by text. For each point (sound, people, the writer's feelings) write about both texts in the same paragraph, joined by 'whereas', 'while', 'both' or 'in contrast'." }
+      ],
+      "vocab": [
+        { "term": "urban", "meaning": "relating to a town or city" },
+        { "term": "personification", "meaning": "describing something non-human as if it were a person" },
+        { "term": "commuter", "meaning": "a person who travels regularly to work" }
+      ],
+      "source": {
+        "title": "Monday Morning, Twice",
+        "type": "Non-fiction: two descriptions",
+        "attribution": "Original companion texts written for this course",
+        "text": "TEXT A: THE VISITOR\n\nThe city wakes like a giant stretching. Shutters fly up, buses clear their throats, and from every doorway people pour into the streets as if a bell has rung that only they can hear. I stand on the corner with my map and my coffee and feel the whole place humming under my shoes. A boy on a bicycle sings as he passes. A baker hands me a roll and will not take my money. I have been here one day and the city has already decided to like me.\n\nTEXT B: THE COMMUTER\n\nThe city does not wake; it never slept. At six the traffic is already grinding its teeth. I join the queue for a bus that swallows forty of us and has room for thirty. Nobody speaks. Nobody looks up. The buildings lean over the street and block out whatever the sky is doing, and the pavement pushes us along like parcels on a belt. I have lived here eleven years and the city has never once asked my name."
+      },
+      "questions": [
+        {
+          "q": "Find one example of personification in each text and explain how it makes the city seem.",
+          "marks": 6,
+          "guidance": [
+            "Text A: 'wakes like a giant stretching', 'buses clear their throats', 'the city has already decided to like me': alive, friendly, welcoming",
+            "Text B: 'traffic is already grinding its teeth', a bus that 'swallows' people, buildings 'lean over', the city 'has never once asked my name': hostile, uncaring",
+            "Quotation, technique and effect for each"
+          ]
+        },
+        {
+          "q": "Compare how the two writers present the people of the city.",
+          "marks": 6,
+          "guidance": [
+            "A: people are lively and generous: a boy 'sings', the baker 'will not take my money'",
+            "B: people are silent and anonymous: 'Nobody speaks. Nobody looks up.'",
+            "A sees individuals; B sees a crowd, 'like parcels on a belt'",
+            "Both texts discussed together with comparing words"
+          ]
+        },
+        {
+          "q": "Why do the two writers see the same city so differently? Refer to the final sentence of each text.",
+          "marks": 6,
+          "guidance": [
+            "The visitor is new, on holiday and has time to enjoy it: 'one day'",
+            "The commuter is tired by routine: 'eleven years'",
+            "The final sentences mirror each other: 'decided to like me' and 'never once asked my name'",
+            "Viewpoint and experience shape what each notices",
+            "Neither picture is the whole truth"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write two sentences personifying a city at night: one that makes it seem welcoming and one that makes it seem threatening.",
+          "marks": 4,
+          "model": "The city winked its thousand lights and held the door open for anyone still awake. The city watched from every dark window and kept its secrets to itself."
+        },
+        {
+          "q": "Write one comparing sentence about sound in the two texts, using 'whereas'.",
+          "marks": 2,
+          "model": "In Text A the city is 'humming' and a boy sings, whereas in Text B the traffic grinds and the people are silent."
+        }
+      ]
+    },
+    {
+      "id": "y9-b9-w",
+      "title": "Writing a balanced discussion of city life",
+      "summary": "Weigh the advantages and disadvantages of city life using negatives, 'neither' and 'either'.",
+      "minutes": 50,
+      "book": { "section": "Unit 9: Cities", "pages": "135", "task": "Use this lesson with the descriptive and discussion writing tasks in Unit 9 (from page 135)." },
+      "objectives": [
+        "Organise a balanced discussion",
+        "Use negatives and positive alternatives for effect",
+        "Use 'neither' and 'either' correctly"
+      ],
+      "notes": [
+        { "heading": "Balanced means both sides", "body": "A balanced discussion gives fair space to each side before reaching a view. Plan: introduction, advantages, disadvantages, your conclusion. Do not reveal your own opinion until the end." },
+        { "heading": "Negatives and positive alternatives", "body": "You can say the same thing negatively or positively: 'The city is not quiet' or 'The city is noisy'; 'not uncommon' or 'common'. The negative form is softer and more careful; the positive is direct. Avoid double negatives such as 'I don't know nothing'." },
+        { "heading": "'Neither' and 'either'", "body": "Either means one or the other of two: 'You can take either road.' 'Either walk or cycle.' Neither means not one and not the other: 'Neither road is safe.' 'Neither the bus nor the train was on time.' After a negative verb use either: 'I don't like it either.'" }
+      ],
+      "vocab": [
+        { "term": "balanced", "meaning": "giving fair attention to both sides" },
+        { "term": "rural", "meaning": "relating to the countryside" },
+        { "term": "amenities", "meaning": "useful places and services, such as shops and parks" }
+      ],
+      "source": {
+        "title": "City or village: where is life better?",
+        "type": "Model answer: balanced discussion",
+        "attribution": "Original companion text written for this course",
+        "text": "More than half of the world's people now live in cities, and the number grows every year. Is this progress, or a mistake we will regret?\n\nThe advantages of city life are not difficult to list. Hospitals, universities and jobs are close at hand. Whatever your interest, you can find either a club or a class for it. It is not unusual for a city teenager to speak to people from five countries in a single day.\n\nHowever, city life is not without its costs. The air is rarely clean and the nights are never dark. Housing is expensive, and many families have neither a garden nor a spare room. People can live for years beside neighbours whose names they do not know.\n\nVillage life has the opposite strengths and the opposite weaknesses: space, silence and community, but few opportunities.\n\nIn the end, neither place is perfect, and the best choice depends on the stage of life. Personally, I would not want to grow old in a city, but I would not want to be young anywhere else."
+      },
+      "questions": [
+        {
+          "q": "'Life is better in a city than in the countryside.' Write a balanced discussion of this statement.",
+          "marks": 20,
+          "guidance": [
+            "An introduction that opens the question without giving your view",
+            "A paragraph of advantages and a paragraph of disadvantages, with examples",
+            "A conclusion that weighs both and gives your judgement",
+            "'Neither' and 'either' used correctly at least once each",
+            "Linking words and accurate writing"
+          ]
+        },
+        {
+          "q": "Find three negative expressions in the model and rewrite each as a positive alternative. What difference does it make?",
+          "marks": 6,
+          "guidance": [
+            "'not difficult to list': easy to list",
+            "'not unusual': common",
+            "'not without its costs': has costs",
+            "'rarely clean': usually dirty",
+            "The negative versions sound more careful and measured, which suits a balanced discussion"
+          ]
+        },
+        {
+          "q": "Find the sentences that use 'either' and 'neither' and explain what each means.",
+          "marks": 4,
+          "guidance": [
+            "'either a club or a class': one or the other is available",
+            "'neither a garden nor a spare room': they have no garden and no spare room",
+            "'neither place is perfect': the city is not perfect and the village is not perfect"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Complete with 'either' or 'neither': (a) ___ the bus nor the tram goes to the airport. (b) You can pay by ___ cash or card. (c) I don't like crowds, and my brother doesn't ___.",
+          "marks": 3,
+          "model": "(a) Neither (b) either (c) either"
+        },
+        {
+          "q": "Correct the double negatives: (a) There isn't nowhere to park. (b) We didn't see nobody.",
+          "marks": 2,
+          "model": "(a) There isn't anywhere to park. / There is nowhere to park. (b) We didn't see anybody. / We saw nobody."
+        }
+      ]
+    }
+  ]
+}

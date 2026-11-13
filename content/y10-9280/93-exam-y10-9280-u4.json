@@ -1,0 +1,205 @@
+{
+  "id": "y10-9280-u4",
+  "title": "Exam skills: Paper 4: Speaking",
+  "description": "Speak clearly, develop your answers and give opinions.",
+  "lessons": [
+    {
+      "id": "y10-9280-u4-l1",
+      "title": "Talking about yourself and daily life",
+      "summary": "Give full, developed answers about familiar topics.",
+      "minutes": 40,
+      "objectives": [
+        "Extend answers with reasons, examples and details",
+        "Use a range of tenses when speaking",
+        "Keep talking when you cannot find a word"
+      ],
+      "notes": [
+        {
+          "heading": "Never answer in one word",
+          "body": "A good answer has three parts: the answer, a reason, and an example or extra detail. 'Yes, I like sport, because it helps me relax. For example, I play basketball every Friday with my cousins.'"
+        },
+        {
+          "heading": "Move between time frames",
+          "body": "Add a past or future idea to show range: 'I usually walk to school, but yesterday I took the bus, and next year I'm going to cycle.'"
+        },
+        {
+          "heading": "Keep going",
+          "body": "If you forget a word, describe it: 'the thing you use to...'. Use fillers to give yourself time: 'Let me think', 'That's a good question', 'Well...'. Silence is the only wrong answer."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to get on well with",
+          "meaning": "to have a good relationship with"
+        },
+        {
+          "term": "to take up",
+          "meaning": "to start a new hobby"
+        },
+        {
+          "term": "filler",
+          "meaning": "a word or phrase that gives you time to think"
+        },
+        {
+          "term": "fluent",
+          "meaning": "able to speak smoothly without many stops"
+        }
+      ],
+      "source": {
+        "title": "Sample conversation: family and free time",
+        "type": "Speaking: model conversation",
+        "listening": true,
+        "theme": "Identity and culture: family and friends",
+        "attribution": "Original text written for this course",
+        "text": "Examiner: Can you tell me about your family?\n\nStudent: Yes, of course. There are five people in my family: my parents, my two younger brothers and me. I get on very well with my mother, because we have the same sense of humour. My brothers are sometimes annoying, but we have fun together.\n\nExaminer: What do you usually do together at the weekend?\n\nStudent: Well, on Fridays we usually have a big lunch at my grandmother's house. Last weekend, for example, she cooked my favourite dish, and afterwards we played cards for hours. I lost every game!\n\nExaminer: What do you like doing in your free time?\n\nStudent: Let me think. I really enjoy drawing, especially people's faces. I took it up two years ago, when my art teacher said I had talent. In the future, I'd like to study design at university.\n\nExaminer: Is there a hobby you would like to try?\n\nStudent: That's a good question. I'd love to try rock climbing, because it looks exciting. However, there isn't a climbing centre in my town, so I will have to wait."
+      },
+      "questions": [
+        {
+          "q": "Speaking practice: answer each question aloud for at least 20 seconds, then write your answer. (a) Can you tell me about your family? (b) What do you usually do at the weekend? (c) What did you do last weekend?",
+          "marks": 9,
+          "guidance": [
+            "Each answer has a reason and an example or detail",
+            "Present tense for routines, past tense for last weekend",
+            "Linking words such as because, but, so, for example",
+            "No one-word answers"
+          ]
+        },
+        {
+          "q": "Find three phrases the student uses to gain thinking time or to begin an answer naturally.",
+          "marks": 3,
+          "guidance": [
+            "'Yes, of course.'",
+            "'Well, ...'",
+            "'Let me think.'",
+            "'That's a good question.'"
+          ]
+        },
+        {
+          "q": "Find one example each of past, present and future in the student's answers.",
+          "marks": 3,
+          "guidance": [
+            "Past: 'she cooked my favourite dish' / 'I took it up two years ago'",
+            "Present: 'we usually have a big lunch' / 'I really enjoy drawing'",
+            "Future: 'I'd like to study design' / 'I will have to wait'"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Extend this answer with a reason and an example: 'Yes, I like music.'",
+          "marks": 3,
+          "model": "Yes, I like music, because it helps me to relax after school. For example, I listen to my favourite songs every evening while I do my homework."
+        },
+        {
+          "q": "You have forgotten the word 'umbrella'. Describe it so the examiner understands.",
+          "marks": 2,
+          "model": "It's the thing you hold over your head when it's raining, so you don't get wet."
+        },
+        {
+          "q": "Answer in three sentences, using past, present and future: 'Tell me about a sport or activity you do.'",
+          "marks": 4,
+          "model": "I play football twice a week with a local team. Last month we won an important match and I scored a goal. Next year I'm going to try out for the school team."
+        }
+      ]
+    },
+    {
+      "id": "y10-9280-u4-l2",
+      "title": "Giving and defending opinions",
+      "summary": "Express a view, agree or disagree politely, and explain why.",
+      "minutes": 45,
+      "objectives": [
+        "Give opinions using a range of phrases",
+        "Agree and disagree politely",
+        "Justify opinions with reasons and examples"
+      ],
+      "notes": [
+        {
+          "heading": "Opinion phrases",
+          "body": "Vary your language: 'In my opinion', 'I believe', 'As far as I'm concerned', 'It seems to me that', 'I'm not sure, but I think'. Do not start every answer with 'I think'."
+        },
+        {
+          "heading": "Agreeing and disagreeing",
+          "body": "To agree: 'I completely agree', 'That's true'. To disagree politely: 'I see your point, but...', 'I'm afraid I disagree, because...', 'That may be true; however...'."
+        },
+        {
+          "heading": "Always justify",
+          "body": "An opinion without a reason earns little. Add 'because', then an example from your own life or from the news. Finish by returning to your view: 'So, overall, I think...'"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "to justify",
+          "meaning": "to give reasons for an opinion"
+        },
+        {
+          "term": "advantage",
+          "meaning": "a good point"
+        },
+        {
+          "term": "disadvantage",
+          "meaning": "a bad point"
+        },
+        {
+          "term": "overall",
+          "meaning": "considering everything"
+        }
+      ],
+      "source": {
+        "title": "Sample discussion: living in a city or the countryside",
+        "type": "Speaking: model discussion",
+        "listening": true,
+        "theme": "Local, national and international areas of interest: home and region",
+        "attribution": "Original text written for this course",
+        "text": "Examiner: Do you think it is better to live in a city or in the countryside?\n\nStudent: In my opinion, living in a city is better for young people, because there are more things to do. For example, in my city there are cinemas, sports centres and good public transport.\n\nExaminer: Some people say that cities are too noisy and polluted. What do you think?\n\nStudent: I see your point, and it's true that the air is cleaner in the countryside. However, I believe the advantages of a city are more important. There are more schools and hospitals, and it is easier to find a job.\n\nExaminer: Would you like to live in the countryside when you are older?\n\nStudent: That's an interesting question. I'm not sure, but I think I might. When I was a child, I spent every summer in my grandparents' village, and I loved the peace and quiet. So perhaps when I have a family, I will want a garden and fresh air.\n\nExaminer: So has your opinion changed?\n\nStudent: Not exactly. Overall, I'd say the city is better for me now, but the countryside may be better later in life."
+      },
+      "questions": [
+        {
+          "q": "Speaking practice: give your opinion aloud for about 30 seconds on each question, then write your answers. (a) Is it better to live in a city or in the countryside? (b) Should students wear a school uniform? (c) Is it important to learn foreign languages?",
+          "marks": 12,
+          "guidance": [
+            "A different opinion phrase for each answer",
+            "Each opinion justified with 'because' and an example",
+            "At least one advantage and one disadvantage mentioned",
+            "A final summary phrase such as 'Overall'"
+          ]
+        },
+        {
+          "q": "How does the student disagree politely with the idea that cities are too noisy and polluted?",
+          "marks": 3,
+          "guidance": [
+            "Accepts part of the point first: 'I see your point, and it's true that...'",
+            "Uses 'However' to introduce a different view",
+            "Gives reasons: schools, hospitals and jobs"
+          ]
+        },
+        {
+          "q": "List four different opinion phrases used by the student.",
+          "marks": 4,
+          "guidance": [
+            "'In my opinion'",
+            "'I believe'",
+            "'I'm not sure, but I think'",
+            "'Overall, I'd say'"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Disagree politely with this statement and give a reason: 'Homework is a waste of time.'",
+          "marks": 3,
+          "model": "I see your point, but I'm afraid I disagree, because homework helps me to remember what I learned in class."
+        },
+        {
+          "q": "Give one advantage and one disadvantage of online shopping in two sentences.",
+          "marks": 4,
+          "model": "One advantage of online shopping is that it saves time, because you don't have to travel to the shops. On the other hand, a disadvantage is that you cannot try clothes on before you buy them."
+        },
+        {
+          "q": "Answer in four sentences with a justified opinion: 'Do teenagers spend too much time on social media?'",
+          "marks": 5,
+          "model": "As far as I'm concerned, many teenagers do spend too much time on social media. For example, some of my friends check their phones during every meal. However, it can also be useful for keeping in touch with relatives abroad. Overall, I think it is fine if we set a limit."
+        }
+      ]
+    }
+  ]
+}

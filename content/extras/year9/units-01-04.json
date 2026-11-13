@@ -1,0 +1,234 @@
+{
+  "y9-b1-1a": {
+    "outcomes": ["9.4a", "9.4f", "9.5b", "9.1a", "9.1b"],
+    "check": [
+      { "q": "According to the text, how do most friendships end?", "options": ["With silence", "With an argument", "With a betrayal", "With a letter"], "why": "The text says: 'They end with silence.'" },
+      { "q": "Type the missing word: 'Unless one of them makes an effort, the gap ___ a little wider each month.'", "gap": ["grows"], "why": "'Unless' means 'if not', and the result clause uses the present tense." },
+      { "q": "The writer blames the friend who spends weekends at swimming competitions.", "tf": false, "why": "The writer says: 'That is not betrayal; it is a timetable.'" },
+      { "q": "Which word is made with the suffix -ship?", "options": ["membership", "shipment", "shipwreck", "shipping"], "why": "member + -ship makes a noun for a state or condition." }
+    ],
+    "listening": {
+      "title": "Radio phone-in: making friends at a new school",
+      "text": "Host: Today's caller is Dina, who changed schools in January. Dina, how did you make friends?\nDina: Slowly! For two weeks I ate lunch alone. Then I joined the chess club, because if you share an activity, you always have something to talk about.\nHost: Did it work?\nDina: Yes. A girl called Mariam asked me for a game. I lost in nine moves, and we both laughed.\nHost: What is your advice for other new students?\nDina: Do not wait to be asked. If you say hello first, most people will say hello back.",
+      "questions": [
+        { "q": "When did Dina change schools?", "options": ["In January", "In September", "In March"] },
+        { "q": "Which club did she join?", "options": ["The chess club", "The drama club", "The swimming club"] },
+        { "q": "What is Dina's advice?", "options": ["Say hello first", "Wait until someone asks you", "Eat lunch alone for two weeks"], "why": "She says: 'Do not wait to be asked.'" }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a good friend and explain what makes your friendship strong.",
+      "points": ["How you met", "One thing you do together", "One sentence with 'if' or 'unless'"],
+      "starters": ["I met my friend when…", "If I have a problem, …", "Our friendship is strong because…"]
+    }
+  },
+  "y9-b1-1d": {
+    "outcomes": ["9.4b", "9.4c", "9.6e", "9.1b", "9.1c"],
+    "check": [
+      { "q": "How many kinds of friendship did Aristotle describe?", "options": ["Three", "Two", "Four"] },
+      { "q": "Which kind of friendship did Aristotle believe lasts?", "options": ["The good friend", "The useful friend", "The fun friend"], "why": "The good friend likes you for who you are, not for what you provide." },
+      { "q": "Which sentence shows the most conviction?", "options": ["Loyalty is the most important quality in a friend.", "I think loyalty might be quite important.", "Loyalty is perhaps useful sometimes.", "Some people say loyalty matters."], "why": "It states an opinion as if it were a fact, with no 'I think' or 'perhaps'." },
+      { "q": "Fun friendships usually begin slowly.", "tf": false, "why": "The text says they 'begin quickly' and can vanish just as quickly." }
+    ],
+    "listening": {
+      "title": "A class debate: honesty or loyalty?",
+      "text": "Good afternoon. I am going to argue that honesty matters more than loyalty. A loyal friend who lies to you is not protecting you; he is protecting himself. Last year my best friend told me that my speech for the school council was boring. I was hurt for a day. Then I rewrote it, and I won the election by twelve votes. Flattery would have cost me that victory. A true friend tells you the truth, because the truth is the only thing that helps.",
+      "questions": [
+        { "q": "What does the speaker think matters most?", "options": ["Honesty", "Loyalty", "A sense of humour"] },
+        { "q": "What did the speaker's friend criticise?", "options": ["A speech", "An essay", "A painting"] },
+        { "q": "By how many votes did the speaker win?", "options": ["Twelve", "Two", "Twenty"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Which quality matters most in a friend? Give your opinion with conviction.",
+      "points": ["State your claim as a fact", "Give a reason with 'because'", "Add one short example"],
+      "starters": ["The most important quality in a friend is…", "This matters because…", "Anyone can…, but only a real friend…"]
+    }
+  },
+  "y9-b1-1e": {
+    "outcomes": ["9.4k", "9.4g", "9.4e", "9.1d", "9.1f"],
+    "check": [
+      { "q": "Where was the bench?", "options": ["Behind the science block", "At the station", "In the park"] },
+      { "q": "'tick, tick, hiss' is an example of…", "options": ["onomatopoeia", "metaphor", "rhyme", "enjambment"], "why": "The words imitate the sound of the radio." },
+      { "q": "What does 'We shook hands, like bank managers' suggest?", "options": ["The friends have become formal and distant", "The friends are now rich", "The friends work in a bank", "The friends are angry"], "why": "Old friends who once sat in easy silence now behave like polite strangers." },
+      { "q": "Type the word: a group of lines in a poem is called a ___.", "gap": ["stanza", "verse"] }
+    ],
+    "listening": {
+      "title": "A poem to hear: The River Friend",
+      "text": "My friend is a river that runs past my door.\nSome summers it whispers; some winters it roars.\nIt carries my secrets away to the sea\nand never once tells what it heard about me.\nWhen I am a stone, it flows patiently round.\nWhen I am a boat, it lifts me from the ground.\nI do not ask where it has been or will go.\nIt comes back each morning. That is all I need to know.",
+      "questions": [
+        { "q": "What is the friend compared to?", "options": ["A river", "A boat", "The sea"] },
+        { "q": "'My friend is a river' is…", "options": ["a metaphor", "a simile", "onomatopoeia"], "why": "It says the friend is a river, without 'like' or 'as'." },
+        { "q": "What does the river do with the speaker's secrets?", "options": ["Carries them away and never tells", "Shares them with the sea", "Forgets them at once"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Read 'The Bench' aloud. Then say which line you find most powerful and why.",
+      "points": ["Pause where the sense needs it, not at every line end", "Name the line you chose", "Explain the effect of one word in it"],
+      "starters": ["The line I find most powerful is…", "The word '…' suggests…", "This makes the reader feel…"]
+    }
+  },
+  "y9-b2-a": {
+    "outcomes": ["9.4b", "9.4e", "9.4h", "9.5e", "9.1b"],
+    "check": [
+      { "q": "In the book extract (pages 23 to 25), at what time was Mr Fogg expected home?", "options": ["Midnight", "Seven o'clock", "Eight o'clock", "Noon"], "why": "Passepartout protests: 'But it is not midnight.'" },
+      { "q": "How long does Fogg give Passepartout before they leave?", "options": ["Ten minutes", "Eighty minutes", "One hour"] },
+      { "q": "What has Passepartout forgotten to do?", "options": ["Turn off the gas in his room", "Pack the cloak", "Lock the front door", "Bring the tickets"], "why": "Fogg replies coolly that it will burn at Passepartout's expense." },
+      { "q": "Which sentence uses a semicolon correctly?", "options": ["The train was late; we waited on the platform.", "The train; was late.", "We packed shirts; and socks.", "Because it rained; we stayed at home."], "why": "A semicolon joins two complete, related clauses. You could replace it with a full stop." },
+      { "q": "Type the word: 'journey' comes from the French 'journée', the distance travelled in one ___.", "gap": ["day"] }
+    ],
+    "listening": {
+      "title": "Planning a round-the-world trip",
+      "text": "Omar: If you could go round the world, where would you start?\nLina: Istanbul. Then I would take the train east, because you see more from a train window than from a plane.\nOmar: How long would it take?\nLina: Not eighty days! About six weeks, I think. I would stop in Delhi, Singapore and Tokyo.\nOmar: And what would you pack?\nLina: One small rucksack. Mr Fogg took two shirts; I would take three.\nOmar: What about your phone?\nLina: I would take it, but only for the maps.",
+      "questions": [
+        { "q": "Where would Lina start her journey?", "options": ["Istanbul", "Delhi", "Tokyo"] },
+        { "q": "Why does she prefer the train?", "options": ["You see more from the window", "It is cheaper", "It is faster than a plane"] },
+        { "q": "How many shirts would Lina take?", "options": ["Three", "Two", "Eighty"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Where would you go on a round-the-world journey, and how would it differ from Phileas Fogg's journey in 1872?",
+      "points": ["Three places you would visit", "How you would travel and what you would pack", "One difference between travel now and in the nineteenth century"],
+      "starters": ["I would begin my journey in…", "Unlike Mr Fogg, I would…", "In 1872 travellers had to…, whereas today…"]
+    }
+  },
+  "y9-b2-r": {
+    "outcomes": ["9.4a", "9.4h", "9.5e", "9.1a", "9.1b"],
+    "check": [
+      { "q": "When did the train leave?", "options": ["At midnight, two hours late", "At dawn", "Some time after three"] },
+      { "q": "What does the old man give the narrator?", "options": ["An orange", "A piece of bread", "A blanket"] },
+      { "q": "How do we know the narrator has relaxed by dawn?", "options": ["The bag is on the floor and the narrator is asleep", "The narrator holds the bag more tightly", "The narrator leaves the compartment"], "why": "Earlier the narrator lay awake 'holding my bag against my chest'." },
+      { "q": "Which line of dialogue is punctuated correctly?", "options": ["'Is this bunk taken?' I asked.", "'Is this bunk taken'? I asked.", "'Is this bunk taken' I asked?", "Is this bunk taken? 'I asked.'"], "why": "The question mark belongs to the spoken words, so it goes inside the speech marks." }
+    ],
+    "listening": {
+      "title": "Station announcement",
+      "text": "Attention, please. The 9.15 express to the coast is delayed by forty minutes because of a fallen tree on the line. It will now leave from platform six, not platform two. Passengers for the airport should take the 9.30 bus from outside the main entrance; your train tickets will be accepted on the bus. The station cafe is open until ten o'clock. We apologise for the delay and thank you for your patience.",
+      "questions": [
+        { "q": "How long is the delay?", "options": ["Forty minutes", "Fifteen minutes", "Two hours"] },
+        { "q": "Which platform will the express leave from?", "options": ["Platform six", "Platform two", "Platform nine"] },
+        { "q": "How should passengers for the airport travel?", "options": ["On the 9.30 bus", "On the delayed express", "By taxi from the cafe"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a journey you remember well, in the order it happened.",
+      "points": ["Where and when it began", "One thing you saw or heard on the way", "How you felt when you arrived"],
+      "starters": ["The journey began…", "After a while…", "By the time we arrived…"]
+    }
+  },
+  "y9-b2-w": {
+    "outcomes": ["9.6c", "9.6b", "9.5b", "9.1e", "9.1a"],
+    "check": [
+      { "q": "Which of these is a superlative?", "options": ["the clearest", "clearer", "clear", "clearly"] },
+      { "q": "Type the superlative of 'good': the ___.", "gap": ["best"], "why": "Good, better, best is irregular." },
+      { "q": "The letter begins 'Dear Sir or Madam', so it should end…", "options": ["Yours faithfully", "Yours sincerely", "Love from", "Bye for now"], "why": "Use 'Yours faithfully' when you do not know the reader's name." },
+      { "q": "In the advert, children stay free if you book before 1 June.", "tf": true }
+    ],
+    "listening": {
+      "title": "A phone call to a hotel",
+      "text": "Receptionist: Good morning, Sea View Hotel. How can I help?\nCaller: Good morning. I would like to ask about a room for two nights, from the tenth of July.\nReceptionist: Certainly. We have a double room at sixty pounds a night, including breakfast.\nCaller: Is there a lift? My father cannot manage stairs.\nReceptionist: Yes, there is a lift to every floor.\nCaller: Excellent. And how far is the beach?\nReceptionist: Five minutes on foot.\nCaller: Thank you. I will confirm by email this afternoon.",
+      "questions": [
+        { "q": "How many nights does the caller want?", "options": ["Two", "Five", "Ten"] },
+        { "q": "What does the price of sixty pounds include?", "options": ["Breakfast", "Dinner", "A sea view"] },
+        { "q": "Why does the caller ask about a lift?", "options": ["Her father cannot manage stairs", "She has heavy luggage", "The room is on the top floor"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Role-play: telephone a hotel and ask politely about a family holiday.",
+      "points": ["Say why you are calling", "Ask three questions: price, dates and facilities", "Thank the receptionist and end politely"],
+      "starters": ["Good morning, I am calling to enquire about…", "Could you tell me…", "I would be grateful if…"]
+    }
+  },
+  "y9-b3-r": {
+    "outcomes": ["9.4a", "9.3a", "9.5c", "9.1a", "9.1c"],
+    "check": [
+      { "q": "Which of Yusuf's questions is a closed question?", "options": ["Do you like teaching?", "What made you want to become a teacher?", "How has school changed since you started?"], "why": "It can be answered in one word, and Mrs Farah does exactly that." },
+      { "q": "What did Mrs Farah want to be at first?", "options": ["An engineer", "A doctor", "A pilot"] },
+      { "q": "Type the contraction of 'did not'.", "gap": ["didn't"] },
+      { "q": "What will Mrs Farah miss most?", "options": ["The moment a student finally understands", "The long holidays", "The new technology", "Her colleagues"] }
+    ],
+    "listening": {
+      "title": "Interview with the school cook",
+      "text": "Sara: Mr Aziz, how long have you cooked at our school?\nMr Aziz: Seventeen years. I started when the kitchen had only one oven.\nSara: What is the hardest part of your job?\nMr Aziz: Mondays! Six hundred hungry students, and everybody wants chips.\nSara: What do you enjoy most?\nMr Aziz: When a student comes back and asks for the recipe. Last week a boy asked how to make my lentil soup for his grandmother.\nSara: Finally, what would you change?\nMr Aziz: I'd make lunch ten minutes longer. Nobody should eat in a hurry.",
+      "questions": [
+        { "q": "How long has Mr Aziz cooked at the school?", "options": ["Seventeen years", "Seven years", "Seventy years"] },
+        { "q": "What does he find hardest?", "options": ["Mondays", "Making soup", "Washing up"] },
+        { "q": "What would he change?", "options": ["He would make lunch ten minutes longer", "He would buy a second oven", "He would stop serving chips"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Interview a partner or a family member about their school days. If you are alone, ask and answer five questions aloud.",
+      "points": ["Ask open questions with what, how and why", "Ask one follow-up question", "Thank the person at the end"],
+      "starters": ["What do you remember about…", "How did you feel when…", "Why did you…"],
+      "seconds": 90
+    }
+  },
+  "y9-b3-w": {
+    "outcomes": ["9.6a", "9.5d", "9.5a", "9.6g", "9.1b"],
+    "check": [
+      { "q": "'Although I held her hand tightly, she gently opened my fingers.' This is a…", "options": ["complex sentence", "simple sentence", "compound sentence"], "why": "'Although…' is a subordinate clause attached to a main clause." },
+      { "q": "Type the adverb made from 'happy'.", "gap": ["happily"], "why": "When the adjective ends in -y, change y to i and add -ly." },
+      { "q": "Who does the writer now believe was the brave one?", "options": ["The writer's mother", "Miss Dalia", "The writer"] },
+      { "q": "Which word joins two main clauses to make a compound sentence?", "options": ["but", "although", "because", "when"] }
+    ],
+    "listening": {
+      "title": "My first day at secondary school",
+      "text": "I remember my first day at secondary school very clearly. I was eleven, and my blazer was so big that the sleeves covered my hands. I got lost twice before lunch. The second time, an older girl found me standing nervously outside the science labs, and she walked me all the way to my classroom. She did not laugh at me, although I was nearly crying. Her name was Huda. Three years later, I do the same for new students every September.",
+      "questions": [
+        { "q": "How old was the speaker?", "options": ["Eleven", "Five", "Thirteen"] },
+        { "q": "Where did the older girl find the speaker?", "options": ["Outside the science labs", "In the canteen", "At the school gate"] },
+        { "q": "What does the speaker do now?", "options": ["Helps new students every September", "Avoids the science labs", "Wears a smaller blazer"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Talk about your earliest memory of school.",
+      "points": ["Set the scene: where, when, how old you were", "One person you remember", "How you see that day now"],
+      "starters": ["I started school when…", "The person I remember best is…", "Looking back, …"]
+    }
+  },
+  "y9-b4-r": {
+    "outcomes": ["9.4c", "9.4d", "9.3a", "9.1a", "9.1b"],
+    "check": [
+      { "q": "How long are Layla's shifts?", "options": ["Twelve hours", "Eight hours", "Four hours"] },
+      { "q": "'Learning the ropes' means…", "options": ["learning how to do a job", "learning to tie knots", "being punished", "climbing"] },
+      { "q": "How many calls does her crew answer on an average day?", "options": ["Eight", "Four", "Twelve"] },
+      { "q": "Layla would like to change jobs.", "tf": false, "why": "She says: 'Not a chance.'" }
+    ],
+    "listening": {
+      "title": "Careers talk: a vet",
+      "text": "Thank you for inviting me. I have been a vet for eleven years. People think my job is all kittens and puppies, but yesterday I treated a horse, two parrots and a snake with a cold. I studied for five years at university, and the training never really stops. The best part is sending a healthy animal home. The worst part is the hours: animals do not get ill only between nine and five. If you want this job, you need good science grades, strong nerves and a lot of patience.",
+      "questions": [
+        { "q": "How long has the speaker been a vet?", "options": ["Eleven years", "Five years", "Nine years"] },
+        { "q": "Which animal did the vet NOT treat yesterday?", "options": ["A rabbit", "A horse", "A parrot", "A snake"] },
+        { "q": "What is the worst part of the job?", "options": ["The hours", "The science", "The snakes"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a job you would like to do and explain why it suits you.",
+      "points": ["What the job involves", "The skills or qualifications it needs", "Why it suits you"],
+      "starters": ["The job I would most like to do is…", "To qualify, you need…", "It would suit me because…"]
+    }
+  },
+  "y9-b4-w": {
+    "outcomes": ["9.6b", "9.6d", "9.5b", "9.5d", "9.1b"],
+    "check": [
+      { "q": "Type the missing word: 'If I had asked yesterday, I would not ___ looked so foolish.'", "gap": ["have"], "why": "Third conditional: if + had + past participle, would have + past participle." },
+      { "q": "Which sentence is a third conditional?", "options": ["If I had left earlier, I would have caught the bus.", "If I leave early, I will catch the bus.", "If I left early, I would catch the bus.", "I left early and caught the bus."] },
+      { "q": "Which transition shows two things happening at the same time?", "options": ["Meanwhile", "Finally", "First", "Eventually"] },
+      { "q": "How do we know the writer still has a job?", "options": ["Mr Karam says, 'Same time tomorrow.'", "Mr Karam pays him", "He is given a new apron"] }
+    ],
+    "listening": {
+      "title": "Voice message after a first day",
+      "text": "Hi Mum, it's me. I have just finished my first day at the garden centre. First, I watered about a thousand plants. Then the manager showed me how to use the till, and after that I helped an old lady carry compost to her car. She gave me a mint! The only bad moment was when I knocked over a display of flowerpots. If I had looked behind me, it would not have happened. Anyway, they want me back on Saturday. I will be home by six. Save me some dinner!",
+      "questions": [
+        { "q": "Where does the speaker work?", "options": ["At a garden centre", "At a bakery", "At a supermarket"] },
+        { "q": "What did the old lady give the speaker?", "options": ["A mint", "A plant", "Some money"] },
+        { "q": "What went wrong?", "options": ["The speaker knocked over some flowerpots", "The speaker broke the till", "The speaker arrived late"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Tell the story of a first day, real or imagined, at a job, a club or a school.",
+      "points": ["Use three transitions: first, then, eventually", "One thing that went wrong", "One sentence beginning 'If I had…'"],
+      "starters": ["First, I arrived…", "Meanwhile, …", "If I had known…, I would have…"]
+    }
+  }
+}

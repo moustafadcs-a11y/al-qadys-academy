@@ -1,0 +1,186 @@
+{
+  "y9-b5-r": {
+    "outcomes": ["9.4g", "9.4h", "9.5e", "9.1a", "9.1b"],
+    "check": [
+      { "q": "For how long had there been no wind?", "options": ["Eleven days", "A week", "A month"] },
+      { "q": "What do the paired dashes do in 'the dogs of the village - usually the loudest citizens - lay in doorways'?", "options": ["Add extra information in the middle of the sentence", "Show that someone is speaking", "End the sentence", "Replace a question mark"] },
+      { "q": "How does the grandfather know that rain is coming?", "options": ["He feels it in his leg", "He has heard the forecast", "He has seen the storm clouds"], "why": "He 'trusted his knees more than any forecast' and is rubbing his left leg." },
+      { "q": "Which detail creates an ominous atmosphere?", "options": ["The light turned yellow, then green.", "Her grandfather sat on the step.", "She reached the top field.", "The goats were at the gate."], "why": "Unnatural colours in the sky warn that something violent is coming." }
+    ],
+    "listening": {
+      "title": "Weather forecast",
+      "text": "Good evening. Here is the forecast for tomorrow. The morning will begin dry and bright in the north, with temperatures of around eighteen degrees. However, heavy rain will arrive from the west by midday, and strong winds are expected along the coast. Drivers should take extra care in the afternoon. In the south, it will stay cloudy but dry until evening. Thursday looks better for everyone: sunshine, light winds and a high of twenty-two degrees. Do not put your umbrella away yet, though.",
+      "questions": [
+        { "q": "When will the heavy rain arrive?", "options": ["By midday", "In the early morning", "In the evening"] },
+        { "q": "Where will the rain come from?", "options": ["The west", "The north", "The south"] },
+        { "q": "What is Thursday's highest temperature?", "options": ["Twenty-two degrees", "Eighteen degrees", "Twelve degrees"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe today's weather and how it changes the mood of the people around you.",
+      "points": ["Precise weather words, not 'nice' or 'bad'", "Details from two different senses", "How the weather affects people's mood"],
+      "starters": ["This morning the sky is…", "You can hear…", "Weather like this makes people…"]
+    }
+  },
+  "y9-b5-w": {
+    "outcomes": ["9.6g", "9.6e", "9.5b", "9.5d", "9.1b"],
+    "check": [
+      { "q": "Change to reported speech: 'I am tired,' she said.", "options": ["She said that she was tired.", "She said that I am tired.", "She said that she is tired.", "She says she was tired."], "why": "The tense moves back (am becomes was) and the pronoun changes (I becomes she)." },
+      { "q": "Type the word: very light rain is called ___.", "gap": ["drizzle"] },
+      { "q": "Which detail appears in both descriptions of the square?", "options": ["The fountain", "The mayor", "A dog", "A bus"], "why": "Keeping the same details fixed makes the contrast between noon and four o'clock clear." },
+      { "q": "What did the mayor promise?", "options": ["The council would repair the drains before winter", "A new fountain", "Free coffee for everyone"] }
+    ],
+    "listening": {
+      "title": "News report: after the storm",
+      "text": "Reporter: I am standing in Market Street, where last night's storm has left its mark. A tree has fallen across the road, and three shops were flooded. I spoke to the owner of the bookshop.\nOwner: The water came under the door at about two in the morning. We lost every book on the bottom shelf.\nReporter: The fire service said that they had received over ninety calls during the night. Nobody was hurt. The council has promised that the road will be open again by tomorrow evening.",
+      "questions": [
+        { "q": "How many shops were flooded?", "options": ["Three", "Two", "Ninety"] },
+        { "q": "When did the water come into the bookshop?", "options": ["At about two in the morning", "At midnight", "At dawn"] },
+        { "q": "How many calls did the fire service receive?", "options": ["Over ninety", "Exactly nineteen", "About nine"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Ask three people about today's weather (or imagine their answers), then report what they said.",
+      "points": ["Use 'said that' and 'told me that'", "Move each tense back", "Finish with your own opinion of the weather"],
+      "starters": ["My brother said that…", "My teacher told me that…", "Personally, I think…"]
+    }
+  },
+  "y9-b6-r": {
+    "outcomes": ["9.4a", "9.4d", "9.4h", "9.5b", "9.1c"],
+    "check": [
+      { "q": "Why has Idris been confined to the house?", "options": ["He hurt his leg climbing a wall", "He is being punished", "He has a fever"] },
+      { "q": "When does the lark sing loudest?", "options": ["When the door is open and it can see the hills", "At night", "When it is given seed"] },
+      { "q": "Choose the correct word: 'If only I ___ not climbed that wall.'", "options": ["had", "have", "did", "would"], "why": "For a regret about the past, use had + past participle." },
+      { "q": "'One of us should.' What is Idris's motive for opening the cage?", "options": ["He understands how it feels to be trapped", "He wants to annoy his father", "The bird is too noisy"] }
+    ],
+    "listening": {
+      "title": "A conversation about zoos",
+      "text": "Maya: I wish zoos did not exist. Animals should be free.\nKareem: I used to think that. Then I visited a zoo that breeds rare turtles and releases them into the sea.\nMaya: But a lion in a cage is still a lion in a cage.\nKareem: True. I wish every zoo had enough space. Some do not.\nMaya: So you agree with me!\nKareem: Partly. If only people protected wild places, we would not need zoos at all.\nMaya: Then let us write to the council about the wetland, not about the zoo.\nKareem: Agreed.",
+      "questions": [
+        { "q": "What does Maya think at the start?", "options": ["Zoos should not exist", "Zoos need more lions", "Zoos are too expensive"] },
+        { "q": "What does the zoo Kareem visited do?", "options": ["Breeds rare turtles and releases them", "Keeps lions in small cages", "Sells animals to other zoos"] },
+        { "q": "What do they decide to write to the council about?", "options": ["The wetland", "The zoo", "The turtles"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Talk about a time when you wanted more freedom than you had.",
+      "points": ["What you wanted to do and who said no", "One sentence with 'I wish'", "One sentence with 'If only'"],
+      "starters": ["When I was younger, I was not allowed to…", "I wish I could…", "If only I had…"]
+    }
+  },
+  "y9-b6-w": {
+    "outcomes": ["9.4i", "9.3b", "9.6f", "9.5e", "9.1d"],
+    "check": [
+      { "q": "Who narrates this version of the story?", "options": ["The lark", "Idris", "Idris's father"] },
+      { "q": "Which phrase shows a cage belonging to more than one bird?", "options": ["the birds' cage", "the bird's cage", "the birds cage", "the birds's cage"], "why": "Plural owners ending in -s add only an apostrophe." },
+      { "q": "Why does the lark stay silent when the cage is moved?", "options": ["It expects cleaning and the dark cupboard", "It is asleep", "It is afraid of the boy"] },
+      { "q": "Type a comparing word: 'The family see a pet, ___ Idris sees a prisoner.'", "gap": ["whereas", "while", "but"] }
+    ],
+    "listening": {
+      "title": "Two diaries, one football match",
+      "text": "Hana: Saturday. We won four goals to one, and I scored twice. The pitch was perfect and the crowd was wonderful. It was the best match of my life.\nJoud: Saturday. We lost four goals to one. The pitch was muddy, the referee's whistle never stopped, and the crowd laughed when I slipped. I am never playing in goal again.\nHana: Their goalkeeper looked upset at the end, so I shook her hand.\nJoud: One of their players shook my hand afterwards. That was the only good moment of the day.",
+      "questions": [
+        { "q": "What was the score?", "options": ["Four goals to one", "Two goals to one", "Four goals to two"] },
+        { "q": "Which position does Joud play?", "options": ["Goalkeeper", "Striker", "Referee"] },
+        { "q": "Which moment do both girls describe?", "options": ["The handshake", "The first goal", "The muddy pitch"], "why": "The same event is seen from two viewpoints." }
+      ]
+    },
+    "speaking": {
+      "prompt": "Retell a story or event you know well from another character's point of view.",
+      "points": ["Keep the events the same", "Notice different details from the usual narrator", "Show a different attitude to what happens"],
+      "starters": ["Nobody ever asks what I thought, but…", "From where I was standing…", "What the others did not know was…"]
+    }
+  },
+  "y9-b7-r": {
+    "outcomes": ["9.4a", "9.4g", "9.5b", "9.5e", "9.1a"],
+    "check": [
+      { "q": "Which sentence is in the passive?", "options": ["Lettuces are grown in towers.", "The window woke me at six.", "He was smiling.", "I asked him what it felt like."], "why": "Passive: be + past participle. We are not told who grows them." },
+      { "q": "How does the narrator get to school?", "options": ["On a moving pavement", "In a flying car", "By bus"] },
+      { "q": "What does the ellipsis in 'It felt...' suggest?", "options": ["The grandfather cannot or will not finish the thought", "The grandfather has forgotten the question", "The grandfather is angry"] },
+      { "q": "Type the missing word to make it passive: 'They clean the streets at night' becomes 'The streets ___ cleaned at night.'", "gap": ["are"] }
+    ],
+    "listening": {
+      "title": "Museum audio guide, 2090",
+      "text": "Welcome to Gallery Four: Everyday Life in the Twenty-twenties. On your left you can see a smartphone. These were carried by almost everyone and were checked, on average, ninety-six times a day. In the glass case ahead is a set of car keys. Cars were driven by humans until 2041, when the last driving licence was issued. Finally, look up. The object hanging from the ceiling is a paper book. Books like this were printed in their millions... and, we are happy to say, they still are.",
+      "questions": [
+        { "q": "How often were smartphones checked each day?", "options": ["Ninety-six times", "Sixty-nine times", "Nine times"] },
+        { "q": "When was the last driving licence issued?", "options": ["2041", "2090", "2014"] },
+        { "q": "What is hanging from the ceiling?", "options": ["A paper book", "A set of car keys", "A smartphone"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Predict what an ordinary school day will be like in fifty years.",
+      "points": ["How students will travel and learn", "One thing that will be done by machines (use the passive)", "One thing that will never change"],
+      "starters": ["In fifty years, lessons will be…", "Homework will be marked by…", "One thing that will not change is…"]
+    }
+  },
+  "y9-b7-w": {
+    "outcomes": ["9.6a", "9.6d", "9.5d", "9.6g", "9.1b"],
+    "check": [
+      { "q": "'I am going to be an architect.' Why does the writer use 'going to'?", "options": ["The plan is already made", "It is only a guess", "It happened in the past", "It is more polite"] },
+      { "q": "Type the noun made from 'happy' with -ness.", "gap": ["happiness"] },
+      { "q": "Which of these is a subordinate clause?", "options": ["unless my mother finds a way to stop me", "I will live abroad for a while", "Architects will rarely draw by hand"], "why": "It begins with 'unless' and cannot stand alone as a sentence." },
+      { "q": "Which adverb tells us how often?", "options": ["rarely", "abroad", "quickly", "upwards"] }
+    ],
+    "listening": {
+      "title": "Plans and predictions",
+      "text": "Adam: What are you going to do after Year 11?\nReem: I am going to study science. I have already chosen my subjects.\nAdam: And after that?\nReem: I think I will become a marine biologist, but I am not sure. What about you?\nAdam: I am going to spend the summer working in my uncle's garage. After that... who knows? Perhaps I will design electric cars.\nReem: You will be famous.\nAdam: I will be tired. Cars are hard work.",
+      "questions": [
+        { "q": "What is Reem going to study?", "options": ["Science", "Art", "History"] },
+        { "q": "Where is Adam going to work this summer?", "options": ["In his uncle's garage", "In a science laboratory", "At a car factory"] },
+        { "q": "Which sentence is a prediction, not a fixed plan?", "options": ["I think I will become a marine biologist.", "I am going to study science.", "I am going to spend the summer working."], "why": "'Will' is used for what the speaker believes; 'going to' for plans already made." }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe your life ten years from now.",
+      "points": ["One plan with 'going to'", "Two predictions with 'will'", "A reason with 'because' or 'although'"],
+      "starters": ["In ten years I will be…", "I am going to…", "Although it will be difficult, …"]
+    }
+  },
+  "y9-b8-r": {
+    "outcomes": ["9.4c", "9.4a", "9.3a", "9.1a", "9.1c"],
+    "check": [
+      { "q": "Which of these is a fact?", "options": ["The first powered flight was in December 1903.", "Flight has made the world kinder.", "It was the most astonishing century of travel.", "The dream was worth it."], "why": "A fact can be checked and proved." },
+      { "q": "Roughly what share of the world's carbon dioxide emissions comes from aviation?", "options": ["Two per cent", "Ten per cent", "Twenty per cent"] },
+      { "q": "Which word signals that the writer is turning to the costs of flight?", "options": ["Yet", "Then", "For", "What"] },
+      { "q": "The writer believes that the dream of flying was worth it.", "tf": true, "why": "'Was the dream worth it? I believe it was.'" }
+    ],
+    "listening": {
+      "title": "Class debate: should short flights be banned?",
+      "text": "Chair: Our motion is that flights shorter than five hundred kilometres should be banned. Farah, you are in favour.\nFarah: Yes. A train from here to the capital takes three hours and produces far less pollution than a plane. In my opinion, flying that distance is simply lazy.\nChair: Tariq, you disagree.\nTariq: I do. Not every town has a fast railway. My cousin lives on an island, and the ferry takes nine hours. For her, the plane is a necessity, not a luxury.\nChair: Thank you both. We will now vote.",
+      "questions": [
+        { "q": "Which flights does the motion want to ban?", "options": ["Flights shorter than five hundred kilometres", "All flights", "Flights longer than nine hours"] },
+        { "q": "How long does the train to the capital take?", "options": ["Three hours", "Nine hours", "Five hours"] },
+        { "q": "Which statement is Farah's opinion, not a fact?", "options": ["Flying that distance is simply lazy.", "The train takes three hours.", "The motion is about short flights."] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Give a one-minute speech for or against this statement: 'People should fly less.'",
+      "points": ["State your position clearly", "Give one fact and one opinion", "Answer one point from the other side"],
+      "starters": ["I strongly believe that…", "It is a fact that…", "Some people argue that…, but…"]
+    }
+  },
+  "y9-b8-w": {
+    "outcomes": ["9.6a", "9.6d", "9.6c", "9.6i", "9.1c"],
+    "check": [
+      { "q": "Which connective shows cause and effect?", "options": ["consequently", "whereas", "similarly", "however"] },
+      { "q": "Which connective shows contrast?", "options": ["however", "therefore", "because", "in the same way"] },
+      { "q": "In the five-paragraph plan, what goes in paragraph four?", "options": ["The opposing view and your reply to it", "Your strongest reason", "The conclusion", "The introduction"] },
+      { "q": "Type a contrast word: 'Trains are slow, ___ planes are fast.'", "gap": ["whereas", "while", "but"] }
+    ],
+    "listening": {
+      "title": "A teacher's feedback on an essay",
+      "text": "Yasmin, this is a strong essay. Your position is clear from the first paragraph, and your example about the air ambulance is excellent. Two things to improve. First, you use 'however' six times; try 'on the other hand' or 'whereas' instead. Secondly, your fourth paragraph mentions the opposing view but does not answer it. Add one sentence explaining why you still disagree. Your conclusion is good, although it repeats your introduction almost word for word. Rewrite it, and this will be a top-grade essay.",
+      "questions": [
+        { "q": "Which example does the teacher praise?", "options": ["The air ambulance", "The fast train", "The island ferry"] },
+        { "q": "How many times does Yasmin use 'however'?", "options": ["Six", "Four", "Two"] },
+        { "q": "What is wrong with the fourth paragraph?", "options": ["It does not answer the opposing view", "It is too long", "It has no example"] }
+      ]
+    },
+    "speaking": {
+      "prompt": "Argue for or against this statement: 'Every student should learn to cook at school.'",
+      "points": ["Your position in the first sentence", "Two reasons, each with an example", "The other side, and why you still disagree"],
+      "starters": ["In my view, …", "As a result, …", "It is true that…; however, …"]
+    }
+  }
+}

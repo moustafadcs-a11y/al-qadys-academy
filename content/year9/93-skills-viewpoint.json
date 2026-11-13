@@ -1,0 +1,195 @@
+{
+  "id": "y9-u4",
+  "title": "Writing your viewpoint",
+  "description": "Argue a case clearly, persuasively and accurately.",
+  "lessons": [
+    {
+      "id": "y9-u4-l1",
+      "title": "Building an argument",
+      "summary": "Plan and write a clear argument with reasons, evidence and a counter-argument.",
+      "minutes": 50,
+      "objectives": [
+        "State a clear point of view",
+        "Support each point with a reason and an example",
+        "Answer a counter-argument"
+      ],
+      "notes": [
+        {
+          "heading": "One paragraph, one point",
+          "body": "Each paragraph should make one point. Open with a topic sentence, give a reason, add an example or fact, then link back to the question."
+        },
+        {
+          "heading": "Answer the other side",
+          "body": "A strong argument mentions the opposing view and then answers it: 'Some people argue that... However, ...'. This shows you have thought about the issue."
+        },
+        {
+          "heading": "Persuasive tools",
+          "body": "Use direct address ('you'), rhetorical questions, groups of three, facts and a short personal example. Use them with care: one of each is usually enough."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "counter-argument",
+          "meaning": "the opposing point of view"
+        },
+        {
+          "term": "topic sentence",
+          "meaning": "the sentence that gives the main idea of a paragraph"
+        },
+        {
+          "term": "rhetorical question",
+          "meaning": "a question asked for effect, not for an answer"
+        }
+      ],
+      "source": {
+        "title": "Should homework be banned?",
+        "type": "Non-fiction: opinion article",
+        "attribution": "Original text written for this course",
+        "text": "Every evening, in homes across the country, the same argument begins. A tired child sits in front of a worksheet. A tired parent stands over them. Nobody is learning anything except how to dislike learning.\n\nHomework is supposed to help students practise what they have been taught. In reality, it often does the opposite. A student who understood the lesson gains little from twenty more questions. A student who did not understand it simply practises getting it wrong.\n\nThen there is the question of time. Young people need sleep, exercise and conversation as much as they need algebra. Is it any surprise that they are exhausted when the school day never really ends?\n\nSome people argue that homework teaches discipline. They have a point: adults must often work when they would rather not. However, discipline can be learned in many ways, from sport to music to helping at home, and none of them involves a worksheet at ten o'clock at night.\n\nI am not suggesting that students should do nothing. Reading for pleasure, finishing a project they care about, revising before an exam: these are worth doing. Homework for its own sake is not."
+      },
+      "questions": [
+        {
+          "q": "'Mobile phones should be banned in schools.' Write an article for your school magazine in which you argue for or against this statement.",
+          "marks": 20,
+          "guidance": [
+            "A clear viewpoint from the first paragraph",
+            "Three or four developed points, one per paragraph",
+            "A counter-argument that is answered",
+            "Persuasive devices used with control",
+            "A strong ending and accurate writing"
+          ]
+        },
+        {
+          "q": "What is the writer's main argument in the homework article? Summarise it in two or three sentences.",
+          "marks": 4,
+          "guidance": [
+            "Homework set as routine does not help learning",
+            "It takes time needed for rest and other activities",
+            "Meaningful independent work is still worthwhile",
+            "Written in the student's own words"
+          ]
+        },
+        {
+          "q": "How does the writer deal with the opposing view in paragraph four?",
+          "marks": 4,
+          "guidance": [
+            "States the opposing view fairly: homework 'teaches discipline'",
+            "Partly agrees: 'They have a point'",
+            "Turns with 'However' and offers alternatives",
+            "This makes the writer seem reasonable and the argument stronger"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Write a topic sentence for a paragraph arguing that school should start later in the morning.",
+          "marks": 2,
+          "model": "Teenagers learn best when they have had enough sleep, and an early start makes that almost impossible."
+        },
+        {
+          "q": "Write a counter-argument paragraph for the statement 'Zoos should be closed', arguing in favour of closing them.",
+          "marks": 5,
+          "model": "Some people argue that zoos protect endangered animals, and it is true that a few species survive only because of breeding programmes. However, most animals in zoos are not endangered at all. If protection is the real aim, the money would do far more good guarding wild habitats than building bigger cages."
+        },
+        {
+          "q": "Find one rhetorical question in the homework article and explain its effect.",
+          "marks": 3,
+          "model": "'Is it any surprise that they are exhausted when the school day never really ends?' The question makes the answer seem obvious, so the reader agrees without being told to. It also makes homework sound like an unfair extension of school."
+        }
+      ]
+    },
+    {
+      "id": "y9-u4-l2",
+      "title": "Accurate, powerful sentences",
+      "summary": "Vary your sentences and punctuate them correctly for effect.",
+      "minutes": 40,
+      "objectives": [
+        "Use simple, compound and complex sentences",
+        "Avoid comma splices",
+        "Use colons, semicolons and dashes for effect"
+      ],
+      "notes": [
+        {
+          "heading": "Three sentence types",
+          "body": "A simple sentence has one main clause. A compound sentence joins two main clauses with 'and', 'but' or 'so'. A complex sentence adds a subordinate clause with words like 'because', 'although' or 'when'."
+        },
+        {
+          "heading": "The comma splice",
+          "body": "Two complete sentences cannot be joined by a comma alone. 'I was late, the bus had gone' is wrong. Use a full stop, a semicolon or a joining word: 'I was late; the bus had gone.'"
+        },
+        {
+          "heading": "Punctuation for effect",
+          "body": "A colon introduces an explanation or a list. A semicolon links two closely related sentences. A dash adds a sudden thought. A very short sentence after long ones creates emphasis."
+        }
+      ],
+      "vocab": [
+        {
+          "term": "main clause",
+          "meaning": "a group of words that makes sense as a sentence"
+        },
+        {
+          "term": "subordinate clause",
+          "meaning": "a clause that depends on a main clause"
+        },
+        {
+          "term": "comma splice",
+          "meaning": "the error of joining two sentences with only a comma"
+        }
+      ],
+      "source": {
+        "title": "Why We Should Read",
+        "type": "Non-fiction: speech",
+        "attribution": "Original text written for this course",
+        "text": "I want to talk to you about the cheapest form of travel ever invented.\n\nIt needs no passport. It needs no ticket. It works on a crowded bus, in a waiting room or under the covers with a torch, and it can take you to places that no aeroplane will ever reach: the bottom of the ocean, the surface of Mars, the inside of another person's mind.\n\nI am talking, of course, about reading.\n\nSome of you will say that you do not have time. I understand; none of us has enough time. But the average teenager spends over three hours a day looking at a phone. Ten minutes of that - only ten - would be enough to finish a novel every month.\n\nAlthough films and games can tell wonderful stories, they do the imagining for you. A book is different. A book hands you the words and trusts you to build the world yourself.\n\nSo here is my challenge: tonight, before you sleep, read one page. Just one. Then see if you can stop."
+      },
+      "questions": [
+        {
+          "q": "Find one short sentence in the speech and explain why the speaker uses it.",
+          "marks": 3,
+          "guidance": [
+            "Examples: 'Just one.' / 'A book is different.' / 'It needs no ticket.'",
+            "Short sentences stand out after longer ones",
+            "They add emphasis and are easy for listeners to remember"
+          ]
+        },
+        {
+          "q": "Explain how the colon is used in the second paragraph and what effect it has.",
+          "marks": 3,
+          "guidance": [
+            "It introduces a list of examples of places",
+            "It creates a pause that builds expectation",
+            "The list of three moves from real to imaginary places for impact"
+          ]
+        },
+        {
+          "q": "Write a short speech to your class persuading them to try a new hobby. Use at least one colon, one semicolon and one very short sentence.",
+          "marks": 16,
+          "guidance": [
+            "Clear purpose and direct address to the audience",
+            "A mix of simple, compound and complex sentences",
+            "Colon, semicolon and short sentence used correctly",
+            "No comma splices",
+            "A memorable final line"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Correct the comma splice in three different ways: 'The rain stopped, we went outside.'",
+          "marks": 3,
+          "model": "The rain stopped. We went outside. / The rain stopped; we went outside. / When the rain stopped, we went outside."
+        },
+        {
+          "q": "Combine these into one complex sentence: 'She was nervous. She walked onto the stage. The audience was silent.'",
+          "marks": 3,
+          "model": "Although she was nervous, she walked onto the stage while the audience sat in silence."
+        },
+        {
+          "q": "Write a sentence about your town that uses a colon to introduce an explanation.",
+          "marks": 2,
+          "model": "My town has one great advantage: nothing is more than ten minutes away."
+        }
+      ]
+    }
+  ]
+}

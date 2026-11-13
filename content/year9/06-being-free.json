@@ -1,0 +1,153 @@
+{
+  "id": "y9-b6",
+  "title": "Student Book Unit 6: Being free",
+  "description": "Freedom, captivity, escape and seeing events through different eyes. Unit 6 starts on page 87 of your Student Book.",
+  "lessons": [
+    {
+      "id": "y9-b6-r",
+      "title": "Reading about freedom and captivity",
+      "summary": "Infer a character's motives and feelings and explain difficult words in context.",
+      "minutes": 45,
+      "book": { "section": "Unit 6: Being free", "pages": "87", "task": "Unit 6 starts on page 87. Read the texts about freedom and captivity your teacher sets, then practise inference on the companion text below." },
+      "objectives": [
+        "Infer a character's motives and feelings",
+        "Explain difficult vocabulary using context",
+        "Use 'I wish' and 'if only' to express regrets and hopes"
+      ],
+      "notes": [
+        { "heading": "Motive", "body": "A motive is the reason behind an action. Writers often hide it. Ask why the character does this now, and what they risk. The answer is usually found in what they have lost or what they fear." },
+        { "heading": "Words in context", "body": "For an unknown word, read the whole sentence, then replace the word with a simple one that fits. Check that your choice still makes sense with the sentences before and after." },
+        { "heading": "'I wish' and 'if only'", "body": "For a wish about now, use the past tense: 'I wish I had a key.' For a regret about the past, use had + past participle: 'If only I had stayed.' 'If only' is stronger and more emotional than 'I wish'." }
+      ],
+      "vocab": [
+        { "term": "captivity", "meaning": "the state of being kept somewhere and not allowed to leave" },
+        { "term": "motive", "meaning": "the reason why someone does something" },
+        { "term": "to confine", "meaning": "to keep within limits or in a small space" }
+      ],
+      "source": {
+        "title": "The Lark",
+        "type": "Fiction: short story extract",
+        "attribution": "Original companion text written for this course",
+        "text": "The lark had belonged to Idris's father, and so nobody had ever thought of setting it free. It hung in a wire cage by the kitchen door and sang every morning, which the family took as proof that it was content.\n\nIdris was not so sure. He had noticed that it sang loudest when the door was open and it could see the hills.\n\nSince the accident, Idris had been confined to the house himself. His leg was mending slowly. For six weeks he had watched his friends through the window, running to the river without him. If only he had not climbed that wall. He wished, more than anything, that he could walk as far as the gate.\n\nOne morning, when the house was empty, he lifted the cage down. His hands were not quite steady. He carried it to the step, a journey that took him four minutes, and opened the little wire door.\n\nThe lark did not move. It looked at the gap, then at him.\n\n'Go on,' he said. 'One of us should.'"
+      },
+      "questions": [
+        {
+          "q": "Why does the family believe the lark is content, and why does Idris doubt it?",
+          "marks": 4,
+          "guidance": [
+            "The family think its singing proves it is happy",
+            "Idris notices it sings loudest when it can see the hills",
+            "He infers that it is longing for freedom, not celebrating",
+            "Nobody questions it because it belonged to his father"
+          ]
+        },
+        {
+          "q": "What is Idris's motive for opening the cage? Support your answer with evidence.",
+          "marks": 6,
+          "guidance": [
+            "He is trapped too: 'confined to the house himself'",
+            "He watches his friends 'running to the river without him'",
+            "He understands the bird because he shares its situation",
+            "'One of us should' shows he gives the bird the freedom he cannot have",
+            "The effort involved ('four minutes') shows how much it matters"
+          ]
+        },
+        {
+          "q": "Explain the meaning of 'confined' and 'content' as used in the text, using the context to help you.",
+          "marks": 4,
+          "guidance": [
+            "'confined': kept inside, unable to leave; the context is his injured leg and watching through the window",
+            "'content': satisfied, happy with its situation; the context is the family taking its singing as proof",
+            "One mark for each meaning and one for each context clue"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Find the 'if only' and 'wished' sentences in the text. Which is about the past and which is about the present?",
+          "marks": 3,
+          "model": "'If only he had not climbed that wall' is a regret about the past. 'He wished... that he could walk as far as the gate' is a wish about the present."
+        },
+        {
+          "q": "Write two sentences for a prisoner: one with 'I wish' about the present and one with 'If only' about the past.",
+          "marks": 4,
+          "model": "I wish I could see the sky from this room. If only I had listened to my brother's warning."
+        }
+      ]
+    },
+    {
+      "id": "y9-b6-w",
+      "title": "Another point of view; comparing and contrasting",
+      "summary": "Retell an event through a different narrator and plan a comparison with a Venn diagram.",
+      "minutes": 55,
+      "book": { "section": "Unit 6: Being free", "pages": "87", "task": "Use this lesson with the viewpoint and compare-and-contrast writing tasks in Unit 6 (from page 87)." },
+      "objectives": [
+        "Retell events from another character's viewpoint",
+        "Plan and write a comparison of two characters or groups",
+        "Use possessive apostrophes and hyphens accurately"
+      ],
+      "notes": [
+        { "heading": "Changing the narrator", "body": "A new narrator knows different things, notices different details and has a different attitude. Keep the events the same, but change what the narrator understands, what they care about and how they speak." },
+        { "heading": "Compare and contrast", "body": "Draw two overlapping circles (a Venn diagram). Put what the two share in the middle and the differences at the sides. Then write using linking words: both, similarly, whereas, unlike, however." },
+        { "heading": "Apostrophes and hyphens", "body": "Possession: one owner adds 's (the bird's cage); plural owners ending in s add only an apostrophe (the birds' cages). Hyphens join words that work together as one description before a noun: a six-week wait, a well-known story." }
+      ],
+      "vocab": [
+        { "term": "viewpoint", "meaning": "the position from which a story is told" },
+        { "term": "possessive", "meaning": "showing that something belongs to someone" },
+        { "term": "whereas", "meaning": "a linking word that shows a difference" }
+      ],
+      "source": {
+        "title": "The Lark, told by the lark",
+        "type": "Model answer: narrative from another viewpoint",
+        "attribution": "Original companion text written for this course",
+        "text": "The boy who limps came for me while the house was quiet.\n\nI knew him. He is the one who sits by the window, the way I sit on my perch, looking at the same hills. The others bring seed and never look at me. He looks, and brings nothing, and I have always liked him better for it.\n\nHe lifted my cage from its hook. The floor swung. I held on and said nothing, because in my experience a moving cage means cleaning, and cleaning means an hour in the dark cupboard.\n\nBut he carried me into the light. It took a long time. His breathing was louder than my wings.\n\nThen the wire door, which has never once opened without a hand coming in, opened onto nothing at all. Just air. I did not understand it. I looked at him to see what the trick was.\n\nHe made a sound. I do not know the boy's words, but I know the sound an animal makes when it is giving something away.\n\nThe hills were exactly where I had always seen them. I had not known they could be reached."
+      },
+      "questions": [
+        {
+          "q": "Choose a story you know in which a character escapes or is set free. Rewrite the key scene from the viewpoint of a different character.",
+          "marks": 20,
+          "guidance": [
+            "The events stay the same but the narrator changes",
+            "The new narrator knows and notices different things",
+            "A clear attitude and voice for the new narrator",
+            "First person, consistent tense",
+            "Accurate apostrophes and punctuation"
+          ]
+        },
+        {
+          "q": "What does the lark understand differently from Idris? Give three examples.",
+          "marks": 6,
+          "guidance": [
+            "It thinks a moving cage means cleaning and the dark cupboard",
+            "It does not understand an open door with no hand: suspects a 'trick'",
+            "It cannot understand his words, only the 'sound'",
+            "It did not know the hills 'could be reached'",
+            "It has noticed that he, too, watches the hills"
+          ]
+        },
+        {
+          "q": "Compare and contrast Idris and the lark. Write one paragraph using at least three comparing or contrasting words.",
+          "marks": 6,
+          "guidance": [
+            "Similarities: both confined, both watch the hills, both long to be outside",
+            "Differences: Idris's confinement is temporary, the lark's was for life",
+            "Idris chooses and acts; the lark does not understand freedom at first",
+            "Linking words such as both, whereas, unlike, similarly, however"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "q": "Add the apostrophes: (a) the boys leg was broken (one boy) (b) the birds cages were empty (several birds) (c) Idris father",
+          "marks": 3,
+          "model": "(a) the boy's leg (b) the birds' cages (c) Idris's father"
+        },
+        {
+          "q": "Add hyphens where they are needed: 'a four minute journey', 'a wire door', 'a long awaited escape'.",
+          "marks": 2,
+          "model": "a four-minute journey; a wire door (no hyphen needed); a long-awaited escape"
+        }
+      ]
+    }
+  ]
+}

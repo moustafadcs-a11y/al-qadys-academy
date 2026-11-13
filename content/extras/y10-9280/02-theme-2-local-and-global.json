@@ -1,0 +1,332 @@
+{
+  "y10-9280-b4": {
+    "check": [
+      {
+        "q": "How many people live on Kerran?",
+        "options": [
+          "900",
+          "42",
+          "6,000"
+        ]
+      },
+      {
+        "q": "Which word is a preposition of place?",
+        "options": [
+          "opposite",
+          "peaceful",
+          "quickly"
+        ]
+      },
+      {
+        "q": "Why is the ferry a problem?",
+        "options": [
+          "It does not sail in stormy weather",
+          "It is too fast",
+          "It is free"
+        ]
+      },
+      {
+        "q": "Type the missing preposition: 'The shop is next ___ the harbour.'",
+        "gap": [
+          "to"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Directions to my house",
+      "text": "Hi, it is Karim. Here is how to get to my house from the station. Come out of the main exit and turn left. Walk past the bank and the pharmacy until you reach the park. Go through the park; do not go round it, because that takes ten minutes longer. My street is opposite the park gates. We are number fourteen, the house with the blue door, between the bakery and a very tall tree. If you get lost, call me.",
+      "questions": [
+        {
+          "q": "Which way do you turn out of the station?",
+          "options": [
+            "Left",
+            "Right",
+            "Straight on"
+          ]
+        },
+        {
+          "q": "Why should you go through the park?",
+          "options": [
+            "Going round takes ten minutes longer",
+            "The park is closed",
+            "It is safer"
+          ]
+        },
+        {
+          "q": "What colour is Karim's door?",
+          "options": [
+            "Blue",
+            "Green",
+            "Red"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe your home town or neighbourhood. Would you like to live there all your life?",
+      "points": [
+        "Where it is and what it looks like",
+        "The facilities for young people",
+        "Whether you would stay, and why"
+      ],
+      "starters": [
+        "I live in…, which is…",
+        "Opposite my house there is…",
+        "I would like to stay because…"
+      ]
+    },
+    "outcomes": [
+      "R2",
+      "W2",
+      "L2",
+      "S2"
+    ]
+  },
+  "y10-9280-b5": {
+    "check": [
+      {
+        "q": "What does the brain do while you sleep?",
+        "options": [
+          "Stores what you learned",
+          "Stops working",
+          "Tells you it is daytime"
+        ]
+      },
+      {
+        "q": "In 'Messages keep you awake', the subject is…",
+        "options": [
+          "Messages",
+          "you",
+          "awake"
+        ]
+      },
+      {
+        "q": "Which word is negative?",
+        "options": [
+          "harmful",
+          "fresher",
+          "calmer"
+        ]
+      },
+      {
+        "q": "The leaflet advises a different bedtime at weekends.",
+        "tf": false,
+        "why": "It says the same time each night, 'even at weekends'."
+      }
+    ],
+    "listening": {
+      "title": "Radio advert: Walk to School Week",
+      "text": "Tired of sitting in traffic every morning? Next week is Walk to School Week, and we want you to join in. Walking for just twenty minutes wakes up your brain, strengthens your heart and costs nothing. Last year, six hundred students took part, and teachers said their classes were calmer and more cheerful. Live too far away? Ask to be dropped ten minutes from school and walk the rest. Walk to School Week starts on Monday. Leave the car. Bring a friend.",
+      "questions": [
+        {
+          "q": "How long should you walk?",
+          "options": [
+            "Twenty minutes",
+            "Ten minutes",
+            "An hour"
+          ]
+        },
+        {
+          "q": "How many students took part last year?",
+          "options": [
+            "Six hundred",
+            "Sixty",
+            "Six thousand"
+          ]
+        },
+        {
+          "q": "What should students who live far away do?",
+          "options": [
+            "Be dropped ten minutes from school and walk",
+            "Stay at home",
+            "Take the bus all the way"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Persuade a friend to change one unhealthy habit.",
+      "points": [
+        "The habit and why it is harmful",
+        "Two benefits of changing",
+        "One easy first step"
+      ],
+      "starters": [
+        "Have you ever noticed that…",
+        "You will feel…",
+        "Why not start by…"
+      ]
+    },
+    "outcomes": [
+      "R2",
+      "W2",
+      "L2",
+      "S2"
+    ]
+  },
+  "y10-9280-b6": {
+    "check": [
+      {
+        "q": "What happened to the Arabian oryx in 1972?",
+        "options": [
+          "It died out in the wild",
+          "It was discovered",
+          "It was moved to a zoo in London"
+        ]
+      },
+      {
+        "q": "Which word introduces the critics' view?",
+        "options": [
+          "However",
+          "Today",
+          "Perhaps"
+        ]
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "The rivers are dry.",
+          "The rivers is dry.",
+          "The river are dry."
+        ]
+      },
+      {
+        "q": "The writer concludes that zoos alone are enough.",
+        "tf": false,
+        "why": "'We need good zoos, but we need wild places more.'"
+      }
+    ],
+    "listening": {
+      "title": "Interview: saving water",
+      "text": "Presenter: Dr Hassan, how serious is the water problem?\nDr Hassan: Very serious. Two billion people do not have safe drinking water at home.\nPresenter: What uses the most water?\nDr Hassan: Farming. About seventy per cent of the world's fresh water is used to grow food.\nPresenter: What can ordinary families do?\nDr Hassan: Three simple things. Take shorter showers. Mend dripping taps; one tap can waste fifteen litres a day. And waste less food, because wasted food is wasted water.",
+      "questions": [
+        {
+          "q": "How many people lack safe drinking water at home?",
+          "options": [
+            "Two billion",
+            "Two million",
+            "Seventy per cent"
+          ]
+        },
+        {
+          "q": "What uses the most fresh water?",
+          "options": [
+            "Farming",
+            "Showers",
+            "Factories"
+          ]
+        },
+        {
+          "q": "How much can one dripping tap waste in a day?",
+          "options": [
+            "Fifteen litres",
+            "Fifty litres",
+            "Five litres"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Which global issue worries you most, and what can young people do about it?",
+      "points": [
+        "The issue and why it matters",
+        "One argument people disagree about",
+        "Two practical actions"
+      ],
+      "starters": [
+        "The issue that worries me most is…",
+        "Some people argue that…",
+        "One thing we can all do is…"
+      ]
+    },
+    "outcomes": [
+      "R2",
+      "W2",
+      "L2",
+      "S2"
+    ]
+  },
+  "y10-9280-b7": {
+    "check": [
+      {
+        "q": "How many tickets are sold each day now?",
+        "options": [
+          "800",
+          "4,000",
+          "300"
+        ]
+      },
+      {
+        "q": "Which sentence is passive?",
+        "options": [
+          "Litter was left beside the lake.",
+          "Cafe owners lose money.",
+          "The mayor believes the rules."
+        ]
+      },
+      {
+        "q": "Which modal verb shows that something is only possible?",
+        "options": [
+          "may",
+          "will",
+          "must"
+        ]
+      },
+      {
+        "q": "Type the missing word: 'Visitors ___ taken by electric bus.'",
+        "gap": [
+          "are"
+        ]
+      }
+    ],
+    "listening": {
+      "title": "Planning a holiday",
+      "text": "Mother: So, where shall we go in August? I would like somewhere quiet.\nSon: The coast. Dana's family went to Port Rami, and they loved it.\nMother: It will be crowded in August, and the hotels might be full.\nSon: We could camp. The campsite is ten minutes from the beach.\nMother: Camping? It may rain.\nSon: It will not rain. And it is thirty pounds a night, not a hundred and twenty.\nMother: Thirty? Then we should book it today.",
+      "questions": [
+        {
+          "q": "Where does the son want to go?",
+          "options": [
+            "The coast",
+            "The mountains",
+            "A city"
+          ]
+        },
+        {
+          "q": "What does the mother worry about first?",
+          "options": [
+            "Crowds and full hotels",
+            "The cost of petrol",
+            "The food"
+          ]
+        },
+        {
+          "q": "What persuades her to camp?",
+          "options": [
+            "It costs thirty pounds a night",
+            "It never rains",
+            "Dana is going"
+          ]
+        }
+      ]
+    },
+    "speaking": {
+      "prompt": "Describe a place tourists visit in your country. Is tourism good for it?",
+      "points": [
+        "Where it is and why people go",
+        "One benefit and one problem",
+        "What should be done in future"
+      ],
+      "starters": [
+        "Thousands of people visit…",
+        "It has been damaged by…",
+        "In future, visitors should…"
+      ]
+    },
+    "outcomes": [
+      "R3",
+      "W3",
+      "L3",
+      "S3"
+    ]
+  }
+}
