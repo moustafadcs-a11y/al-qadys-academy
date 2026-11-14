@@ -428,3 +428,7 @@ body.guest .nav { display: none; }
 .t-approve { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin: 12px 0; }
 .t-approve input[type=text] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; align-self: start; }
 @media (max-width: 720px) { .t-approve { grid-template-columns: 1fr; } }
+
+/* simpler login */
+#login-code { text-transform: uppercase; }
+#login-code::placeholder { text-transform: none; }

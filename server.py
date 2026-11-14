@@ -32,7 +32,7 @@ PUBLIC = ROOT / "public"
 CONTENT = ROOT / "content"
 
 TOKEN_DAYS = 30
-UNLOCK_ATTEMPTS = 8          # wrong codes allowed per address...
+UNLOCK_ATTEMPTS = 20         # wrong codes allowed per address...
 UNLOCK_WINDOW = 10 * 60      # ...in this many seconds
 SIGNUP_ATTEMPTS = 60         # new Google accounts allowed per address in that time (a whole class)
 MAX_HISTORY = 24             # tutor messages kept per request
@@ -146,6 +146,7 @@ def database():
                      "r INTEGER DEFAULT 0, l INTEGER DEFAULT 0, s INTEGER DEFAULT 0, w INTEGER DEFAULT 0, "
                      "read_right INTEGER, read_total INTEGER, listen_right INTEGER, listen_total INTEGER, "
                      "updated TEXT, PRIMARY KEY (code, lesson))")
+        conn.execute("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT)")
         columns = {row[1] for row in conn.execute("PRAGMA table_info(students)")}
         if "email" not in columns:
             conn.execute("ALTER TABLE students ADD COLUMN email TEXT")
@@ -246,12 +247,36 @@ def read_token(token):
     return lookup_code(payload["c"])  # re-checked so a code can be switched off
 
 
+def stored_admin():
+    """The admin password created inside the app (salt$hash), or '' if none has been set."""
+    with database() as conn:
+        row = conn.execute("SELECT value FROM settings WHERE key = 'admin'").fetchone()
+    return row["value"] if row else ""
+
+
+def hash_password(password, salt=None):
+    salt = salt or secrets.token_hex(16)
+    return salt + "$" + hashlib.pbkdf2_hmac("sha256", password.encode(), salt.encode(), 200000).hex()
+
+
+def check_password(password, stored):
+    if "$" not in stored:
+        return False
+    return hmac.compare_digest(hash_password(password, stored.split("$", 1)[0]), stored)
+
+
+def save_admin_password(password):
+    with database() as conn:
+        conn.execute("INSERT OR REPLACE INTO settings (key, value) VALUES ('admin', ?)", (hash_password(password),))
+
+
 def teacher_enabled():
-    return bool(TEACHER_PASSWORD or TEACHER_EMAILS)
+    return bool(TEACHER_PASSWORD or TEACHER_EMAILS or stored_admin())
 
 
 def password_mark():
-    text = "teacher:" + TEACHER_PASSWORD + "|" + ",".join(sorted(TEACHER_EMAILS))
+    # Changing any admin password or the teacher list signs out existing admin sessions.
+    text = "teacher:" + TEACHER_PASSWORD + "|" + ",".join(sorted(TEACHER_EMAILS)) + "|" + stored_admin()
     return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 
@@ -644,7 +669,9 @@ class Handler(BaseHTTPRequestHandler):
         if url.path == "/healthz":
             return self.send_json(200, {"ok": True})
         if url.path == "/api/config":
-            return self.send_json(200, {"googleClientId": GOOGLE_CLIENT_ID, "teacherPassword": bool(TEACHER_PASSWORD)})
+            return self.send_json(200, {"googleClientId": GOOGLE_CLIENT_ID,
+                                        "adminPassword": bool(TEACHER_PASSWORD or stored_admin()),
+                                        "adminSetup": not teacher_enabled()})
         if url.path == "/api/content":
             entry = self.session()
             if not entry:
@@ -687,6 +714,16 @@ class Handler(BaseHTTPRequestHandler):
             return self.post_teacher_login()
         if url.path == "/api/google":
             return self.post_google()
+        if url.path == "/api/teacher/setup":
+            return self.post_admin_setup()
+        if url.path == "/api/teacher/password":
+            if not self.teacher():
+                return
+            password = str(self.read_json().get("password", ""))
+            if not 8 <= len(password) <= 200:
+                return self.send_json(400, {"error": "Use at least 8 characters."})
+            save_admin_password(password)
+            return self.send_json(200, {"token": make_teacher_token()})
         if url.path == "/api/teacher/students":
             if not self.teacher():
                 return
@@ -764,14 +801,31 @@ class Handler(BaseHTTPRequestHandler):
         result["token"] = make_token(entry)
         return self.send_json(200, result)
 
-    def post_teacher_login(self):
-        if not TEACHER_PASSWORD:
-            return self.send_json(503, {"error": "The teacher page is not set up yet. Add TEACHER_PASSWORD to the app's settings."})
+    def post_admin_setup(self):
+        """First visit only: the owner chooses the admin password. Closed once any admin login exists."""
+        if teacher_enabled():
+            return self.send_json(403, {"error": "An admin password has already been set. Log in with it."})
         address = "teacher:" + self.address()
-        if too_many_attempts(address):
+        if too_many_attempts(address, 8):
+            return self.send_json(429, {"error": "Too many tries. Please wait ten minutes and try again."})
+        record_attempt(address)
+        password = str(self.read_json().get("password", ""))
+        if not 8 <= len(password) <= 200:
+            return self.send_json(400, {"error": "Use at least 8 characters."})
+        save_admin_password(password)
+        return self.send_json(200, {"token": make_teacher_token()})
+
+    def post_teacher_login(self):
+        stored = stored_admin()
+        if not TEACHER_PASSWORD and not stored:
+            return self.send_json(409, {"error": "No admin password has been created yet.", "setup": not teacher_enabled()})
+        address = "teacher:" + self.address()
+        if too_many_attempts(address, 8):
             return self.send_json(429, {"error": "Too many tries. Please wait ten minutes and try again."})
         given = str(self.read_json().get("password", ""))
-        if not hmac.compare_digest(given.encode(), TEACHER_PASSWORD.encode()):
+        ok = bool(TEACHER_PASSWORD) and hmac.compare_digest(given.encode(), TEACHER_PASSWORD.encode())
+        ok = ok or (bool(stored) and check_password(given, stored))
+        if not ok:
             record_attempt(address)
             return self.send_json(401, {"error": "That password is not right."})
         return self.send_json(200, {"token": make_teacher_token()})
@@ -864,8 +918,9 @@ class Handler(BaseHTTPRequestHandler):
 
 def new_code_text():
     alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # no 0/O or 1/I
-    return "ENG-" + "".join(secrets.choice(alphabet) for _ in range(4)) + "-" + "".join(
-        secrets.choice(alphabet) for _ in range(4))
+    # Six characters, shown as ABC-234. Older, longer codes keep working.
+    return "".join(secrets.choice(alphabet) for _ in range(3)) + "-" + "".join(
+        secrets.choice(alphabet) for _ in range(3))
 
 
 def cli_addcode(args):
@@ -902,7 +957,7 @@ def main():
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print("AlQady's Academy is running at http://localhost:%d" % PORT, flush=True)
     print("Access codes: %d" % len(read_codes()), flush=True)
-    print("Teacher page: %s" % ("ready" if teacher_enabled() else "OFF - add TEACHER_PASSWORD or TEACHER_EMAILS"), flush=True)
+    print("Admin panel: %s" % ("ready" if teacher_enabled() else "waiting for first-time setup at /#/admin"), flush=True)
     print("Google sign-in: %s" % ("ready" if GOOGLE_CLIENT_ID else "OFF - add GOOGLE_CLIENT_ID"), flush=True)
     print("AI tutor: %s" % ("ready (%s)" % TUTOR_MODEL if tutor_ready() else "OFF - add ANTHROPIC_API_KEY to .env"))
     try:

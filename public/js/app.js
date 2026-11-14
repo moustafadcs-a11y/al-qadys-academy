@@ -260,8 +260,9 @@
         h('p', null, 'The lessons could not be loaded. Check your internet connection, then try again.'),
         h('button', { class: 'btn', onclick: () => location.reload() }, 'Try again')));
     }
-    const input = h('input', { type: 'text', id: 'login-code', placeholder: 'ENG-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: '24' });
-    const err = h('p', { class: 'err', role: 'alert' });
+    const input = h('input', { type: 'text', id: 'login-code', placeholder: 'ABC-234', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: '24' });
+    const err = h('p', { class: 'err', role: 'alert' }, state.joinError || '');
+    state.joinError = '';
     const submit = h('button', { class: 'btn', type: 'submit' }, 'Log in');
     const form = h('form', { class: 'card login-card', onsubmit: async (e) => {
       e.preventDefault();
@@ -298,16 +299,16 @@
         }
       }),
       state.google ? h('p', { class: 'login-or' }, 'or use a code') : null,
-      h('label', { for: 'login-code' }, 'Your personal code'),
+      h('label', { for: 'login-code' }, 'Your code'),
       input, err, submit,
-      h('p', { class: 'login-help' }, 'Your teacher gives you this code. Keep it private: it saves your work under your name.'));
+      h('p', { class: 'login-help' }, 'Your teacher gives you a code or a personal link. Keep it private: it saves your work under your name.'));
     setTimeout(() => input.focus(), 0);
     return h('div', { class: 'login' }, form,
-      h('p', { class: 'login-foot' }, h('a', { href: '#/teacher' }, 'Teacher page')));
+      h('p', { class: 'login-foot' }, h('a', { href: '#/admin' }, 'Admin panel')));
   }
 
   function openUnlock(message) {
-    const input = h('input', { type: 'text', placeholder: 'ENG-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', 'aria-label': 'Access code', maxlength: '24' });
+    const input = h('input', { type: 'text', placeholder: 'ABC-234', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', 'aria-label': 'Access code', maxlength: '24' });
     const err = h('p', { class: 'err', role: 'alert' });
     const submit = h('button', { class: 'btn', type: 'submit' }, 'Unlock');
     const close = () => { modalRoot.replaceChildren(); document.removeEventListener('keydown', onKey); };
@@ -1273,37 +1274,78 @@
   }
 
   function teacherLogin() {
-    const input = h('input', { type: 'password', id: 'teacher-pass', autocomplete: 'current-password' });
+    const setup = !!state.adminSetup;
+    const input = h('input', { type: 'password', id: 'teacher-pass', autocomplete: setup ? 'new-password' : 'current-password' });
+    const again = h('input', { type: 'password', id: 'teacher-pass2', autocomplete: 'new-password' });
     const err = h('p', { class: 'err', role: 'alert' });
-    const submit = h('button', { class: 'btn', type: 'submit' }, 'Open teacher page');
+    const submit = h('button', { class: 'btn', type: 'submit' }, setup ? 'Create password and open' : 'Open admin panel');
+    const open = (token) => {
+      teacher.token = token;
+      store.set('ec.teacher', token);
+      state.adminSetup = false;
+      state.adminPassword = true;
+      route();
+    };
     const form = h('form', { class: 'card login-card', onsubmit: async (e) => {
       e.preventDefault();
       if (!input.value) return;
+      if (setup && input.value.length < 8) { err.textContent = 'Use at least 8 characters.'; return; }
+      if (setup && input.value !== again.value) { err.textContent = 'The two passwords are not the same.'; return; }
       submit.disabled = true;
-      const res = await tapi('/api/teacher/login', { password: input.value });
+      const res = await tapi(setup ? '/api/teacher/setup' : '/api/teacher/login', { password: input.value });
       submit.disabled = false;
-      if (!res.ok) { err.textContent = res.data.error || 'That password is not right.'; input.select(); return; }
-      teacher.token = res.data.token;
-      store.set('ec.teacher', teacher.token);
-      route();
+      if (res.ok) { open(res.data.token); return; }
+      if (res.status === 409 && res.data.setup) { state.adminSetup = true; route(); return; }
+      if (res.status === 403 && setup) { state.adminSetup = false; state.adminPassword = true; route(); return; }
+      err.textContent = res.data.error || 'That password is not right.';
+      input.select();
     } },
       h('div', { class: 'login-mark' }, 'AQ'),
-      h('h1', null, 'Teacher page'),
-      h('p', { class: 'login-tag' }, 'Create student codes and follow their progress.'),
+      h('h1', null, setup ? 'Set up the admin panel' : 'Admin panel'),
+      h('p', { class: 'login-tag' }, setup
+        ? 'Choose a password that only you know. You will use it every time you open the admin panel.'
+        : 'Create student codes and follow their progress.'),
       googleButton('teacher', (res) => {
-        if (res.ok && res.data.teacherToken) {
-          teacher.token = res.data.teacherToken;
-          store.set('ec.teacher', teacher.token);
-          route();
-        } else {
-          err.textContent = res.data.error || 'That Google account is not on the teacher list.';
-        }
+        if (res.ok && res.data.teacherToken) open(res.data.teacherToken);
+        else err.textContent = res.data.error || 'That Google account is not on the admin list.';
       }),
-      state.google && state.teacherPassword ? h('p', { class: 'login-or' }, 'or use the password') : null,
-      state.teacherPassword ? h('label', { for: 'teacher-pass' }, 'Teacher password') : null,
-      state.teacherPassword ? input : null, err, state.teacherPassword ? submit : null);
+      state.google && (setup || state.adminPassword) ? h('p', { class: 'login-or' }, 'or use a password') : null,
+      setup || state.adminPassword ? h('label', { for: 'teacher-pass' }, setup ? 'New admin password (8 characters or more)' : 'Admin password') : null,
+      setup || state.adminPassword ? input : null,
+      setup ? h('label', { for: 'teacher-pass2' }, 'Type it again') : null,
+      setup ? again : null,
+      err, setup || state.adminPassword ? submit : null);
     setTimeout(() => input.focus(), 0);
     return h('div', { class: 'login' }, form, h('p', { class: 'login-foot' }, h('a', { href: '#/' }, 'Back to student login')));
+  }
+
+  const joinLink = (code) => location.origin + '/#/join/' + encodeURIComponent(code);
+  function copyButton(label, text, cls) {
+    const button = h('button', { class: cls || 'btn ghost small', type: 'button', onclick: () => {
+      const done = () => { button.textContent = 'Copied'; setTimeout(() => { button.textContent = label; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => window.prompt('Copy this:', text));
+      else window.prompt('Copy this:', text);
+    } }, label);
+    return button;
+  }
+
+  // One-tap login: a personal link of the form /#/join/CODE logs the student straight in.
+  let joining = null;
+  function joinView(code) {
+    if (joining !== code) {
+      joining = code;
+      api('/api/unlock', { body: { code } }).then(async (res) => {
+        if (res.ok) {
+          await finishLogin(res.data);
+        } else {
+          state.joinError = res.data.error || 'That link did not work. Type your code instead.';
+        }
+        joining = null;
+        history.replaceState(null, '', location.pathname + location.search + '#/');
+        route();
+      });
+    }
+    return h('p', { class: 'loading' }, 'Logging you in…');
   }
 
   const ticks = (item) => SKILLS.map((k) => h('span', { class: 'skill' + (item[k.id] ? ' on' : ''), title: k.label }, k.label[0]));
@@ -1346,7 +1388,7 @@
       teacherRefresh();
     } },
       h('h2', null, 'Add students'),
-      h('p', { class: 'act-intro' }, 'Each student gets a personal code. Their progress is saved under their name.'),
+      h('p', { class: 'act-intro' }, 'Type one name or a whole class. Each student gets a short personal code and a one-tap login link.'),
       h('div', { class: 't-form' },
         h('div', null, h('label', { for: 't-names' }, 'Student names'), names),
         h('div', null,
@@ -1358,14 +1400,15 @@
     // -- codes just created
     let createdCard = null;
     if (teacher.created) {
-      const text = teacher.created.list.map((c) => c.name + '\t' + c.code).join('\n');
-      const copy = h('button', { class: 'btn small', type: 'button', onclick: () => {
-        if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => { copy.textContent = 'Copied'; });
-      } }, 'Copy list');
+      const text = teacher.created.list.map((c) => c.name + '\nCode: ' + c.code + '\nLink: ' + joinLink(c.code)).join('\n\n');
+      const copy = copyButton('Copy whole list', text, 'btn small');
       createdCard = h('section', { class: 'card panel t-created' },
         h('h2', null, plural(teacher.created.list.length, 'new code') + (teacher.created.group ? ' for ' + teacher.created.group : '')),
-        h('p', { class: 'act-intro' }, 'Give each student their own code. The codes also stay in the table below.'),
-        h('table', { class: 'ttable' }, h('tbody', null, teacher.created.list.map((c) => h('tr', null, h('td', null, c.name), h('td', null, h('code', null, c.code)))))),
+        h('p', { class: 'act-intro' }, 'Send each student their own link or code. Opening the link logs them in with one tap. The codes also stay in the table below.'),
+        h('table', { class: 'ttable' }, h('tbody', null, teacher.created.list.map((c) => h('tr', null,
+          h('td', null, c.name), h('td', null, h('code', null, c.code)),
+          h('td', null, copyButton('Copy login link', joinLink(c.code))),
+          h('td', null, copyButton('Copy message', 'Hello ' + c.name + ". Here is your login for AlQady's Academy.\nOpen this link: " + joinLink(c.code) + '\nOr type this code: ' + c.code)))))),
         h('div', { class: 'q-foot' }, copy,
           h('button', { class: 'btn ghost small', type: 'button', onclick: () => window.print() }, 'Print'),
           h('button', { class: 'btn ghost small', type: 'button', onclick: () => { teacher.created = null; route(); } }, 'Hide')));
@@ -1396,6 +1439,7 @@
         if (res.ok && teacher.open === st.code) { teacher.detail = res.data.lessons; route(); }
       } }, st.name);
       const actions = st.kind !== 'student' ? h('span', { class: 't-muted' }, 'Set in app settings') : h('span', { class: 't-actions' },
+        st.pending || !st.active ? null : copyButton('Copy link', joinLink(st.code)),
         st.pending ? h('button', { class: 'btn small', type: 'button', onclick: () => {
           teacher.approve = teacher.approve === st.code ? null : st.code; teacher.open = null; route();
         } }, 'Approve') : h('button', { class: 'btn ghost small', type: 'button', onclick: async () => {
@@ -1461,7 +1505,7 @@
 
     return h('div', { class: 'teacher' },
       h('header', { class: 'page-head' },
-        h('div', { class: 'tags' }, h('span', { class: 'tag navy' }, 'Teacher')),
+        h('div', { class: 'tags' }, h('span', { class: 'tag navy' }, 'Admin panel')),
         h('h1', null, 'Students and progress'),
         h('p', { class: 'lead' }, plural(personal.filter((st) => !st.pending).length, 'student') + ' with access'
           + (personal.some((st) => st.pending) ? ', and ' + personal.filter((st) => st.pending).length + ' waiting for your approval' : '')
@@ -1469,7 +1513,14 @@
         h('div', { class: 'hero-actions' },
           h('button', { class: 'btn ghost small', type: 'button', onclick: teacherRefresh }, 'Refresh'),
           h('a', { class: 'btn ghost small', href: '#/' }, 'Student view'),
-          h('button', { class: 'btn ghost small', type: 'button', onclick: teacherLogout }, 'Log out of teacher page'))),
+          h('button', { class: 'btn ghost small', type: 'button', onclick: async () => {
+            const next = window.prompt('New admin password (8 characters or more):');
+            if (!next) return;
+            const res = await tapi('/api/teacher/password', { password: next });
+            if (res.ok) { teacher.token = res.data.token; store.set('ec.teacher', teacher.token); window.alert('The admin password has been changed.'); }
+            else window.alert(res.data.error || 'The password could not be changed.');
+          } }, 'Change password'),
+          h('button', { class: 'btn ghost small', type: 'button', onclick: teacherLogout }, 'Log out of admin panel'))),
       data.error ? h('p', { class: 'notice error' }, data.error) : null,
       data.saved === false ? h('p', { class: 'notice error' }, 'Warning: on the current hosting plan, student codes and progress are kept only until the app restarts. Add a permanent disk (see DEPLOY.md) before giving codes to students.') : null,
       addForm, createdCard,
@@ -1488,7 +1539,8 @@
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     let view;
     let nav = 'home';
-    if (parts[0] === 'teacher') { view = teacherView(); nav = ''; }
+    if (parts[0] === 'teacher' || parts[0] === 'admin') { view = teacherView(); nav = ''; }
+    else if (parts[0] === 'join' && parts[1]) { view = joinView(decodeURIComponent(parts[1])); nav = ''; }
     else if (!state.ready) { view = loginView(); nav = ''; }
     else if (!parts.length) view = homeView();
     else if (parts[0] === 'library') { view = libraryView(); nav = 'library'; }
@@ -1527,7 +1579,8 @@
     window.addEventListener('hashchange', route);
     const config = await api('/api/config');
     state.google = config.ok ? config.data.googleClientId : '';
-    state.teacherPassword = config.ok ? config.data.teacherPassword : true;
+    state.adminPassword = config.ok ? config.data.adminPassword : true;
+    state.adminSetup = config.ok ? config.data.adminSetup : false;
     if (state.token) {
       const session = await api('/api/session');
       if (session.ok && session.data.unlocked) {

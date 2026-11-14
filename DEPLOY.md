@@ -76,12 +76,17 @@ The microphone works here because the address is `https`.
 Students must log in with a code before they can open any lesson. You create a personal
 code for each student on the teacher page, and their progress is saved under their name.
 
-**Switch on the teacher page.** In the provider's Environment settings, add:
+**Open the admin panel.** Go to your app's address with `/#/admin` on the end, for example
+`https://al-qadys-academy.onrender.com/#/admin`. The first time, it asks you to create an
+admin password. Do this straight after the app goes live, because the first person to open
+that page sets the password. After that, the same page asks for the password.
 
-- `TEACHER_PASSWORD`: a password only you know (at least 12 characters).
+From the admin panel you add students by name. Each one gets a short code such as `ABC-234`
+and a personal login link; opening the link logs the student in with one tap. Use "Copy
+message" to paste a ready-made message into WhatsApp or email.
 
-Then open your app's address with `/#/teacher` on the end, for example
-`https://al-qadys-academy.onrender.com/#/teacher`, and type that password.
+If you forget the password, add a `TEACHER_PASSWORD` setting in the provider's Environment
+page: that password also opens the panel, and from there you can set a new one.
 
 **Make the data permanent.** Student codes and progress are stored in a small database
 file. On a free plan that file is erased every time the app restarts, so students would
